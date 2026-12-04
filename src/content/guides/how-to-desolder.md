@@ -9,7 +9,7 @@ takeaways:
   - 'Fresh flux is the difference between a clean pull and a stuck lead.'
   - 'Hot air is the right tool for multi-leg surface-mount chips.'
 pubDate: 2026-04-05
-updatedDate: 2026-10-20
+updatedDate: 2026-12-04
 category: 'Technique'
 set: 'desoldering-kit'
 relatedProducts:
@@ -55,6 +55,8 @@ For most hobbyists a [solder sucker and wick](/solder-sucker-vs-solder-wick) cov
 5. Snip off the used, solder-filled section.
 
 Match braid width to the job: narrow braid for fine pads, wider braid for big joints. Do not drag or scrub the braid across the board; that lifts pads.
+
+Our [solder wick guide](/guides/how-to-use-solder-wick) goes deeper: braid widths, flux types, and what to check when wick will not absorb solder.
 
 ## How to use a solder sucker
 
