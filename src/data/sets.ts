@@ -78,7 +78,7 @@ export const SETS: ProductSet[] = [
         answer: 'A build with a bigger payoff — the MiOYOOW line-following robot or the PEMENOL retro game console. Our best soldering kits for kids roundup ranks the next steps.',
       },
     ],
-    readMore: { label: 'Soldering for kids: age, safety and first projects', href: '/guides/best-soldering-kits-for-kids-and-teens' },
+    readMore: { label: 'Best soldering kits for kids, with age and safety advice', href: '/best-soldering-kits-for-kids' },
     updatedAt: '2026-10-20',
   },
   {

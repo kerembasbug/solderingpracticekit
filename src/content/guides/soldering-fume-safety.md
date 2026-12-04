@@ -91,7 +91,7 @@ Fumes are the easiest hazard to ignore, but not the only one:
 
 ## Soldering with children and in classrooms
 
-Groups multiply the fumes. Use extraction at every station or strong ventilation, keep sessions short, and choose lead-free solder for anything children will handle. Our [parent's guide to soldering with kids](/guides/best-soldering-kits-for-kids-and-teens) covers supervision and age.
+Groups multiply the fumes. Use extraction at every station or strong ventilation, keep sessions short, and choose lead-free solder for anything children will handle. Our [parent's guide to soldering with kids](/best-soldering-kits-for-kids#parents-guide) covers supervision and age.
 
 
 For the full beginner kit, see our [tools checklist](/guides/soldering-tools-checklist-for-beginners), and if children are involved, read our [soldering with kids guide](/best-soldering-kits-for-kids).
