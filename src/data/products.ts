@@ -2502,7 +2502,7 @@ export const PRODUCTS: Product[] = [
       'LED display shows the set temperature',
       'Five replaceable tips for different joints',
       'Solder wire, stand and desoldering pump included',
-      'One of the best-selling iron kits in its category',
+      'A widely used iron kit in its category',
     ],
     cons: [
       'Pen-style iron, not a full bench station',
@@ -3959,7 +3959,7 @@ export const PRODUCTS: Product[] = [
     ourScore: 8.8,
     priceTier: '$',
     featured: true,
-    tagline: 'The bestselling adjustable supply: 0–30V, 0–10A with a precise 4-digit display.',
+    tagline: 'A widely used adjustable supply: 0–30V, 0–10A with a precise 4-digit display.',
     excerpt:
       'An adjustable 0–30V, 0–10A switching bench supply with a 4-digit LED display, coarse and fine adjustment and a 5V USB port. It is the tool that lets you power a project with a current limit instead of hoping a battery or wall adapter does not cook it.',
     bestFor: 'Hobbyists who want to power and test projects safely with an adjustable current limit.',
@@ -4071,7 +4071,7 @@ export const PRODUCTS: Product[] = [
     alternatives: [
       {
         slug: 'jesverty-sps-3010-bench-power-supply',
-        why: 'The bestselling supply in the category, with coarse and fine potentiometer control.',
+        why: 'A widely used supply in the category, with coarse and fine potentiometer control.',
       },
       {
         slug: 'wanptek-30v-10a-bench-power-supply',
@@ -4152,7 +4152,7 @@ export const PRODUCTS: Product[] = [
       },
       {
         slug: 'jesverty-sps-3010-bench-power-supply',
-        why: 'The category bestseller, with a straightforward coarse and fine control layout.',
+        why: 'A common category pick, with a straightforward coarse and fine control layout.',
       },
     ],
     faqs: [
