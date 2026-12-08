@@ -1,0 +1,224 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-desoldering-tools';
+const group = accessoryGroup('desoldering');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// The joint decides the tool: a hole needs suction, a flat pad needs braid.
+const jobs = [
+  {
+    tool: 'Pump',
+    job: 'One wrong joint on a through-hole board',
+    on: 'Holes',
+    slug: 'engineer-ss-03-solder-sucker',
+  },
+  {
+    tool: 'Braid',
+    job: 'A bridge between pins, or a flat pad to clean',
+    on: 'Flat pads',
+    slug: 'chemtronics-soder-wick-80-3-5',
+  },
+  {
+    tool: 'Kit',
+    job: 'Braid and flux in one pack, to start with',
+    on: 'Flat pads',
+    slug: 'towot-solder-wick-flux-kit',
+  },
+  {
+    tool: 'Heated',
+    job: 'A header, socket or connector with many pins',
+    on: 'Holes',
+    slug: 'yihua-929d-v-desoldering-iron',
+  },
+  {
+    tool: 'Gun',
+    job: 'Repair work every week: recapping, salvage',
+    on: 'Holes',
+    slug: 'hakko-fr301-desoldering-tool',
+  },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Soldering Accessories', url: '/best-soldering-accessories' },
+  { name: 'Best Desoldering Tools', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'What is the best tool for desoldering?',
+    answer:
+      'It depends on the joint. For through-hole joints, a spring-loaded desoldering pump is the fastest cheap tool. For flat surface-mount pads and solder bridges, desoldering braid. For frequent through-hole repair work, a heated desoldering gun with built-in vacuum.',
+  },
+  {
+    question: 'Do I need both a solder sucker and solder wick?',
+    answer:
+      'Most benches keep both, because they cover different joints. A pump empties holes quickly; braid cleans flat pads and bridges a pump cannot grip. Together they cost little and handle almost every hobby desoldering job.',
+  },
+  {
+    question: 'Why will the old solder not come out?',
+    answer:
+      'Old solder has lost its flux and does not flow. Add a little fresh solder or flux to the joint first, heat until it is fully liquid, then pump or wick it. It sounds backwards, and it works.',
+  },
+  {
+    question: 'Is a desoldering gun worth buying?',
+    answer:
+      'If you desolder often, yes: it heats the joint and removes the solder in one move. For occasional fixes on kit boards, a hand pump and braid do the job.',
+  },
+  {
+    question: 'Can I desolder surface-mount chips with these tools?',
+    answer:
+      'Braid cleans the pads and removes bridges, but lifting a multi-pin surface-mount chip needs every pin molten at once. That is a job for hot air.',
+  },
+  {
+    question: 'How do I avoid lifting a pad when desoldering?',
+    answer:
+      'Limit the heat and never pull. Use flux, keep the iron on the joint only as long as needed, and let the lead come free on its own. If a part does not drop out, there is still solder holding it; reheat and clear it rather than forcing it.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Desoldering Tools (2026)',
+    description:
+      'Desoldering tools chosen by the joint: pumps for through-holes, braid for flat pads and bridges, a heated pump for many-pin parts and a desoldering gun for regular repair work.',
+    url: PATH,
+    datePublished: '2026-12-08',
+    dateModified: '2026-12-08',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Desoldering Tools (2026): Pumps, Wick & Guns"
+  description={`${items.length} desoldering tools chosen by the joint: pumps for through-holes, braid for flat pads and bridges, a heated pump for many-pin parts and a desoldering gun for regular repairs.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-08"
+  modifiedTime="2026-12-08"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Desoldering Tools
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        Taking solder off is harder than putting it on, and the right tool depends on the shape of
+        the joint. A hole needs suction. A flat pad needs braid. A part with twenty pins needs heat
+        and suction in the same hand. This list has one tool for each case. For technique, see
+        <a href="/guides/how-to-desolder" class="font-semibold text-brand-600 hover:text-brand-700">how to desolder</a>.
+      </p>
+      <Byline updated="December 8, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: the tool, the job, and the kind of joint it works on -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="desolder-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="desolder-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">tool · job · joint</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.product.title}</span>
+                  </span>
+                  <span class="shrink-0 text-right text-xs leading-tight text-ink-500">
+                    Works on
+                    <span class="block text-sm font-semibold text-ink-800">{j.on}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          Stubborn joint? Add fresh solder or flux first. Old solder will not flow until you do.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The desoldering tools, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose a desoldering tool</h2>
+      <h3>Match the tool to the joint</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[560px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Tool</th><th scope="col" class="px-4 py-3">Good at</th><th scope="col" class="px-4 py-3">Weak at</th><th scope="col" class="px-4 py-3">Needs power</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Hand pump</th><td class="px-4 py-3">Emptying through-holes</td><td class="px-4 py-3">Flat pads, fine pitch</td><td class="px-4 py-3">No</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Braid (wick)</th><td class="px-4 py-3">Bridges, flat pads, leftovers</td><td class="px-4 py-3">Filled holes; it is used up</td><td class="px-4 py-3">No</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Heated pump</th><td class="px-4 py-3">Many-pin through-hole parts</td><td class="px-4 py-3">Heavy copper; needs cleaning</td><td class="px-4 py-3">Yes</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Desoldering gun</th><td class="px-4 py-3">Fast, repeated through-hole work</td><td class="px-4 py-3">Surface-mount parts; cost</td><td class="px-4 py-3">Yes</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        A hand pump and a roll of braid cover nearly every mistake on a kit board; our
+        <a href="/solder-sucker-vs-solder-wick">solder sucker vs solder wick</a> comparison explains
+        which to reach for. The heated tools earn their price when you remove parts with many legs,
+        because clearing twenty holes one squeeze at a time gets old quickly.
+      </p>
+      <h3>What makes a pump good</h3>
+      <p>
+        The nozzle. Suction only works on liquid solder, so the nozzle has to be over the joint
+        while the iron is still there. A soft, heat-resistant nozzle that can touch the tip does
+        this; a rigid one cannot get close enough.
+      </p>
+      <h3>What makes braid good</h3>
+      <p>
+        Flux and width. Fluxed braid pulls solder in on its own; bare braid needs flux added from
+        our <a href="/best-flux-for-soldering">flux list</a>. Choose a width close to the pad you
+        are clearing. The <a href="/guides/how-to-use-solder-wick">solder wick guide</a> covers the
+        technique.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these tools. Each is on the list because its listing states what it
+        does and what is in the box, and because together they cover every joint in the table
+        above. Where a listing leaves something out, the review says so. Our
+        <a href="/how-we-rank">ranking method</a> explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

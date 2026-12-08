@@ -27,6 +27,19 @@ export const ACCESSORY_GROUPS = [
     ],
   },
   {
+    key: 'desoldering',
+    label: 'Desoldering Tools',
+    href: '/best-desoldering-tools',
+    slugs: [
+      'engineer-ss-03-solder-sucker',
+      'hakko-fr301-desoldering-tool',
+      'viralloy-solder-sucker',
+      'chemtronics-soder-wick-80-3-5',
+      'towot-solder-wick-flux-kit',
+      'yihua-929d-v-desoldering-iron',
+    ],
+  },
+  {
     key: 'essentials',
     label: 'Soldering Accessories',
     href: '/best-soldering-accessories',

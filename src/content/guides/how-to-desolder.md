@@ -44,7 +44,7 @@ Everyone makes mistakes, and the ability to *undo* a joint is just as important 
 | **Desoldering station / gun** | Heavy through-hole rework | Heated nozzle plus built-in vacuum | Expensive for a hobbyist |
 | **Tweezers and heat** | Two-terminal SMD parts | Quick for resistors and capacitors | Needs practice |
 
-For most hobbyists a [solder sucker and wick](/solder-sucker-vs-solder-wick) cover nearly everything. Hot air — in a combined station like the [WEP 882D](/reviews/wep-882d-hot-air-rework-soldering-station) — becomes worthwhile once you work with surface-mount parts regularly.
+For most hobbyists a [solder sucker and wick](/solder-sucker-vs-solder-wick) cover nearly everything; our [desoldering tools list](/best-desoldering-tools) has a pick for each method in the table. Hot air — in a combined station like the [WEP 882D](/reviews/wep-882d-hot-air-rework-soldering-station) — becomes worthwhile once you work with surface-mount parts regularly.
 
 ## How to use desoldering braid
 

@@ -88,7 +88,7 @@ Two habits prevent most damage. **Do not drag or scrub** the braid across the bo
 
 Some makers also sell braid aimed at lead-free solder, built to heat faster at the higher temperatures lead-free needs.
 
-A kit that pairs braid with flux, like the [TOWOT wick and flux kit](/reviews/towot-solder-wick-flux-kit), covers both needs in one purchase.
+A kit that pairs braid with flux, like the [TOWOT wick and flux kit](/reviews/towot-solder-wick-flux-kit), covers both needs in one purchase. For a name-brand rosin braid, and the pumps that pair with it, see our [desoldering tools list](/best-desoldering-tools).
 
 ## Why solder wick is not working
 

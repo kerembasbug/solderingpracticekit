@@ -3090,6 +3090,302 @@ export const PRODUCTS: Product[] = [
     imageHeight: 400,
     updatedAt: '2026-12-08',
   },
+  // ---- Desoldering tools (2026-12-08). Specs are taken from each Amazon listing. ----
+  {
+    asin: 'B0D7Q293KV',
+    slug: 'engineer-ss-03-solder-sucker',
+    title: 'ENGINEER SS-03 Solder Sucker',
+    fullTitle: 'ENGINEER Solder Sucker Professional Grade Aluminum Desoldering Pump SS-03',
+    brand: 'ENGINEER',
+    category: 'accessory',
+    award: 'Best Desoldering Pump',
+    rank: 66,
+    ourScore: 9.0,
+    priceTier: '$',
+    featured: false,
+    tagline: 'A compact aluminium pump with a nozzle you can press against the iron.',
+    excerpt:
+      'A Japanese-made desoldering pump with an aluminium body and a soft silicone nozzle. The nozzle tolerates contact with the iron, so it seals over the joint while the solder is still fully molten.',
+    bestFor: 'Through-hole repairs where one clean pull matters.',
+    pros: [
+      'Silicone nozzle seals around the joint and the tip',
+      'Nozzle rated for iron contact up to 350°C',
+      'Self-cleaning shaft clears the barrel on each stroke',
+      'Two spare silicone tubes in the box',
+    ],
+    cons: [
+      'Silicone nozzle is a wear part',
+      'Do not hold it against a tip hotter than 350°C',
+    ],
+    features: [
+      'Aluminium body, made in Japan',
+      'Heat-resistant silicone nozzle (max 350°C)',
+      'Spring-loaded, one-handed',
+      '153 mm long, 20 mm diameter',
+    ],
+    verdict:
+      'A hard plastic nozzle has to hover beside the iron, and in the moment it takes to move it over the joint the solder starts to set. The SS-03 solves that with a soft silicone tube you can push right up against the tip and the pad, so the vacuum pulls on solder that is still liquid. At 153 mm it is compact, and the shaft clears the barrel as you reset it. The silicone wears with use, which is why two spares come in the box.',
+    roundupNote:
+      'The pump to buy if you repair things. Its soft silicone nozzle presses against the iron tip and the pad at once, so it pulls solder that is still fully liquid.',
+    inTheBox: [
+      'SS-03 desoldering pump',
+      'SS-16 spare silicone tube (4 mm outer diameter, 50 mm)',
+      'SS-17 spare silicone tube (3 mm outer diameter, 50 mm)',
+    ],
+    firstSteps:
+      'Cock the plunger, heat the joint until the solder is shiny and liquid, add a little fresh solder if it is old, then press the nozzle over the lead beside the tip and release. Keep the iron at or below 350°C when the nozzle is touching it. If a hole does not clear, refill it with fresh solder and try again; do not just reheat the dregs.',
+    alternatives: [
+      {
+        slug: 'viralloy-solder-sucker',
+        why: 'A lower-cost pump with a silicone tip, enough for occasional fixes on kit boards.',
+      },
+      {
+        slug: 'yihua-929d-v-desoldering-iron',
+        why: 'Heats the joint and pumps in one tool, for parts with many pins.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What makes the ENGINEER SS-03 different from a cheap solder sucker?',
+        answer:
+          'The nozzle. It is a soft silicone tube that can touch the iron (up to 350°C per the listing), so it seals over the joint while the solder is molten. Rigid plastic nozzles cannot get that close without melting.',
+      },
+      {
+        question: 'Can the silicone nozzle be replaced?',
+        answer:
+          'Yes. Two spare tubes are included, a 4 mm and a 3 mm, and the tube is pushed on by hand.',
+      },
+      {
+        question: 'Does a solder sucker work on surface-mount parts?',
+        answer:
+          'Not well. A pump needs a hole or a blob to pull on. For flat pads and bridges between fine pins, use desoldering braid.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31Y2lq4eSYL.jpg',
+    imageWidth: 493,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B00DJVY1PW',
+    slug: 'chemtronics-soder-wick-80-3-5',
+    title: 'Chemtronics Soder-Wick Rosin Braid (#3, 5 ft)',
+    fullTitle: 'CHEMTRONICS 80-3-5 Braid, Desoldering, Rosin SD, 5 ft',
+    brand: 'Chemtronics',
+    category: 'accessory',
+    award: 'Best Desoldering Braid',
+    rank: 67,
+    ourScore: 8.7,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Name-brand rosin braid in a medium width.',
+    excerpt:
+      'Five feet of rosin-fluxed copper braid, 2 mm wide, on a static-dissipative bobbin. It soaks solder off flat pads and out from between pins, which a pump cannot do.',
+    bestFor: 'Clearing bridges and cleaning surface-mount pads.',
+    pros: [
+      'Rosin flux is already in the braid',
+      '2 mm width suits most pads and IC rows',
+      'Static-dissipative bobbin',
+      'Width, flux type and length stated on the listing',
+    ],
+    cons: [
+      'Activated rosin (RA) leaves residue to clean',
+      'Five feet goes quickly on big jobs',
+    ],
+    features: [
+      'Copper desoldering braid, size #3 (green)',
+      '2 mm (0.080") wide, 5 ft long',
+      'Rosin activated (RA) flux',
+      'ESD-safe static-dissipative bobbin',
+    ],
+    verdict:
+      'Braid works or does not work mostly on its flux, and this one comes fluxed from a maker that states what the flux is. Lay it on the solder, press the iron on top, and the braid turns silver as it fills. The 2 mm width is the useful middle: wide enough to clear a row of IC pins, narrow enough to heat quickly. Being an RA rosin, it leaves amber residue; wipe the pads with isopropyl alcohol afterwards.',
+    roundupNote:
+      'Braid for what a pump cannot reach: bridges and flat pads. It comes rosin-fluxed in a 2 mm width that suits most board work. Clean the residue off afterwards.',
+    inTheBox: ['One bobbin of 2 mm rosin desoldering braid, 5 ft'],
+    firstSteps:
+      'Pull out a few centimetres, lay the clean end flat on the solder and press a tinned chisel tip on top of it. When the braid turns silver, lift braid and iron together so it does not solder itself to the pad. Snip off the used end and repeat with fresh braid.',
+    alternatives: [
+      {
+        slug: 'towot-solder-wick-flux-kit',
+        why: 'Ten feet of braid with a tube of no-clean flux, if you would rather not clean rosin residue.',
+      },
+      {
+        slug: 'engineer-ss-03-solder-sucker',
+        why: 'A pump, for emptying through-holes, where braid is slow.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What width of solder wick should I use?',
+        answer:
+          'About as wide as the pad or the row of pins you are clearing. Around 2 mm is a good general size; go narrower for fine surface-mount pads and wider for large joints.',
+      },
+      {
+        question: 'Why does my solder wick not pick up solder?',
+        answer:
+          'Usually not enough heat or not enough flux. Use a chisel tip pressed flat on the braid, use a fresh section of braid, and add flux if the braid is old or unfluxed.',
+      },
+      {
+        question: 'Does rosin wick leave residue?',
+        answer:
+          'Yes, a little amber rosin around the pad. It is removed with isopropyl alcohol and a brush.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41aSBY5ri4L.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B094ZCRXMN',
+    slug: 'yihua-929d-v-desoldering-iron',
+    title: 'YIHUA 929D-V Electric Desoldering Iron',
+    fullTitle:
+      'YIHUA 929D-V Electric Desoldering Soldering Iron Solder Sucker Desoldering Pump with Shorter Charging Handle and Desoldering Nozzles 1.0mm 1.2mm for Through-Hole Desoldering',
+    brand: 'YIHUA',
+    category: 'accessory',
+    award: 'Best Budget Heated Pump',
+    rank: 68,
+    ourScore: 8.4,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'A hollow heated tip and a pump in one hand.',
+    excerpt:
+      'A mains-powered iron with a hollow nozzle and a spring pump built into the handle. The nozzle melts the joint and the pump pulls the solder up through it, so one hand does both jobs.',
+    bestFor: 'Removing headers, sockets and other many-pin through-hole parts.',
+    pros: [
+      'Heats and pumps with one hand',
+      'Two nozzles included: 1.0 mm and 1.2 mm',
+      'Solder collection tube lifts out for cleaning',
+      'Stand, sponge and cleaning pin in the box',
+    ],
+    cons: [
+      'Fixed temperature; no adjustment',
+      'Needs 3–5 minutes to heat up',
+    ],
+    features: [
+      'Hollow heated nozzle with built-in spring pump',
+      '1.0 mm and 1.2 mm nozzles',
+      'Fixed, self-regulated temperature',
+      '110–127 V, US plug',
+    ],
+    verdict:
+      'A step up from a hand pump for anyone pulling parts with many legs. The hollow tip sits over the lead, the solder melts around it, and releasing the pump draws it up into the tube. It is not a vacuum station: the pump is a spring you charge by hand before each joint, and the temperature is fixed, so it suits ordinary through-hole boards more than heavy ground planes. Clean the nozzle with the pin as the instructions say or it will clog.',
+    roundupNote:
+      'For parts with many pins. The hollow tip melts the joint and the built-in spring pump clears it, one hand doing both. Fixed temperature, and it needs regular cleaning.',
+    inTheBox: [
+      'YIHUA 929D-V desoldering iron',
+      'Two nozzles (1.0 mm and 1.2 mm)',
+      'Heat-resistant stand',
+      'Cleaning sponge',
+      'Cleaning pin',
+    ],
+    firstSteps:
+      'Let it heat for the full 3–5 minutes. Charge the pump, place the nozzle over the lead so it sits flat on the pad, wait for the solder to melt, wiggle the lead gently, then release the pump. Push the cleaning pin through the nozzle every few joints, and empty the collection tube once the tool has cooled.',
+    alternatives: [
+      {
+        slug: 'hakko-fr301-desoldering-tool',
+        why: 'Adjustable temperature and a powered vacuum, for regular repair work.',
+      },
+      {
+        slug: 'engineer-ss-03-solder-sucker',
+        why: 'A hand pump used with your own iron: no warm-up, and nothing to plug in.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is the YIHUA 929D-V temperature adjustable?',
+        answer:
+          'No. The listing describes it as plug-and-play with a fixed, automatically regulated temperature, and asks for a 3–5 minute preheat.',
+      },
+      {
+        question: 'Does it have an electric vacuum pump?',
+        answer:
+          'No. The heater is electric, but the suction comes from a spring pump in the handle that you charge by hand before each joint.',
+      },
+      {
+        question: 'Which nozzle size should I use?',
+        answer:
+          'One slightly larger than the component lead: 1.0 mm for ordinary IC and resistor legs, 1.2 mm for thicker header and connector pins.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41JvkZe1C3L.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B07BFVFMS9',
+    slug: 'hakko-fr301-desoldering-tool',
+    title: 'Hakko FR-301 Portable Desoldering Tool',
+    fullTitle: 'Hakko FR301-03/P Portable Desoldering Tool with Precise Temperature Control °F /°C',
+    brand: 'Hakko',
+    category: 'accessory',
+    award: 'Best Desoldering Gun',
+    rank: 69,
+    ourScore: 8.9,
+    priceTier: '$$$',
+    featured: false,
+    tagline: 'The desoldering gun for people who repair boards every week.',
+    excerpt:
+      'A self-contained desoldering gun with temperature control in the handle. Pull the trigger and it draws molten solder out of a through-hole and into a chamber you empty later.',
+    bestFor: 'Frequent repair work: recapping, connector swaps, salvaging parts.',
+    pros: [
+      'Adjustable temperature, set on the handle',
+      'Closed-loop heater for steady heat (per listing)',
+      'Solder recovery chamber is easy to empty',
+      'Quick-change nozzles with a release tool',
+    ],
+    cons: [
+      'Costs many times what a hand pump does',
+      'Listed as non-ESD',
+    ],
+    features: [
+      '140 W, 120 V',
+      'Temperature control built into the handle',
+      'Quick-change nozzle system',
+      'Solder recovery chamber',
+    ],
+    verdict:
+      'This is the tool that turns desoldering from a fiddly two-handed job into point, wait, pull the trigger. Heat and vacuum are in one handpiece with no separate station, and the temperature is adjustable, which matters on boards with heavy copper. It only makes sense if you desolder often; for the odd mistake on a kit, a hand pump and some braid do the same job for a fraction of the money. The listing marks it non-ESD, so take the usual care around static-sensitive parts.',
+    roundupNote:
+      'For regular repair work. Heat and vacuum in one handpiece, with adjustable temperature. Hard to justify for occasional fixes, hard to give up once you recap boards.',
+    inTheBox: ['Hakko FR-301 desoldering tool (see the listing for the nozzle and accessories supplied)'],
+    firstSteps:
+      'Choose a nozzle a little wider than the lead, set the temperature, and let the tool reach it. Seat the nozzle over the lead, wait until you can move the lead freely, then pull the trigger while circling the nozzle slightly. Empty the chamber and clear the nozzle regularly; a clogged nozzle is the usual reason suction drops.',
+    alternatives: [
+      {
+        slug: 'yihua-929d-v-desoldering-iron',
+        why: 'A heated hand-pumped tool at a fraction of the cost, for occasional many-pin parts.',
+      },
+      {
+        slug: 'engineer-ss-03-solder-sucker',
+        why: 'A hand pump, if you desolder a few joints a month.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is a desoldering gun worth it for a hobbyist?',
+        answer:
+          'Only if you desolder a lot: recapping old equipment, swapping connectors, salvaging parts. For fixing the occasional wrong joint, a hand pump and braid are enough.',
+      },
+      {
+        question: 'Does the Hakko FR-301 need a separate station or compressor?',
+        answer:
+          'No. It is a portable tool: the heater, the vacuum and the solder chamber are all in the handpiece, and it plugs straight into the wall.',
+      },
+      {
+        question: 'Can a desoldering gun remove surface-mount parts?',
+        answer:
+          'It is made for through-hole joints. Surface-mount parts are removed with hot air, or with braid and an iron for small ones.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31dNNtc2BiL.jpg',
+    imageWidth: 500,
+    imageHeight: 375,
+    updatedAt: '2026-12-08',
+  },
 
   // ---- Complete kits (iron + consumables in one box) ----
   {
