@@ -1,0 +1,246 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-solder-fume-extractors';
+const group = accessoryGroup('fume-extractors');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// How much you solder decides the unit; the filter column says what it actually cleans.
+const jobs = [
+  {
+    tool: 'Fan',
+    job: 'A kit or two a month',
+    pick: 'KOTTO',
+    filter: 'Carbon',
+    slug: 'kotto-solder-fume-extractor',
+  },
+  {
+    tool: 'Tilt',
+    job: 'Fan aimed up at the joint',
+    pick: 'YIHUA 948DQ-I',
+    filter: 'Two pads',
+    slug: 'yihua-948dq-i-fume-extractor',
+  },
+  {
+    tool: 'Bench',
+    job: 'Regular sessions, fixed bench',
+    pick: 'Hakko FA-400',
+    filter: 'Carbon',
+    slug: 'hakko-fa400-smoke-absorber',
+  },
+  {
+    tool: 'ESD',
+    job: 'Static-sensitive boards',
+    pick: 'Weller WSA350',
+    filter: 'Carbon',
+    slug: 'weller-wsa350-smoke-absorber',
+  },
+  {
+    tool: 'Hose',
+    job: 'Suction at the joint, small desk',
+    pick: 'KQZ B1',
+    filter: 'HEPA + carbon',
+    slug: 'kqz-b1-fume-extractor',
+  },
+  {
+    tool: 'HEPA',
+    job: 'Hours at a time, or no window',
+    pick: 'FumeClear FC-2001A',
+    filter: 'HEPA + carbon',
+    slug: 'fumeclear-fc-2001a-fume-extractor',
+  },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Soldering Accessories', url: '/best-soldering-accessories' },
+  { name: 'Best Solder Fume Extractors', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'Do I need a fume extractor for soldering?',
+    answer:
+      'If you solder indoors more than occasionally, yes. Solder smoke is burnt flux, an airway irritant that rises straight toward your face. A small filter fan beside the board plus an open window is the sensible minimum.',
+  },
+  {
+    question: 'Is a carbon filter fume extractor enough?',
+    answer:
+      'For short hobby sessions, yes. A carbon fan pulls the plume away from your face and takes some of the smell out. It does little for fine particles. If you solder for hours or most days, choose a unit with a particle filter such as HEPA.',
+  },
+  {
+    question: 'What is the difference between a smoke absorber and a fume extractor?',
+    answer:
+      'Sellers use the names loosely. "Smoke absorber" usually means a fan with a carbon filter that sits beside the work. "Fume extractor" often means a unit with a hose and several filter stages. Check the filter description, not the name.',
+  },
+  {
+    question: 'Where should a fume extractor sit?',
+    answer:
+      "Within a hand's width of the joint, beside or behind it, so the smoke is pulled away from you before it rises. Capture drops off quickly with distance.",
+  },
+  {
+    question: 'Do solder fumes contain lead?',
+    answer:
+      'Not in any meaningful amount. Lead does not vaporise at soldering temperatures; the smoke is flux. The lead precaution is hygiene: wash your hands and keep food off the bench.',
+  },
+  {
+    question: 'How often should the filter be replaced?',
+    answer:
+      'It depends on use. Check it every few months and replace it when it darkens or the smell of flux comes back while you solder. On units with a pre-filter, change that more often to protect the main filter.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Solder Fume Extractors (2026)',
+    description:
+      'Solder fume extractors chosen by how much you solder: carbon fans for occasional kits, bench absorbers for regular sessions, and hose units with HEPA filters for long ones.',
+    url: PATH,
+    datePublished: '2026-12-08',
+    dateModified: '2026-12-08',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Solder Fume Extractors (2026): Carbon Fans to HEPA"
+  description={`${items.length} solder fume extractors chosen by how much you solder: carbon fans for occasional kits, bench absorbers for regular use, HEPA hose units for long sessions.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-08"
+  modifiedTime="2026-12-08"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Solder Fume Extractors
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        Solder smoke is burnt flux, and it rises straight into the face of whoever is holding the
+        iron. Every unit on this list pulls it aside. Only some of them filter it. That difference,
+        and how often you solder, decides which one to buy. For the health side, see
+        <a href="/guides/soldering-fume-safety" class="font-semibold text-brand-600 hover:text-brand-700">soldering fume safety</a>.
+      </p>
+      <Byline updated="December 8, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: the kind of unit, how much you solder, and what its filter is -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="fume-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="fume-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">type · use · filter</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.pick}</span>
+                  </span>
+                  <span class="w-16 shrink-0 text-right text-xs leading-tight text-ink-500">
+                    Filter
+                    <span class="block text-sm font-semibold text-ink-800">{j.filter}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          Every unit here returns its air to the room. Open a window as well when you can.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The fume extractors, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose a fume extractor</h2>
+      <h3>Moving smoke is not the same as filtering it</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[560px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Type</th><th scope="col" class="px-4 py-3">Pulls the plume away</th><th scope="col" class="px-4 py-3">Odour</th><th scope="col" class="px-4 py-3">Fine particles</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Carbon fan</th><td class="px-4 py-3">Yes, at close range</td><td class="px-4 py-3">Some</td><td class="px-4 py-3">No</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Bench absorber</th><td class="px-4 py-3">Yes, at close range</td><td class="px-4 py-3">Some</td><td class="px-4 py-3">Only with an added filter</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Hose unit with HEPA</th><td class="px-4 py-3">Yes, at the joint</td><td class="px-4 py-3">Yes</td><td class="px-4 py-3">Yes</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Ducted to outdoors</th><td class="px-4 py-3">Yes, out of the room</td><td class="px-4 py-3" colspan="2">Removed, not filtered. A fixed install, not on this list.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Flux smoke is part gas and part fine particles. Activated carbon takes up some of the gas
+        and smell. It does little for particles, which need a particle filter such as HEPA. Hakko
+        is the one maker here that puts numbers on this: up to 80 percent of odours for the standard
+        carbon filter of the FA-400, and up to 90 percent of particles only with the optional
+        high-efficiency filter.
+      </p>
+      <h3>Distance matters more than power</h3>
+      <p>
+        The YIHUA listing gives an effective range of 10 cm. FumeClear gives 15 cm for a unit with
+        many times the airflow. Whatever you buy, it has to sit within a hand's width of the joint,
+        beside or behind it. A strong unit across the bench catches less than a weak one next to
+        the board.
+      </p>
+      <h3>Filters are the running cost</h3>
+      <p>
+        The filter is the part that does the work, and it wears out. Replace it when it darkens or
+        when the smell of flux comes back. Before buying, check that replacements for that exact
+        model are sold. Two units here soften the first purchase: the YIHUA comes with eight pads,
+        the Weller with one spare filter.
+      </p>
+      <h3>Still open the window</h3>
+      <p>
+        None of these vents outdoors. They clean, more or less well, the air they draw in and hand
+        it back to the room. Fresh air does what no desk filter can, and it is free. Our
+        <a href="/guides/soldering-fume-safety">fume safety guide</a> covers ventilation, lead
+        hygiene and soldering with children.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these units. Airflow, filter grades and percentages on this page are
+        the makers' and sellers' own figures, taken from the listings. Each unit is here because its
+        listing says what the filter is and what comes in the box, and because together they cover
+        every row of the table above. Where a listing leaves something out, the review says so. Our
+        <a href="/how-we-rank">ranking method</a> explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

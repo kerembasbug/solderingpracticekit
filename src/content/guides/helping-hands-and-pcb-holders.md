@@ -64,7 +64,7 @@ Position the board so the joint you are working on is at a comfortable height an
 | **PCB holder / vise** | Boards of any size, flipped repeatedly | Less useful for loose wires |
 | **Silicone mat with holders** | SMD work and small parts | Not for holding wires in the air |
 
-For a first bench, flexible arms with a magnifier — like the [Kaisiking holder](/reviews/kaisiking-helping-hands-magnifier) — cover the most jobs. Add a dedicated PCB holder once you build larger boards or do a lot of rework.
+For a first bench, flexible arms with a magnifier — like the [Kaisiking holder](/reviews/kaisiking-helping-hands-magnifier) — cover the most jobs. Add a dedicated PCB holder once you build larger boards or do a lot of rework. The [helping hands and PCB holder list](/best-helping-hands-for-soldering) has one pick for each row of this table.
 
 ## Holding different kinds of work
 

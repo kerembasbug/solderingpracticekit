@@ -40,6 +40,33 @@ export const ACCESSORY_GROUPS = [
     ],
   },
   {
+    key: 'fume-extractors',
+    label: 'Fume Extractors',
+    href: '/best-solder-fume-extractors',
+    slugs: [
+      'kotto-solder-fume-extractor',
+      'yihua-948dq-i-fume-extractor',
+      'hakko-fa400-smoke-absorber',
+      'weller-wsa350-smoke-absorber',
+      'kqz-b1-fume-extractor',
+      'fumeclear-fc-2001a-fume-extractor',
+    ],
+  },
+  {
+    key: 'holders',
+    label: 'Helping Hands & PCB Holders',
+    href: '/best-helping-hands-for-soldering',
+    slugs: [
+      'kaisiking-helping-hands-magnifier',
+      'kotto-four-arm-helping-hands',
+      'neiko-01902-helping-hand',
+      'noevsbig-dual-clamp-helping-hands',
+      'noah-rotating-pcb-holder',
+      'stickvise-pcb-vise',
+      'hakko-omnivise-pcb-holder',
+    ],
+  },
+  {
     key: 'essentials',
     label: 'Soldering Accessories',
     href: '/best-soldering-accessories',

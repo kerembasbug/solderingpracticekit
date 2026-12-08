@@ -79,6 +79,8 @@ Position matters as much as the device: an extractor works best close to the joi
 - **Replaceable filters:** check they are available and inexpensive, and replace them when they darken or the smell returns.
 - **Noise:** you will run it for whole sessions, so a quieter fan matters.
 
+Our [fume extractor list](/best-solder-fume-extractors) sorts six units by how much you solder, from a carbon fan to a hose unit with a HEPA filter.
+
 ## The other soldering hazards
 
 Fumes are the easiest hazard to ignore, but not the only one:

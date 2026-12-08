@@ -1,0 +1,252 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-helping-hands-for-soldering';
+const group = accessoryGroup('holders');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// What you are holding decides the holder: wires need clips, boards need edges gripped.
+const jobs = [
+  {
+    tool: 'Arms',
+    job: 'First bench: boards and wires',
+    pick: 'Kaisiking, with magnifier',
+    holds: 'Board + wires',
+    slug: 'kaisiking-helping-hands-magnifier',
+  },
+  {
+    tool: '4-arm',
+    job: 'Wire splices and connectors',
+    pick: 'KOTTO four-arm',
+    holds: 'Board + wires',
+    slug: 'kotto-four-arm-helping-hands',
+  },
+  {
+    tool: 'Clips',
+    job: 'Two wires, very little money',
+    pick: 'NEIKO 01902',
+    holds: 'Wires',
+    slug: 'neiko-01902-helping-hand',
+  },
+  {
+    tool: 'Clamp',
+    job: 'Arms that lock in place',
+    pick: 'NOEVSBIG dual-clamp',
+    holds: 'Board + wire',
+    slug: 'noevsbig-dual-clamp-helping-hands',
+  },
+  {
+    tool: 'Frame',
+    job: 'Through-hole boards you flip',
+    pick: 'Noah rotating frame',
+    holds: 'Board',
+    slug: 'noah-rotating-pcb-holder',
+  },
+  {
+    tool: 'Vise',
+    job: 'Surface-mount, board lies flat',
+    pick: 'Stickvise',
+    holds: 'Board',
+    slug: 'stickvise-pcb-vise',
+  },
+  {
+    tool: 'Level',
+    job: 'Rework on a level board',
+    pick: 'Hakko Omnivise',
+    holds: 'Board',
+    slug: 'hakko-omnivise-pcb-holder',
+  },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Soldering Accessories', url: '/best-soldering-accessories' },
+  { name: 'Best Helping Hands', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'What are helping hands for soldering?',
+    answer:
+      'A weighted base with clips or clamps on adjustable arms that holds a board, wire or part steady. Soldering takes one hand for the iron and one for the solder, so the holder is the third hand.',
+  },
+  {
+    question: 'Helping hands or a PCB holder: which should I buy first?',
+    answer:
+      'Helping hands. Flexible arms hold boards, wires and connectors, so they cover the most jobs. Add a PCB holder when board work becomes the main thing: a rotating frame for through-hole kits, a low vise for surface-mount.',
+  },
+  {
+    question: 'What holder is best for surface-mount soldering?',
+    answer:
+      'One that keeps the board flat on the desk, such as a low-profile PCB vise. Your wrists rest on the table and the board does not bounce, which matters more for small parts than reaching both sides.',
+  },
+  {
+    question: 'Why do my helping hands sag or tip over?',
+    answer:
+      'Arms sag because gooseneck and ball joints hold by friction; tighten them, or choose screw-locked arms. Stands tip when the work hangs out past the base. Keep the joint you are soldering over the base.',
+  },
+  {
+    question: 'Do alligator clips damage circuit boards?',
+    answer:
+      'Bare metal jaws can mark a board edge or bend a thin board if overtightened. Sleeve the jaws with heat-shrink or silicone tubing, clamp on the edge, and use only enough pressure to hold.',
+  },
+  {
+    question: 'Do I need a magnifier on helping hands?',
+    answer:
+      'For wires and ordinary through-hole joints, good light is enough. A magnifier helps with fine-pitch and surface-mount parts and with checking finished joints.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Helping Hands and PCB Holders for Soldering (2026)',
+    description:
+      'Helping hands and PCB holders chosen by what you hold: clips and flexible arms for wires, a rotating frame for through-hole boards, a low vise for surface-mount work.',
+    url: PATH,
+    datePublished: '2026-12-08',
+    dateModified: '2026-12-08',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Helping Hands for Soldering (2026) & PCB Holders"
+  description={`${items.length} helping hands and PCB holders chosen by what you hold: flexible arms for wires, a rotating frame for through-hole boards, a low vise for surface-mount.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-08"
+  modifiedTime="2026-12-08"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Helping Hands and PCB Holders
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        Soldering takes one hand for the iron and one for the solder. Something else has to hold
+        the work. What that should be depends on what you are holding: a wire, a through-hole board
+        you keep flipping, or a surface-mount board that must lie flat. This list has a holder for
+        each. For how to use them, see
+        <a href="/guides/helping-hands-and-pcb-holders" class="font-semibold text-brand-600 hover:text-brand-700">helping hands and PCB holders explained</a>.
+      </p>
+      <Byline updated="December 8, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: the kind of holder, the job, and what it can hold -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="holder-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="holder-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">holder · job · holds</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.pick}</span>
+                  </span>
+                  <span class="w-16 shrink-0 text-right text-xs leading-tight text-ink-500">
+                    Holds
+                    <span class="block text-sm font-semibold text-ink-800">{j.holds}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          Bare metal clips? Sleeve the jaws with heat-shrink before they touch a board.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The holders, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose a holder</h2>
+      <h3>Match the holder to the work</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[560px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Holder</th><th scope="col" class="px-4 py-3">Good at</th><th scope="col" class="px-4 py-3">Weak at</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Two-clip stand</th><td class="px-4 py-3">Joining two wires</td><td class="px-4 py-3">A board plus the part going onto it</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Flexible arms</th><td class="px-4 py-3">Boards with wires, odd shapes</td><td class="px-4 py-3">Arms can drift under weight</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Screw-locked clamps</th><td class="px-4 py-3">Holding one position firmly</td><td class="px-4 py-3">Slower to reposition; two clamps</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Rotating frame</th><td class="px-4 py-3">Through-hole boards, both sides</td><td class="px-4 py-3">Wires; fine surface-mount work</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Low vise</th><td class="px-4 py-3">Surface-mount, probing, rework</td><td class="px-4 py-3">Wires; turning the board over</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Level board holder</th><td class="px-4 py-3">Rework at a set height</td><td class="px-4 py-3">Wires; desk space</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Most benches end up with two holders: something with arms for wires and connectors, and
+        something that grips a board by its edges. If you are building
+        <a href="/best-soldering-practice-kits">practice kits</a>, start with arms and add a
+        rotating frame when flipping the board starts to annoy you.
+      </p>
+      <h3>A holder that tips is worse than none</h3>
+      <p>
+        Listings rarely give the weight of the base, which is the number that matters. Whatever you
+        buy, keep the joint you are soldering over the base and not out at the end of a long arm.
+        If a stand still creeps across the bench, a silicone mat under it helps.
+      </p>
+      <h3>Protect the board</h3>
+      <p>
+        Bare alligator clips can mark a board edge and pull heat out of a joint. Sleeve the jaws
+        with heat-shrink, clamp on the edge instead of across parts, and hold wires about 2 cm back
+        from the joint. The <a href="/guides/helping-hands-and-pcb-holders">holder guide</a> has
+        more on technique.
+      </p>
+      <h3>Do you need the magnifier?</h3>
+      <p>
+        Two holders here have one: the Kaisiking, and the NEIKO at 2x. For wires and through-hole
+        joints, good light does more than a small lens. For fine-pitch parts, neither lens replaces
+        a proper magnifier lamp or a microscope.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these holders. Sizes, materials and features on this page come from
+        the listings. Each holder is here because it does a different job from the others, so the
+        list covers every row of the table above. Where a listing leaves out a measurement, the
+        review says so. Our <a href="/how-we-rank">ranking method</a> explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

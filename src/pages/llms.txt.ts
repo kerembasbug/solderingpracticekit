@@ -46,6 +46,8 @@ ${SITE.name} is an independent review and buying-guide site for soldering practi
 - [Best Solder Wire for Electronics](${origin}/best-solder-wire-for-electronics): Solder wire chosen by job, with alloy, diameter, flux content and iron setting for each.
 - [Best Flux for Soldering](${origin}/best-flux-for-soldering): Paste, syringe, pen, tack and liquid flux matched to the job, with which residue to clean.
 - [Best Desoldering Tools](${origin}/best-desoldering-tools): Pumps, braid, a heated pump and a desoldering gun, matched to the kind of joint.
+- [Best Solder Fume Extractors](${origin}/best-solder-fume-extractors): Carbon fans, bench absorbers and hose units with HEPA filters, chosen by how much you solder.
+- [Best Helping Hands for Soldering](${origin}/best-helping-hands-for-soldering): Helping hands, a rotating PCB frame, a low PCB vise and a level board holder, matched to what you hold.
 - [Best Soldering Kits for Kids & Teens](${origin}/best-soldering-kits-for-kids): Safe, fun STEM builds ranked for younger makers.
 - [Best Soldering Kits for Teens](${origin}/best-soldering-kits-for-teens): Harder builds for 13–17-year-olds — game consoles, speakers, radios and surface-mount practice.
 - [Best Electronics Kits for Adults](${origin}/best-electronics-kits-for-adults): Ten soldering builds for adults that are worth finishing.

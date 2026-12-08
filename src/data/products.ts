@@ -3386,6 +3386,797 @@ export const PRODUCTS: Product[] = [
     imageHeight: 375,
     updatedAt: '2026-12-08',
   },
+  {
+    asin: 'B0B4CB151F',
+    slug: 'yihua-948dq-i-fume-extractor',
+    title: 'YIHUA 948DQ-I Fume Extractor',
+    fullTitle: 'YIHUA 948DQ-I Solder Fume Extractor with Tiltable Angle, Dual-filtering',
+    brand: 'YIHUA',
+    category: 'accessory',
+    award: 'Best Tilting Fume Extractor',
+    rank: 70,
+    ourScore: 8.5,
+    priceTier: '$',
+    featured: false,
+    tagline: 'A filter fan that tilts toward the joint, with a box of spare pads.',
+    excerpt:
+      'A desk fan with filter pads front and rear, a stand that tilts up to 30° and side fenders that narrow the airflow. The listing puts eight filter pads in the box.',
+    bestFor: 'Small benches where the fan has to be aimed at the work.',
+    pros: [
+      'Stand tilts up to 30° (per listing)',
+      'Filter pads on both the front and the rear',
+      'Eight filter pads included',
+      'Side fenders to cut stray airflow',
+    ],
+    cons: [
+      'Listing gives an effective range of only 10 cm',
+      'Listing does not say what the filter pads are made of',
+      'Made for 110–127 V outlets only',
+    ],
+    features: [
+      'Front and rear filter pads',
+      '30° tilting stand',
+      'Two side fenders',
+      '5-blade fan, 110–127 V',
+    ],
+    verdict:
+      'The 948DQ-I answers the usual complaint about cheap smoke absorbers: the fan sits flat on the desk while the smoke rises somewhere else. The stand tilts the intake toward the joint and the fenders stop air being pulled in from the sides. The listing is plain about reach, 10 cm in a straight line, so the fan has to sit right next to the board. It does not say what the pads are made of, so judge it as a plume-control fan with a filter, not as a rated filter unit. Eight pads in the box means the filters get changed when they should be.',
+    roundupNote:
+      'A fan you can aim. The stand tilts 30°, filter pads sit front and rear, and eight pads come in the box. Per the listing it has to sit within 10 cm of the joint.',
+    inTheBox: ['948DQ-I fume extractor', '8 filter pads (front and rear)', '2 fenders', 'Tiltable stand'],
+    firstSteps:
+      "Fit the stand and fenders, then place the fan beside the board with the intake no more than a hand's width from the joint. Tilt it so the plume bends toward the filter as soon as it leaves the joint. Switch it on before the iron touches solder. Swap the pads when they darken or the bench starts to smell of flux again.",
+    alternatives: [
+      {
+        slug: 'kotto-solder-fume-extractor',
+        why: 'The simpler fan, if you do not need the tilt or the spare pads.',
+      },
+      {
+        slug: 'kqz-b1-fume-extractor',
+        why: 'A hose unit with a HEPA cartridge, if you want particles filtered as well as odour.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How close does the YIHUA 948DQ-I need to be?',
+        answer:
+          'The listing says it works on fumes within 10 cm in a straight line. In practice that means right beside the board, with the stand tilted toward the joint.',
+      },
+      {
+        question: 'How many filters come with the YIHUA 948DQ-I?',
+        answer: 'Eight filter pads, per the listing, for the front and the rear of the fan.',
+      },
+      {
+        question: 'What are the fenders for?',
+        answer:
+          'They are side panels that stop the fan drawing air in from the sides, so more of its pull is directed at the smoke in front of it.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41CKoL7KogL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B00FZPSEY4',
+    slug: 'hakko-fa400-smoke-absorber',
+    title: 'Hakko FA-400 Smoke Absorber',
+    fullTitle: 'Hakko FA400-04 - Smoke Absorber',
+    brand: 'Hakko',
+    category: 'accessory',
+    award: 'Best Bench Smoke Absorber',
+    rank: 71,
+    ourScore: 8.6,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'The bench absorber with a filter spec you can read.',
+    excerpt:
+      'A benchtop smoke absorber that works standing up or lying flat. Hakko states what the filters do: the standard carbon filter takes out up to 80 percent of odours, and an optional filter handles particles.',
+    bestFor: 'Regular soldering sessions at a fixed bench.',
+    pros: [
+      'Works upright or laid flat (per listing)',
+      'Maker states what the filter removes',
+      'Optional high-efficiency particle filter',
+      'Filters are easy to replace (per listing)',
+    ],
+    cons: [
+      'The standard filter targets odour, not particles',
+      'The particle filter is a separate purchase',
+      'Listing gives no airflow or noise figure',
+    ],
+    features: [
+      'Upright or low-profile position',
+      'A1001 activated carbon filter',
+      'Optional 999-198 high-efficiency filter',
+      'Replaceable filters',
+    ],
+    verdict:
+      'Most smoke absorbers promise to remove harmful fumes and leave it there. Hakko gives numbers: the standard A1001 carbon filter absorbs up to 80 percent of odours, and the optional 999-198 filter removes up to 90 percent of airborne particles. That tells you what you are buying, including its limits. Laid flat it sits low beside the board, which is where an absorber catches the most. The listing gives no airflow or noise figure.',
+    roundupNote:
+      'Hakko states what the filters do: up to 80% of odours with the standard carbon filter, up to 90% of particles with the optional one. Stands up or lies flat beside the board.',
+    inTheBox: ['Hakko FA400-04 smoke absorber', 'Carbon filter'],
+    firstSteps:
+      "Try it lying flat first: the intake ends up level with the board, close to where the smoke starts. Keep it within a hand's width of the joint. If you solder for hours at a time, order the high-efficiency filter with it, since the standard one targets odour. Replace filters when they discolour.",
+    alternatives: [
+      {
+        slug: 'weller-wsa350-smoke-absorber',
+        why: 'A bench absorber listed as ESD safe, with a spare filter in the box.',
+      },
+      {
+        slug: 'fumeclear-fc-2001a-fume-extractor',
+        why: 'A hose unit with HEPA and carbon, if you want particles filtered as standard.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the Hakko FA-400 filter particles?',
+        answer:
+          'With the standard A1001 carbon filter it targets odour: up to 80 percent, per the listing. The optional 999-198 high-efficiency filter is the one rated for particles, up to 90 percent.',
+      },
+      {
+        question: 'Can the Hakko FA-400 lie flat?',
+        answer:
+          'Yes. The listing describes two positions: vertical, standing up, and low-profile, lying down.',
+      },
+      {
+        question: 'Is a smoke absorber enough on its own?',
+        answer:
+          'For hobby sessions it keeps the plume out of your face and takes the edge off the smell. It returns the air to the room, so open a window as well when you can.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41pVuWaJkXL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B000EM74SK',
+    slug: 'weller-wsa350-smoke-absorber',
+    title: 'Weller WSA350 Smoke Absorber',
+    fullTitle: 'Weller Genuine 120v Bench Top Smoke Absorber | WSA350',
+    brand: 'Weller',
+    category: 'accessory',
+    award: 'Best ESD-Safe Smoke Absorber',
+    rank: 72,
+    ourScore: 8.3,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'An ESD-safe bench absorber that ships with a spare filter.',
+    excerpt:
+      'A 120 V benchtop smoke absorber with a replaceable activated-carbon filter. The listing marks it ESD safe and includes one replacement filter.',
+    bestFor: 'Benches where static-sensitive boards are the normal work.',
+    pros: [
+      'Listed as ESD safe',
+      'One replacement filter included (WSA350F)',
+      'Fan described as quiet in the listing',
+      'Replaceable carbon filter',
+    ],
+    cons: [
+      'Carbon filter only; no particle stage listed',
+      'No airflow figure on the listing',
+      '120 V only',
+    ],
+    features: [
+      'Activated-carbon filter',
+      'ESD safe (per listing)',
+      '120 V benchtop unit',
+      'Spare WSA350F filter included',
+    ],
+    verdict:
+      'The WSA350 does one thing: a fan pulls the plume through a carbon filter. What sets it apart on the listing is the ESD-safe marking, which matters if the boards on your bench carry static-sensitive chips, and the spare filter in the box. The listing is short. It gives no airflow figure and names no particle filter, so treat it as an odour and plume-control tool like the other carbon units here.',
+    roundupNote:
+      'Listed as ESD safe, with a spare carbon filter in the box. A plain carbon absorber otherwise: the listing gives no airflow figure and no particle stage.',
+    inTheBox: ['Weller WSA350 smoke absorber', 'One replacement filter (WSA350F)'],
+    firstSteps:
+      'Stand it beside the board, intake facing the joint, as close as the work allows. Turn it on before you start. Write the date on a filter when you fit it; carbon fades gradually, and a date is easier to judge than colour.',
+    alternatives: [
+      {
+        slug: 'hakko-fa400-smoke-absorber',
+        why: 'A bench absorber that lies flat and has an optional particle filter.',
+      },
+      {
+        slug: 'kotto-solder-fume-extractor',
+        why: 'A basic carbon fan, if ESD-safe housing is not something you need.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is the Weller WSA350 ESD safe?',
+        answer:
+          'The listing says so. ESD-safe housing matters when the unit sits next to boards with static-sensitive parts.',
+      },
+      {
+        question: 'Does the Weller WSA350 come with a spare filter?',
+        answer: 'Yes, per the listing: one replacement WSA350F filter is included.',
+      },
+      {
+        question: 'What does a carbon filter remove from solder smoke?',
+        answer:
+          'Activated carbon takes up part of the gases and smell in flux smoke. It does little for fine particles; that takes a particle filter such as HEPA.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31ZySamPNsL.jpg',
+    imageWidth: 500,
+    imageHeight: 333,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B0H4H48FXQ',
+    slug: 'kqz-b1-fume-extractor',
+    title: 'KQZ B1 Fume Extractor',
+    fullTitle: 'KQZ B1 Solder Fume Extractor 168m³/h Smoke Absorber with H13 HEPA',
+    brand: 'KQZ',
+    category: 'accessory',
+    award: 'Best Compact Hose Extractor',
+    rank: 73,
+    ourScore: 8.4,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'A hose and a hood put the suction at the joint.',
+    excerpt:
+      'A small metal-bodied extractor with a flexible hose and hood. Air passes a pre-filter and then an H13 HEPA and activated-carbon cartridge, per the listing.',
+    bestFor: 'Catching smoke at the joint on a bench with little free space.',
+    pros: [
+      'Hose and hood reach over the work',
+      'H13 HEPA and carbon cartridge (per listing)',
+      'Five pre-filters included',
+      '110–220 V input',
+    ],
+    cons: [
+      'Listing gives no noise figure',
+      'Listing gives no capture distance',
+      'Costs more than a basic carbon fan',
+    ],
+    features: [
+      '168 m³/h airflow (per listing)',
+      '9 mm pre-filter, then H13 HEPA and carbon cartridge',
+      '66 mm flexible hose with hood',
+      'Metal body, 110–220 V',
+    ],
+    verdict:
+      'Fan-type absorbers wait for smoke to drift to them. A hose unit goes and gets it: the hood sits over the joint and what the iron raises goes straight into the filter. The B1 pairs that with a thick pre-filter and an H13 HEPA and carbon cartridge, so it deals with particles as well as smell. The figures are the seller’s, and the listing leaves out noise and capture distance. As the smaller of the two hose units here, it is the easier one to fit on a crowded bench.',
+    roundupNote:
+      'The compact hose unit. The hood sits over the joint and the air passes a pre-filter and an H13 HEPA and carbon cartridge, per the listing.',
+    inTheBox: ['Fume extractor', '5 pre-filters', 'H13 HEPA filter', 'Hose and hood', 'Power cable and manual'],
+    firstSteps:
+      'Fit a pre-filter and the main cartridge, attach the hose and hood, and bend the hose so the hood sits just above and behind the joint. The pre-filter catches the sticky flux residue first; change it often and the cartridge behind it lasts longer.',
+    alternatives: [
+      {
+        slug: 'fumeclear-fc-2001a-fume-extractor',
+        why: 'The larger hose unit, with three speeds and a stated 15 cm working range.',
+      },
+      {
+        slug: 'yihua-948dq-i-fume-extractor',
+        why: 'A tilting filter fan, if you only need the plume pulled aside.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What does H13 HEPA mean on a fume extractor?',
+        answer:
+          'H13 is a HEPA grade for filters that trap nearly all fine particles passing through them. In a solder fume extractor it is the stage that catches the particle part of flux smoke, which a carbon filter alone does not.',
+      },
+      {
+        question: 'Why does a hose extractor catch more than a fan?',
+        answer:
+          'Capture falls off quickly with distance. A hood on a hose sits a few centimetres from the joint, so the smoke is caught before it spreads.',
+      },
+      {
+        question: 'How often do the filters need changing?',
+        answer:
+          'The listing gives no interval. Change the pre-filter when it is visibly dirty and the main cartridge when suction drops or the flux smell comes back.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/418wEEX+yiL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B0D7ZRX985',
+    slug: 'fumeclear-fc-2001a-fume-extractor',
+    title: 'FumeClear FC-2001A Fume Extractor',
+    fullTitle: 'FumeClear FC-2001A Solder Fume Extractor, 2-in-1 H13 HEPA Activated Carbon',
+    brand: 'FumeClear',
+    category: 'accessory',
+    award: 'Best Filtering Fume Extractor',
+    rank: 74,
+    ourScore: 8.7,
+    priceTier: '$$$',
+    featured: false,
+    tagline: 'HEPA and carbon in a metal box, for people who solder for hours.',
+    excerpt:
+      'A desktop extractor with a hose and hood, three speeds and a combined H13 HEPA and activated-carbon filter. The listing gives airflow of 120–180 m³/h and a working range of 15 cm.',
+    bestFor: 'Long or frequent sessions, and rooms you cannot air out.',
+    pros: [
+      'H13 HEPA plus activated carbon (per listing)',
+      'Three speeds, 120–180 m³/h',
+      'Stated working range of 15 cm',
+      'Metal housing, 100–240 V',
+    ],
+    cons: [
+      'The most expensive unit on this list',
+      'Takes more desk space than a fan',
+      'Replacement main filters are a running cost',
+    ],
+    features: [
+      '2-in-1 H13 HEPA and carbon main filter',
+      '5 pre-filters included',
+      'Semi-rigid hose with hood',
+      '3-speed brushless motor',
+    ],
+    verdict:
+      'This is the unit on the list that filters solder smoke instead of mostly moving it. A carbon fan pulls the plume aside and takes some of the smell out. The FC-2001A draws it through a hood, a pre-filter and a combined H13 HEPA and carbon filter inside a closed metal housing. The listing backs that with figures: 120–180 m³/h over three speeds, a 15 cm working range, and carbon with a stated iodine value. It costs several times what a fan does and the filters are a running cost, so it suits people who solder often or for long stretches. For a kit a month, a fan and an open window still do the job.',
+    roundupNote:
+      'The one that filters instead of mostly moving smoke: hood, pre-filter, then H13 HEPA and carbon in a metal housing. Three speeds and a 15 cm working range, per the listing.',
+    inTheBox: ['FC-2001A fume extractor', '5 pre-filters', '2-in-1 main filter', 'Hose and hood', 'Power cord and manual'],
+    firstSteps:
+      'Set the unit at the back of the bench and bring the hood to within 15 cm of the joint, behind it, so the smoke is pulled away from you. Start on the lowest speed that visibly bends the plume into the hood. Replace pre-filters as they load up; they protect the main filter.',
+    alternatives: [
+      {
+        slug: 'kqz-b1-fume-extractor',
+        why: 'A smaller hose unit with an H13 cartridge, taking less desk space.',
+      },
+      {
+        slug: 'hakko-fa400-smoke-absorber',
+        why: 'A bench absorber, if odour control beside the board is enough.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is a HEPA fume extractor worth it for hobby soldering?',
+        answer:
+          'For a few short sessions a month, a carbon fan and an open window are enough. A HEPA unit makes sense when you solder for hours, solder most days, or work in a room with no good way to ventilate.',
+      },
+      {
+        question: 'What airflow does the FumeClear FC-2001A have?',
+        answer: 'The listing gives 120–180 m³/h, roughly 70–106 CFM, across three speed settings.',
+      },
+      {
+        question: 'Does a filtering extractor replace ventilation?',
+        answer:
+          'It cleans the air it draws in and returns it to the room. Fresh air is still worth having, so open a window when you can.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41NY6Ob0BTL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B01LJO45W4',
+    slug: 'stickvise-pcb-vise',
+    title: 'Stickvise PCB Vise',
+    fullTitle: 'Stickvise PCB Vise with Standard Nylon Jaws Grey',
+    brand: 'Stickvise',
+    category: 'accessory',
+    award: 'Best PCB Vise',
+    rank: 75,
+    ourScore: 8.6,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Holds the board flat on the desk, so your hands can rest.',
+    excerpt:
+      'A low-profile vise that grips a circuit board by its edges and keeps it flat at table level. Nylon jaws are standard, and the maker sells heat-proof and aluminium jaws for it.',
+    bestFor: 'Surface-mount soldering, rework and probing on a flat board.',
+    pros: [
+      'Board sits flat at table level',
+      'Low profile, so wrists rest on the desk',
+      'Jaws can be swapped or 3D-printed',
+      'Heat-proof PTFE jaws available',
+    ],
+    cons: [
+      'Does not hold wires or loose parts',
+      'Board has to be re-clamped to turn it over',
+      'Standard jaws are nylon, not heat-proof',
+    ],
+    features: [
+      'Low-profile PCB vise',
+      'Standard nylon jaws',
+      'Optional PTFE and aluminium jaws',
+      'Optional PartLift for through-hole parts',
+    ],
+    verdict:
+      'Most holders lift the board into the air. For surface-mount work that is the wrong place: you want the board flat and your wrists on the desk, and that is all the Stickvise does. Two jaws grip the board edges and the whole thing sits low on the table. It is a single-purpose tool. It will not hold a wire or turn a board over, so it sits next to a set of helping hands instead of replacing them. The standard jaws are nylon; the maker sells PTFE jaws for work that puts heat near the board edge.',
+    roundupNote:
+      'For surface-mount work. It holds the board flat at desk height so your wrists can rest, and does nothing else. Pair it with helping hands for wires.',
+    inTheBox: ['One assembled Stickvise', 'Standard nylon jaws'],
+    firstSteps:
+      "Open the jaws to the board width and clamp the board by two opposite edges. Keep the iron away from the nylon jaws; if you often work close to the board edge, fit the PTFE jaws. For through-hole parts soldered upside down, the maker's PartLift accessory supports them from below.",
+    alternatives: [
+      {
+        slug: 'hakko-omnivise-pcb-holder',
+        why: 'A raised, ESD-safe board holder with adjustable height.',
+      },
+      {
+        slug: 'kaisiking-helping-hands-magnifier',
+        why: 'Flexible arms and a magnifier, for wires and odd-shaped parts.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is a Stickvise used for?',
+        answer:
+          'Holding a circuit board flat on the desk for soldering, rework, probing and testing. It is most useful for surface-mount parts, where a steady hand matters more than reaching both sides.',
+      },
+      {
+        question: 'Can the Stickvise jaws take heat?',
+        answer:
+          'The standard jaws are nylon. The maker sells a high-temperature PTFE jaw set for work that puts heat near the jaws.',
+      },
+      {
+        question: 'Does a PCB vise replace helping hands?',
+        answer:
+          'No. A vise holds boards; helping hands hold wires, connectors and loose parts. Many benches have both.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31MrDDe5pjL.jpg',
+    imageWidth: 500,
+    imageHeight: 307,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B000B61IHW',
+    slug: 'hakko-omnivise-pcb-holder',
+    title: 'Hakko Omnivise PCB Holder',
+    fullTitle: 'Hakko C1390C#2',
+    brand: 'Hakko',
+    category: 'accessory',
+    award: 'Best Board Holder for Rework',
+    rank: 76,
+    ourScore: 8.5,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Holds a board level, at five heights, with padded ESD-safe jaws.',
+    excerpt:
+      'A board holder built to keep printed circuit boards level during rework. The listing gives five height settings, 360° use, padded jaws and ESD-safe construction.',
+    bestFor: 'Rework and repair on boards that must stay level.',
+    pros: [
+      'Holds boards level (per listing)',
+      'Five height settings',
+      'Padded jaws protect board edges',
+      'ESD safe',
+    ],
+    cons: [
+      'The listing title is only a part number',
+      'No board size given in figures',
+      'Does not hold wires',
+    ],
+    features: [
+      'Level board holder for rework',
+      'Five height settings, 360° use',
+      'Padded jaws',
+      'ESD-safe construction',
+    ],
+    verdict:
+      'The Omnivise is a rework tool. Hakko designed it to hold a board level while you work on it, with padded jaws that protect the edges and ESD-safe materials. Five height settings let you set the board low for soldering or higher for access underneath. The Amazon listing is thin: the title is just the part number C1390C, it asks buyers to read the full description before ordering, and it says the vise takes any board size without giving a figure. Read it through before you buy.',
+    roundupNote:
+      'A rework holder from Hakko: board held level, five heights, padded ESD-safe jaws. The listing is sparse, so read the description before ordering.',
+    inTheBox: ['Hakko C1390C Omnivise (see the listing for exact contents)'],
+    firstSteps:
+      'Set the height first, then clamp the board by two opposite edges with just enough pressure to stop it moving. Keep the board level when working with hot air or liquid flux, so nothing runs or slides.',
+    alternatives: [
+      {
+        slug: 'stickvise-pcb-vise',
+        why: 'A low vise that keeps the board flat on the desk.',
+      },
+      {
+        slug: 'noah-rotating-pcb-holder',
+        why: 'A rotating frame, if you flip through-hole boards often.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the Hakko Omnivise?',
+        answer:
+          'A circuit board holder, part number C1390C. Per the listing it holds boards level for rework, adjusts to five heights and is ESD safe with padded jaws.',
+      },
+      {
+        question: 'What size boards does the Omnivise hold?',
+        answer:
+          'The listing says it can accommodate any board size and gives no measurements. If your boards are unusually large or small, check the description and the questions on the listing first.',
+      },
+      {
+        question: 'Why does an ESD-safe holder matter?',
+        answer:
+          'A holder touches the board the whole time you work. ESD-safe materials are made so they do not build up a static charge that could discharge into sensitive parts.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/316mHC1aQkL.jpg',
+    imageWidth: 500,
+    imageHeight: 375,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B07MDKXNPC',
+    slug: 'kotto-four-arm-helping-hands',
+    title: 'KOTTO Four-Arm Helping Hands',
+    fullTitle: 'KOTTO Helping Hands Soldering, Third Hand Soldering Tool PCB Holder 4 Arms',
+    brand: 'KOTTO',
+    category: 'accessory',
+    award: 'Best Four-Arm Helping Hands',
+    rank: 77,
+    ourScore: 8.4,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Four gooseneck arms on a weighted base, and nothing else to adjust.',
+    excerpt:
+      'Four bendable metal arms with rotating stainless steel alligator clips, on a weighted base with rubber feet. No magnifier and no lamp.',
+    bestFor: 'Wire splices, connectors and small boards.',
+    pros: [
+      'Four flexible metal gooseneck arms',
+      'Clips rotate 360° (per listing)',
+      'Weighted base with anti-slip rubber feet',
+      'Stainless steel clips',
+    ],
+    cons: [
+      'No magnifier or light',
+      'Bare metal jaws can mark a board',
+      'Listing gives no arm length or base size',
+    ],
+    features: [
+      'Four gooseneck arms',
+      'Rotating stainless steel alligator clips',
+      'Weighted steel base',
+      'Anti-slip rubber feet',
+    ],
+    verdict:
+      'This is helping hands reduced to the useful part: four arms, four clips, a heavy base. Two arms hold a board while the other two hold the wire or connector going onto it, which a two-clip stand cannot do. There is no magnifier, so it suits wire and connector work and larger through-hole boards more than fine-pitch parts. The clips are bare stainless steel; sleeve them with heat-shrink before gripping a board you care about.',
+    roundupNote:
+      'Four arms, four clips, a heavy base. Two arms hold the board and two hold what goes onto it. No magnifier, and the bare clips want sleeving.',
+    inTheBox: ['Weighted base with four gooseneck arms', 'Four alligator clips'],
+    firstSteps:
+      'Bend the arms into position before clipping anything, then make small corrections at the clips. Hold wires about 2 cm from the joint so the clips do not pull heat away. Keep the work over the base, not out to one side.',
+    alternatives: [
+      {
+        slug: 'kaisiking-helping-hands-magnifier',
+        why: 'The same idea with a magnifier added.',
+      },
+      {
+        slug: 'noevsbig-dual-clamp-helping-hands',
+        why: 'Arms that lock with screws, if gooseneck arms drift on you.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are four arms better than two?',
+        answer:
+          'For board work, yes. Two arms can hold a board or two wires. Four can hold the board and the wire or part being soldered to it at the same time.',
+      },
+      {
+        question: 'Do helping hands need a magnifier?',
+        answer:
+          'Not for wires, connectors and ordinary through-hole joints, where good light is enough. A magnifier earns its place on fine or surface-mount work.',
+      },
+      {
+        question: 'How do I stop the clips marking a board?',
+        answer:
+          'Slide heat-shrink or silicone tubing over the jaws, and clamp on the board edge instead of across components.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/418btSMjrDL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B0CY4DRHWK',
+    slug: 'noah-rotating-pcb-holder',
+    title: 'Noah Rotating PCB Holder',
+    fullTitle:
+      'Noah Adjustable PCB Holder Circuit Board Clamp Rotating Holder Tool for Soldering Desoldering, Soldering Repair Tool 360 Degree Rotation',
+    brand: 'Noah',
+    category: 'accessory',
+    award: 'Best Rotating PCB Frame',
+    rank: 78,
+    ourScore: 8.3,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Clamp a board once, then flip it as often as you need.',
+    excerpt:
+      'A metal frame that clamps a circuit board by its edges and rotates through 360°, so both sides can be reached without unclamping. The listing gives a maximum board size of 20 × 14 cm.',
+    bestFor: 'Through-hole kits and boards you turn over many times.',
+    pros: [
+      'Board rotates 360° in the frame',
+      'Takes boards up to 20 × 14 cm (per listing)',
+      'Metal base with four anti-slip feet',
+      'One year of seller support stated',
+    ],
+    cons: [
+      'Holds boards only, not wires',
+      'No magnifier or light',
+      'Board sits raised, so hands have no rest for fine work',
+    ],
+    features: [
+      'Adjustable clamp frame',
+      '360° rotation',
+      'Maximum board 20 × 14 cm',
+      'Metal base, four anti-slip feet',
+    ],
+    verdict:
+      'Building a through-hole kit means turning the board over again and again: parts in from the top, solder from the bottom, check, repeat. A rotating frame turns that into a flick of the wrist. Clamp the board by its edges once and it spins to whichever side you need. The listing gives the limit as 20 × 14 cm, larger than a typical kit board. It holds boards and nothing else, so wires and connectors still need clips.',
+    roundupNote:
+      'For through-hole kits. Clamp the board once and spin it to either side. Takes boards up to 20 × 14 cm, per the listing. Boards only; wires still need clips.',
+    inTheBox: ['Noah NH-11E PCB holder'],
+    firstSteps:
+      'Set the frame width to the board, tighten the clamps on two opposite edges, and check the board can spin without hitting the base. Fit the lowest parts first so they stay put when you flip the board.',
+    alternatives: [
+      {
+        slug: 'stickvise-pcb-vise',
+        why: 'A low vise that keeps the board flat, for surface-mount work.',
+      },
+      {
+        slug: 'kotto-four-arm-helping-hands',
+        why: 'Four flexible arms, if you hold wires as often as boards.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What size board fits this PCB holder?',
+        answer: 'Boards up to 20 × 14 cm, per the listing.',
+      },
+      {
+        question: 'Is a PCB frame better than helping hands?',
+        answer:
+          'For boards you flip repeatedly, yes: the board stays clamped and turns in place. For wires and loose parts, helping hands are the right tool.',
+      },
+      {
+        question: 'Can I use a rotating PCB holder for surface-mount work?',
+        answer:
+          'You can, but a board raised in a frame gives your hands nothing to rest on. For fine surface-mount parts, a low vise that keeps the board flat on the desk is steadier.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31Z8OoNJR5L.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B0FGTBKRN6',
+    slug: 'noevsbig-dual-clamp-helping-hands',
+    title: 'NOEVSBIG Dual-Clamp Helping Hands',
+    fullTitle:
+      'Helping Hands Clamp Metal, Adjustable Third Hand Soldering Holder Stand For Electronics, Hobby DIY, Craft, Jewelry, PCB Repair Solder Aid Station (Yellowblack, small)',
+    brand: 'NOEVSBIG',
+    category: 'accessory',
+    award: 'Best Compact Clamp Stand',
+    rank: 79,
+    ourScore: 8.2,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Two quick-release clamps on arms that lock with screws.',
+    excerpt:
+      'A small stand with two rubber-jawed clamps: one for the board, one for the wire. The arms lock with screws instead of relying on friction, and the iron base measures 3.94 inches square.',
+    bestFor: 'Soldering a wire to a board on a crowded bench.',
+    pros: [
+      'Arms lock with screws and hold position (per listing)',
+      'Quick-release clamps',
+      'Rubber-coated jaws',
+      'Small footprint: 3.94 × 3.94 in base',
+    ],
+    cons: [
+      'Only two clamps',
+      'No magnifier or light',
+      'Listing gives no jaw opening or arm reach',
+    ],
+    features: [
+      'Two quick-release clamps',
+      'Screw-locked arms',
+      'Rubber-coated jaws',
+      '3.94 × 3.94 in iron base with non-slip pad',
+    ],
+    verdict:
+      'The usual complaint about helping hands is drift: you set an arm, let go, and it sags. This stand uses screw-locked joints, so an arm stays where you tighten it. The two clamps open with a press and have rubber-coated jaws, which is kinder to a board than bare alligator clips. Two clamps is the limit, enough for a board and a wire or for two wires. The listing is long on claims and short on measurements: the base size is given, the jaw opening is not.',
+    roundupNote:
+      'Screw-locked arms that stay where you set them, and two rubber-jawed quick-release clamps. Small base, two clamps only.',
+    inTheBox: ['Helping hands clamp stand'],
+    firstSteps:
+      'Loosen a joint, set the arm, then tighten it; do not force a locked arm. Put the board in one clamp and the wire in the other so the wire rests on the pad without you holding it.',
+    alternatives: [
+      {
+        slug: 'kotto-four-arm-helping-hands',
+        why: 'Four arms instead of two, on gooseneck stems.',
+      },
+      {
+        slug: 'neiko-01902-helping-hand',
+        why: 'The basic two-clip stand, with a magnifier.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Why do helping hands arms sag?',
+        answer:
+          'Gooseneck and ball-joint arms hold by friction, which gives way under weight or with wear. Arms with screw-locked joints stay put until you loosen them.',
+      },
+      {
+        question: 'Are rubber jaws better than alligator clips?',
+        answer:
+          'For boards, usually. Rubber-coated jaws grip without scratching, where bare metal teeth can mark a board edge or nick insulation.',
+      },
+      {
+        question: 'Is a two-clamp stand enough?',
+        answer:
+          'For joining a wire to a board or two wires to each other, yes. For a board plus several loose parts, four arms are easier.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/415DtTyRaRL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B000P42O3C',
+    slug: 'neiko-01902-helping-hand',
+    title: 'NEIKO 01902 Helping Hand',
+    fullTitle:
+      'NEIKO 01902 Adjustable Helping Hand with Magnifying Glass, Third Hand Solder Aid, Soldering Wire Station Stand with Dual Alligator Clips and a Heavy Base',
+    brand: 'NEIKO',
+    category: 'accessory',
+    award: 'Best Budget Helping Hand',
+    rank: 80,
+    ourScore: 8.0,
+    priceTier: '$',
+    featured: false,
+    tagline: 'The classic: two clips, a 2x lens and a cast-iron base.',
+    excerpt:
+      'The original pattern of helping hand: two alligator clips and a 2x magnifying glass on ball joints, mounted on a cast-iron base.',
+    bestFor: 'Joining two wires, or a first holder for very little money.',
+    pros: [
+      'Two alligator clips on adjustable ball joints',
+      '2x magnifying glass included',
+      'Cast-iron base',
+      'Small footprint',
+    ],
+    cons: [
+      'Only two clips: a board or two wires, not both',
+      'Magnifier is 2x, low for fine work',
+      'Bare metal clips can mark a board',
+    ],
+    features: [
+      'Dual alligator clips',
+      '2x magnifying glass on an adjustable arm',
+      'Ball-joint adjustment',
+      'Cast-iron base',
+    ],
+    verdict:
+      'This is the design most people picture when they hear "helping hands": a bar with a clip at each end, a small lens, a heavy base. For joining two wires it is exactly right, since each clip holds one wire and the joint sits between them. It runs out of hands quickly on board work, where you want to hold the board and the part. Buy it as a cheap first holder or as a second stand for wire work, and move to a four-arm stand or a PCB holder when boards become the main job.',
+    roundupNote:
+      'The classic two-clip stand with a 2x lens and a cast-iron base. Right for joining two wires; short of hands for board work.',
+    inTheBox: ['NEIKO 01902 helping hand with magnifying glass', 'Two alligator clips'],
+    firstSteps:
+      'Tighten the ball joints firmly; loose joints are why these stands droop. Clip each wire about 2 cm back from the joint. Swing the magnifier out of the way when you do not need it, so the iron does not touch the lens.',
+    alternatives: [
+      {
+        slug: 'kotto-four-arm-helping-hands',
+        why: 'Four arms, for holding a board and a part together.',
+      },
+      {
+        slug: 'kaisiking-helping-hands-magnifier',
+        why: 'Four arms plus a larger magnifier, as a main holder.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is a cheap helping hand good enough?',
+        answer:
+          'For wire-to-wire joints and the odd small board, yes. Its limit is the number of clips, not the price: two clips cannot hold a board and a part at once.',
+      },
+      {
+        question: 'How strong is the magnifier on the NEIKO 01902?',
+        answer:
+          '2x, per the listing. Enough to check a through-hole joint; fine surface-mount work needs more.',
+      },
+      {
+        question: 'Can it hold a circuit board?',
+        answer:
+          'A small one, by its edges, between the two clips. For boards you flip often, a rotating PCB frame is easier.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/411IuJgsIEL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
 
   // ---- Complete kits (iron + consumables in one box) ----
   {

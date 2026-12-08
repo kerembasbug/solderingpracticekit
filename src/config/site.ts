@@ -97,6 +97,8 @@ export const FOOTER_LINKS: { heading: string; links: { label: string; href: stri
       { label: 'Best Solder Wire', href: '/best-solder-wire-for-electronics' },
       { label: 'Best Soldering Flux', href: '/best-flux-for-soldering' },
       { label: 'Best Desoldering Tools', href: '/best-desoldering-tools' },
+      { label: 'Best Fume Extractors', href: '/best-solder-fume-extractors' },
+      { label: 'Best Helping Hands', href: '/best-helping-hands-for-soldering' },
       { label: 'Best Multimeters', href: '/best-multimeters-for-electronics' },
       { label: 'Bench Power Supplies', href: '/best-bench-power-supplies' },
       { label: 'Oscilloscopes', href: '/best-oscilloscopes-for-beginners' },
