@@ -48,6 +48,8 @@ ${SITE.name} is an independent review and buying-guide site for soldering practi
 - [Best Desoldering Tools](${origin}/best-desoldering-tools): Pumps, braid, a heated pump and a desoldering gun, matched to the kind of joint.
 - [Best Solder Fume Extractors](${origin}/best-solder-fume-extractors): Carbon fans, bench absorbers and hose units with HEPA filters, chosen by how much you solder.
 - [Best Helping Hands for Soldering](${origin}/best-helping-hands-for-soldering): Helping hands, a rotating PCB frame, a low PCB vise and a level board holder, matched to what you hold.
+- [Best Soldering Microscopes and Magnifiers](${origin}/best-soldering-microscopes-and-magnifiers): Head magnifier, magnifying lamp, USB and screen microscopes and a stereo microscope, chosen by part size.
+- [Best Soldering Mats and ESD Protection](${origin}/best-soldering-mats-and-esd-protection): Silicone mats for heat, ESD mats and wrist straps for static, and why they are not the same thing.
 - [Best Soldering Kits for Kids & Teens](${origin}/best-soldering-kits-for-kids): Safe, fun STEM builds ranked for younger makers.
 - [Best Soldering Kits for Teens](${origin}/best-soldering-kits-for-teens): Harder builds for 13–17-year-olds — game consoles, speakers, radios and surface-mount practice.
 - [Best Electronics Kits for Adults](${origin}/best-electronics-kits-for-adults): Ten soldering builds for adults that are worth finishing.

@@ -1,0 +1,244 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-soldering-mats-and-esd-protection';
+const group = accessoryGroup('mats-esd');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// Two different hazards, two different products: the last column says which one each handles.
+const jobs = [
+  {
+    tool: 'Mat',
+    job: 'Kit building on a small table',
+    pick: 'Kaisi S-130 silicone',
+    guards: 'Heat',
+    slug: 'kaisi-s-130-silicone-soldering-mat',
+  },
+  {
+    tool: 'Large',
+    job: 'A whole bench, parts sorted',
+    pick: 'STREBITO silicone',
+    guards: 'Heat',
+    slug: 'strebito-large-silicone-soldering-mat',
+  },
+  {
+    tool: 'Strap',
+    job: 'The cheapest static protection',
+    pick: 'ARCTIC EAGLE strap',
+    guards: 'Static',
+    slug: 'arctic-eagle-anti-static-wrist-strap',
+  },
+  {
+    tool: 'XL',
+    job: 'A strap for larger wrists',
+    pick: 'iFixit strap',
+    guards: 'Static',
+    slug: 'ifixit-anti-static-wrist-strap',
+  },
+  {
+    tool: 'ESD kit',
+    job: 'Microcontrollers and sensors',
+    pick: 'iFixit mat, strap, cord',
+    guards: 'Static',
+    slug: 'ifixit-portable-anti-static-mat',
+  },
+  {
+    tool: 'ESD',
+    job: 'A bench that stays grounded',
+    pick: 'LUTICO two-layer mat',
+    guards: 'Static',
+    slug: 'lutico-esd-mat-17x25',
+  },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Soldering Accessories', url: '/best-soldering-accessories' },
+  { name: 'Best Soldering Mats & ESD', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'Is a silicone soldering mat anti-static?',
+    answer:
+      'Usually not. Silicone is an insulator: it resists heat and does nothing to drain static. One silicone mat on this page says so in its own listing. For static control you need a dissipative mat connected to ground, a wrist strap, or both.',
+  },
+  {
+    question: 'Do I need an ESD mat for soldering kits?',
+    answer:
+      'For LED and through-hole kits the risk is low and good habits are enough. Once you handle microcontrollers, sensors, memory or repair modern boards, a grounded wrist strap is cheap insurance, and a grounded mat adds protection for parts lying on the bench.',
+  },
+  {
+    question: 'Wrist strap or ESD mat: which first?',
+    answer:
+      'The wrist strap. It is the cheapest step and the most effective one, because the usual source of the charge is you. Add a mat when boards and loose chips spend time on the bench.',
+  },
+  {
+    question: 'Where do I connect an anti-static wrist strap or mat?',
+    answer:
+      'To a verified ground: an outlet ground adapter made for ESD cords, or a grounded metal chassis. An ESD mat or strap that is not connected to ground has nowhere to send the charge.',
+  },
+  {
+    question: 'Can I solder directly on an ESD mat?',
+    answer:
+      'Check the listing for a heat rating. The two ESD mats on this page give none, so keep the iron in its stand and do not rest hot tools on the mat. Silicone mats are the ones rated for heat.',
+  },
+  {
+    question: 'How do I know a wrist strap still works?',
+    answer:
+      'Measure it with a multimeter from the skin contact to the far end of the cord. A working strap reads about 1 MΩ. Zero or open circuit means it should be replaced.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Soldering Mats, ESD Mats and Wrist Straps (2026)',
+    description:
+      'Silicone soldering mats protect the bench from heat; ESD mats and wrist straps protect chips from static. Six picks, with which hazard each one handles.',
+    url: PATH,
+    datePublished: '2026-12-08',
+    dateModified: '2026-12-08',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Soldering Mats & Anti-Static Wrist Straps (2026)"
+  description={`${items.length} picks in two groups: silicone soldering mats that protect the bench from heat, and ESD mats and wrist straps that protect chips from static.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-08"
+  modifiedTime="2026-12-08"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Soldering Mats, ESD Mats and Wrist Straps
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        Two things get sold as "soldering mats" and they do opposite jobs. A silicone mat protects
+        your table from heat. An ESD mat protects your chips from static. A silicone mat does
+        nothing about static, and the ESD mats here give no heat rating. This page keeps the two
+        apart and adds the wrist strap, which is the cheapest static protection there is. For the
+        background, see
+        <a href="/guides/esd-safety-for-soldering" class="font-semibold text-brand-600 hover:text-brand-700">ESD safety for soldering</a>.
+      </p>
+      <Byline updated="December 8, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: the product type, the job, and which hazard it guards against -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="mat-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="mat-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">type · job · guards</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.pick}</span>
+                  </span>
+                  <span class="w-16 shrink-0 text-right text-xs leading-tight text-ink-500">
+                    Against
+                    <span class="block text-sm font-semibold text-ink-800">{j.guards}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          Static protection only works when it is connected to a real ground.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The mats and straps, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose a soldering mat or ESD protection</h2>
+      <h3>Heat and static are separate problems</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[560px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Product</th><th scope="col" class="px-4 py-3">Heat</th><th scope="col" class="px-4 py-3">Static</th><th scope="col" class="px-4 py-3">Needs grounding</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Silicone soldering mat</th><td class="px-4 py-3">Yes, 932°F / 500°C per the listings</td><td class="px-4 py-3">No</td><td class="px-4 py-3">No</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">ESD mat</th><td class="px-4 py-3">No rating given</td><td class="px-4 py-3">Yes, for parts on the mat</td><td class="px-4 py-3">Yes</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Wrist strap</th><td class="px-4 py-3">No</td><td class="px-4 py-3">Yes, for what you touch</td><td class="px-4 py-3">Yes</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        The STREBITO listing puts it in one line: the mat is not an anti-static mat, and the seller
+        suggests a wrist strap with it. That is the honest way to sell a silicone mat. If a mat's
+        listing gives no surface resistivity and no grounding point, assume it handles heat only.
+      </p>
+      <h3>How much static protection do you need?</h3>
+      <p>
+        It depends on the parts. Resistors, LEDs and most through-hole kit parts are hard to hurt.
+        Microcontrollers, MOSFETs, sensors and memory are not, and the damage often shows up weeks
+        later. For kits, good habits are enough. Once chips like those are on the bench, wear a
+        grounded strap. Our <a href="/guides/esd-safety-for-soldering">ESD guide</a> has the full
+        table.
+      </p>
+      <h3>What to look for on an ESD mat</h3>
+      <p>
+        A resistivity figure and a way to ground it. Both ESD mats above state their surface
+        resistivity, between 10⁶ and 10⁹ ohms, which is the dissipative range: charge drains away
+        slowly instead of jumping. Both include a cord. Check what is at the far end of that cord;
+        the LUTICO listing says plainly that no outlet adapter is included.
+      </p>
+      <h3>What to look for on a wrist strap</h3>
+      <p>
+        A stated resistor value, usually 1 MΩ, and a band that touches skin all the way round. Then
+        test it with a <a href="/best-multimeters-for-electronics">multimeter</a> when it arrives
+        and every few months after, because cords break where you cannot see.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these products. Sizes, heat ratings and resistance figures on this
+        page come from the listings. Silicone mats were picked by size; ESD products were picked
+        only where the listing states a resistance value. Where a listing leaves something out,
+        the review says so. Our <a href="/how-we-rank">ranking method</a> explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

@@ -54,7 +54,7 @@ These aren't mandatory on day one, but each makes life easier:
 - **Flush cutters** — for trimming component leads.
 - **Solder sucker or desoldering braid** — for fixing mistakes (see [how to desolder](/guides/how-to-desolder)).
 - **Fume extractor or a small fan** — to pull flux smoke away from your face.
-- **A magnifier or USB microscope** — invaluable once you move to [surface-mount work](/guides/through-hole-vs-surface-mount-soldering).
+- **A magnifier or USB microscope** — invaluable once you move to [surface-mount work](/guides/through-hole-vs-surface-mount-soldering); the [microscope and magnifier list](/best-soldering-microscopes-and-magnifiers) sorts them by part size.
 - **Isopropyl alcohol + brush** — to clean flux residue off finished boards.
 
 ## The smart way to buy

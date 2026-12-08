@@ -71,6 +71,8 @@ Even without gear, you can reduce risk: touch a grounded metal object before han
 | Repairing phones, laptops and modern boards | Higher | Mat, strap, ESD-safe station and tweezers |
 | Handling loose chips and memory | Higher | Keep parts in antistatic bags until fitted |
 
+For the gear itself, see our [soldering mats and ESD protection list](/best-soldering-mats-and-esd-protection); it also explains why a silicone soldering mat is not an anti-static mat.
+
 ## ESD-safe soldering tools
 
 - **ESD-safe iron or station:** grounds the tip so it cannot discharge into a component. Stations such as the [Hakko FX-888DX](/reviews/hakko-fx888dx-digital-soldering-station), [Weller WE1010NA](/reviews/weller-we1010na-soldering-station) and [YIHUA 939D+](/reviews/yihua-939d-plus-digital-soldering-station) are designed for this.

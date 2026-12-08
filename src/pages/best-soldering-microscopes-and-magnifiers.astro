@@ -1,0 +1,248 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-soldering-microscopes-and-magnifiers';
+const group = accessoryGroup('magnifiers');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// The size of the part decides the tool; the last column says where your eyes go.
+const jobs = [
+  {
+    tool: 'Head',
+    job: 'Through-hole kits, hands free',
+    pick: 'YOCTOSUN, 1.0–3.5x',
+    view: 'The board',
+    slug: 'yoctosun-head-magnifier',
+  },
+  {
+    tool: 'Lamp',
+    job: 'Bench light and a wide view',
+    pick: 'Brightech, 2.25x',
+    view: 'The board',
+    slug: 'brightech-lightview-pro-magnifying-lamp',
+  },
+  {
+    tool: 'USB',
+    job: 'Checking joints on a laptop',
+    pick: 'Plugable, 60–250x',
+    view: 'Your laptop',
+    slug: 'plugable-usb-digital-microscope',
+  },
+  {
+    tool: 'Screen',
+    job: 'Inspecting, and a first try at SMD',
+    pick: 'TOMLOV DM9',
+    view: '7 in screen',
+    slug: 'tomlov-dm9-digital-microscope',
+  },
+  {
+    tool: 'HDMI',
+    job: 'Soldering SMD under the lens',
+    pick: 'Andonstar, 15–60x',
+    view: 'A monitor',
+    slug: 'andonstar-ad246s-m-hdmi-microscope',
+  },
+  {
+    tool: 'Stereo',
+    job: 'Fine pitch, where height matters',
+    pick: 'AmScope, 5x and 10x',
+    view: 'Eyepieces',
+    slug: 'amscope-se400x-stereo-microscope',
+  },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Soldering Accessories', url: '/best-soldering-accessories' },
+  { name: 'Best Soldering Microscopes', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'Do I need a microscope for soldering?',
+    answer:
+      'Not for through-hole kits: good light and a low-power magnifier are enough. A microscope starts to pay off with surface-mount parts smaller than 0805 and with fine-pitch chips, where you cannot see whether a joint has wetted.',
+  },
+  {
+    question: 'What magnification is best for soldering?',
+    answer:
+      'Low. About 2x to 3.5x for through-hole work, and roughly 5x to 20x for surface-mount parts. Higher magnification narrows the view until the iron tip and the part no longer fit in it together.',
+  },
+  {
+    question: 'Digital or stereo microscope for soldering?',
+    answer:
+      'A digital microscope shows a flat picture on a screen and can record it; it is good for inspecting and sharing. A stereo microscope is optical with two eyepieces, so you see depth and the view is live, which helps when working under it.',
+  },
+  {
+    question: 'What does 1000x or 2000x mean on a digital microscope?',
+    answer:
+      'It is a maximum figure that usually includes digital zoom on a large monitor. One listing on this page spells it out: 2000x belongs to a slide lens on a 28-inch monitor, while the soldering lens gives 15–60x on the built-in screen.',
+  },
+  {
+    question: 'What is working distance, and why does it matter?',
+    answer:
+      'It is the gap between the lens and the board when the picture is in focus. An iron, tweezers and your fingers have to fit in that gap. Many listings leave it out, so check before buying a microscope to solder under.',
+  },
+  {
+    question: 'Is a magnifying lamp enough for surface-mount soldering?',
+    answer:
+      'For larger parts such as 1206 resistors, a real 2x to 3x lens with good light is workable. For 0603 and smaller, or fine-pitch chips, a microscope makes the job far easier.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Soldering Microscopes and Magnifiers (2026)',
+    description:
+      'Magnification for soldering chosen by the size of the part: a head magnifier or lamp for through-hole kits, a screen microscope for inspection and SMD, a stereo microscope for fine pitch.',
+    url: PATH,
+    datePublished: '2026-12-08',
+    dateModified: '2026-12-08',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Soldering Microscopes & Magnifiers (2026)"
+  description={`${items.length} ways to see a solder joint, chosen by part size: head magnifier and lamp for through-hole, screen microscopes for SMD, a stereo microscope for fine pitch.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-08"
+  modifiedTime="2026-12-08"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Soldering Microscopes and Magnifiers
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        You cannot fix a joint you cannot see. How much help your eyes need depends on the size of
+        the part: a through-hole resistor wants good light and a little magnification, a fine-pitch
+        chip wants a microscope. Listings in this category are full of numbers like 1200x and
+        2000x. This page goes by the numbers that matter for soldering, where the listings give
+        them. New to small parts? Start with
+        <a href="/guides/through-hole-vs-surface-mount-soldering" class="font-semibold text-brand-600 hover:text-brand-700">through-hole vs surface-mount</a>.
+      </p>
+      <Byline updated="December 8, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: the kind of magnifier, the job, and where your eyes go -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="magnifier-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="magnifier-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">type · job · view</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.pick}</span>
+                  </span>
+                  <span class="w-16 shrink-0 text-right text-xs leading-tight text-ink-500">
+                    You look at
+                    <span class="block text-sm font-semibold text-ink-800">{j.view}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          Magnification figures are the sellers' own. Soldering happens at the low end of any range.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The microscopes and magnifiers, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose magnification for soldering</h2>
+      <h3>Match the tool to the part</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[560px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">What you solder</th><th scope="col" class="px-4 py-3">Useful magnification</th><th scope="col" class="px-4 py-3">Tool</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Through-hole kits, wires</th><td class="px-4 py-3">None to about 2x</td><td class="px-4 py-3">Good light; a lamp or head magnifier</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">1206 and 0805 parts, SOIC chips</th><td class="px-4 py-3">About 2x to 5x</td><td class="px-4 py-3">Head magnifier, or a screen microscope set low</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">0603 and smaller, fine-pitch chips</th><td class="px-4 py-3">About 5x to 20x</td><td class="px-4 py-3">Stereo microscope, or a digital one with a soldering lens</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Inspecting finished joints</th><td class="px-4 py-3">Whatever shows the fillet</td><td class="px-4 py-3">Any screen or USB microscope</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        These ranges are rules of thumb, not measurements of ours. The point is the direction: more
+        magnification means a smaller field of view, and for soldering you need the part, its pads
+        and the tip of the iron in the picture at the same time.
+      </p>
+      <h3>Read past the big number</h3>
+      <p>
+        The Andonstar listing is the most useful one here because it shows its working. Its title
+        says 2000x. Its own breakdown says the soldering lens gives 15–60x on the built-in screen,
+        and that 2000x is the slide lens on a 28-inch monitor with digital zoom. Treat every other
+        four-digit figure the same way. Lamp magnifiers have the same habit: a hand-sized lens that
+        focuses at a comfortable distance is a 2x to 3x lens, whatever the title says.
+      </p>
+      <h3>Working distance decides whether you can solder under it</h3>
+      <p>
+        A microscope is only useful for soldering if the iron fits between the lens and the board.
+        AmScope gives 9 inches. Brightech gives 8 inches for its lamp. Several digital microscope
+        listings give no figure at all, which is why two of the scopes above are recommended for
+        inspecting more than for working under.
+      </p>
+      <h3>Screen or eyepieces</h3>
+      <p>
+        A screen is comfortable, can be shared and can record. It is also flat: you cannot judge
+        how far the tip is above the pad. Eyepieces on a stereo microscope give each eye its own
+        view, so you see depth. For occasional surface-mount work a screen is fine. If you solder
+        fine pitch every week, the stereo view is worth learning. Either way, hold the board still
+        with one of the <a href="/best-helping-hands-for-soldering">PCB holders</a>.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these products. Magnification, screen sizes, working distances and
+        battery life on this page are the makers' and sellers' figures, taken from the listings.
+        Each product is here because it covers a different row of the table above, and because its
+        listing gives at least one number that matters for soldering. Where a listing leaves one
+        out, the review says so. Our <a href="/how-we-rank">ranking method</a> explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

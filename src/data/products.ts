@@ -4177,6 +4177,877 @@ export const PRODUCTS: Product[] = [
     imageHeight: 500,
     updatedAt: '2026-12-08',
   },
+  {
+    asin: 'B08G4Y6C65',
+    slug: 'tomlov-dm9-digital-microscope',
+    title: 'TOMLOV DM9 Digital Microscope',
+    fullTitle: 'TOMLOV DM9 7" Digital Coin Microscope 1200X, Soldering Scope for Adults',
+    brand: 'TOMLOV',
+    category: 'accessory',
+    award: 'Best First Soldering Microscope',
+    rank: 81,
+    ourScore: 8.8,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'A 7-inch screen on a metal stand: the simple way to see a solder joint.',
+    excerpt:
+      'A digital microscope with its own 7-inch screen, a metal base and an 8.5-inch metal stand. Per the listing it runs up to 3 hours on a charge and saves photos and video to the included card.',
+    bestFor: 'Inspecting joints and a first try at surface-mount work.',
+    pros: [
+      'Built-in 7-inch LCD, no computer needed',
+      'Metal base and 8.5 in metal stand',
+      '8 LEDs plus two gooseneck side lights',
+      '16 GB card included for photos and video',
+    ],
+    cons: [
+      'Sold mainly as a coin microscope',
+      'Listing gives no working distance under the lens',
+      'Listing does not say how the 1200X figure is measured',
+    ],
+    features: [
+      '7-inch LCD screen',
+      '12 MP photos, 1080P video',
+      'Metal base, 8.5 in adjustable stand',
+      'Up to 3 hours per charge (per listing)',
+    ],
+    verdict:
+      'A digital microscope answers the beginner\'s most common question, "is that joint good?", by putting the joint on a screen. The DM9 is the plain version of the idea: a camera on a height-adjustable metal stand, a 7-inch screen above it, lights around the lens and two more on goosenecks for the shadows. It is sold first as a coin microscope; the listing mentions PCB inspection and micro soldering as further uses. That shows in what is missing: no figure for the gap between lens and board, which decides whether an iron fits underneath. For inspection that does not matter. For soldering under it, raise the stand as far as focus allows and work at the low end of the magnification.',
+    roundupNote:
+      'The plain screen microscope: camera on a metal stand, 7-inch screen, light from three directions. Strong for inspecting joints. The listing gives no working distance for soldering under it.',
+    inTheBox: [
+      'DM9 microscope with 7-inch screen',
+      'Metal base and metal stand',
+      'USB cable and wired remote',
+      'Light barrier',
+      '16 GB micro SD card',
+    ],
+    firstSteps:
+      'Charge it, fit the stand, and start with the lens raised high: more distance gives a wider view and more room for tools. Set the focus, then bring the gooseneck lights in low from the sides so joints show their shape instead of glare. Use the remote to take photos so the picture does not shake.',
+    alternatives: [
+      {
+        slug: 'andonstar-ad246s-m-hdmi-microscope',
+        why: 'A lens listed for soldering, a boom arm and HDMI output.',
+      },
+      {
+        slug: 'yoctosun-head-magnifier',
+        why: 'Head-worn lenses, if a little magnification while you solder is all you need.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can you solder under the TOMLOV DM9?',
+        answer:
+          'The listing mentions micro soldering but gives no working distance. With the stand raised there is room for small tools. It is at its best for inspecting joints after soldering.',
+      },
+      {
+        question: 'Does the TOMLOV DM9 need a computer?',
+        answer:
+          'No. It has its own 7-inch screen and battery. Per the listing it can also connect to a Windows or Mac computer for a larger view.',
+      },
+      {
+        question: 'What does 1200X mean on a digital microscope?',
+        answer:
+          'It is the seller\'s maximum figure, and the listing does not say how it is measured. For soldering you work at the low end of the range, where the whole part and the iron tip fit in view.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41qbX+uPZ4L.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B09VPPS96M',
+    slug: 'andonstar-ad246s-m-hdmi-microscope',
+    title: 'Andonstar AD246S-M HDMI Microscope',
+    fullTitle: 'Andonstar AD246S-M 3 Lens 2160P HDMI Digital Microscope 2000x for Adults',
+    brand: 'Andonstar',
+    category: 'accessory',
+    award: 'Best Microscope for Soldering Under',
+    rank: 82,
+    ourScore: 8.7,
+    priceTier: '$$$',
+    featured: false,
+    tagline: 'A lens made for soldering, on a boom arm, with HDMI out.',
+    excerpt:
+      'A 7-inch digital microscope with three swappable lenses. One of them, Lens L, is listed for soldering and repair at 15–60x on the built-in screen. The boom-arm stand adjusts front to back and side to side.',
+    bestFor: 'Surface-mount soldering and board repair under magnification.',
+    pros: [
+      'Lens L is listed for soldering and repair',
+      'Boom-arm stand, 7 × 7.8 × 13 in, adjustable',
+      'HDMI output to a monitor',
+      '32 GB card, remote and cables included',
+    ],
+    cons: [
+      'Lenses are swapped by undoing screws',
+      'Measurement software is listed for Windows PCs',
+      'More parts and setup than a fixed-lens scope',
+    ],
+    features: [
+      'Three lenses: L (soldering), A (coins), D (slides)',
+      '7-inch LCD, 2160P video recording',
+      'HDMI and USB output',
+      '8-level LED lighting',
+    ],
+    verdict:
+      'The headline says 2000x, and the useful number is much smaller. Andonstar\'s own listing breaks it down: the soldering lens gives 15–60x on the built-in screen, and the 2000x figure belongs to the slide lens on a 28-inch monitor with digital zoom. 15–60x is the right range for solder work, and it counts in the listing\'s favour that it says so. The stand matters as much as the optics: a boom arm that moves front to back and side to side lets you slide a board under the lens and still reach it with an iron. HDMI output puts the picture on a monitor at eye level. Swapping lenses means undoing screws, so expect to fit Lens L and leave it there.',
+    roundupNote:
+      'Three lenses, one of them listed for soldering at 15–60x on the built-in screen. Boom-arm stand and HDMI out. The 2000x in the title belongs to the slide lens on a big monitor.',
+    inTheBox: [
+      'Microscope with 7-inch screen',
+      'Lenses A, D and L',
+      'Boom-arm stand',
+      'HDMI, USB and switch cables',
+      '32 GB micro SD card and remote',
+      'Slide holder, 5 prepared slides, tweezers',
+    ],
+    firstSteps:
+      'Fit Lens L before anything else. Set the arm so the lens sits over the middle of your mat, focus on a board, then check that your iron reaches the joint without touching the lens. If you have a spare monitor, connect HDMI and place it straight ahead: looking forward is easier on the neck than looking down at the small screen.',
+    alternatives: [
+      {
+        slug: 'tomlov-dm9-digital-microscope',
+        why: 'A simpler fixed-lens scope, mainly for inspection.',
+      },
+      {
+        slug: 'amscope-se400x-stereo-microscope',
+        why: 'An optical stereo view with depth, and no screen.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What magnification do you need for soldering?',
+        answer:
+          'Low. Andonstar lists its soldering lens at 15–60x on the built-in screen. In that range a whole chip and the iron tip fit in view.',
+      },
+      {
+        question: 'Can the Andonstar AD246S-M connect to a monitor?',
+        answer: 'Yes, by HDMI, and to a Windows PC by USB, per the listing.',
+      },
+      {
+        question: 'What are the three lenses for?',
+        answer:
+          'Per the listing: Lens L for soldering and repair, Lens A for whole coins and larger objects, Lens D for biological slides.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51Ho4Ggo2oL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B0056X4RRS',
+    slug: 'amscope-se400x-stereo-microscope',
+    title: 'AmScope SE400X Stereo Microscope',
+    fullTitle: 'AmScope SE400X Professional Binocular Stereo Microscope, WF5x and WF10x',
+    brand: 'AmScope',
+    category: 'accessory',
+    award: 'Best Optical Stereo Microscope',
+    rank: 83,
+    ourScore: 8.6,
+    priceTier: '$$$',
+    featured: false,
+    tagline: 'Two eyepieces, real depth, and 9 inches of room under the lens.',
+    excerpt:
+      'A binocular stereo microscope on a boom-arm stand with 5x and 10x magnification and a 9-inch working distance, per the listing. You look through eyepieces; there is no screen.',
+    bestFor: 'Regular fine-pitch soldering, where judging height matters.',
+    pros: [
+      'Optical stereo view: depth, and no screen delay',
+      '9-inch working distance (per listing)',
+      '5x and 10x widefield magnification',
+      'Boom-arm stand and side light included',
+    ],
+    cons: [
+      'No screen, photos or video',
+      'The listing is very short and repeats itself',
+      'Fixed 5x and 10x, no zoom',
+    ],
+    features: [
+      'Binocular stereo head',
+      'WF5x and WF10x',
+      '9-inch working distance',
+      'Boom-arm stand with side light',
+    ],
+    verdict:
+      'A screen microscope shows a flat picture. A stereo microscope gives each eye its own view, so you can see how high the iron tip is above the pad, and that is the hard part of soldering small parts. The SE400X keeps magnification low, 5x and 10x, and leaves 9 inches between lens and board, enough for an iron, tweezers and your hands. The Amazon listing is thin: six bullet points, three of them the same line. What it does state is what matters for this job. There is no camera, so this is a tool for working, not for recording.',
+    roundupNote:
+      'Optical, with two eyepieces: you see depth, and nothing is delayed by a screen. 5x and 10x, with a 9-inch working distance per the listing. No camera.',
+    inTheBox: ['AmScope SE400X microscope with boom-arm stand (see the listing for eyepieces and accessories supplied)'],
+    firstSteps:
+      'Adjust the eyepieces until the two circles merge into one. Start at 5x. Bring the side light in low so joints cast a little shadow, which makes their shape easier to read. Rest your wrists on the bench and move the board, not the microscope.',
+    alternatives: [
+      {
+        slug: 'andonstar-ad246s-m-hdmi-microscope',
+        why: 'A screen microscope with a soldering lens and HDMI, if you want to record or share the view.',
+      },
+      {
+        slug: 'yoctosun-head-magnifier',
+        why: 'Head-worn lenses up to 3.5x, for far less money.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is a stereo microscope better than a digital one for soldering?',
+        answer:
+          'For working under it, usually. Two eyepieces give depth, and the view is live. A digital microscope is better for showing, recording and inspecting.',
+      },
+      {
+        question: 'What is working distance?',
+        answer:
+          'The gap between the lens and the board when the image is in focus. It decides whether an iron and tweezers fit underneath. This model lists 9 inches.',
+      },
+      {
+        question: 'Is 10x enough for surface-mount soldering?',
+        answer:
+          'For most hobby parts, yes. Low magnification keeps the whole part, its pads and the iron tip in view at once.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41pkRnqTLRL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B07T4KPYN2',
+    slug: 'yoctosun-head-magnifier',
+    title: 'YOCTOSUN Head Magnifier',
+    fullTitle: 'YOCTOSUN Magnifying Glass with Light, LED Head Magnifier 5 Lenses 1.0X-3.5X',
+    brand: 'YOCTOSUN',
+    category: 'accessory',
+    award: 'Best Head Magnifier',
+    rank: 84,
+    ourScore: 8.5,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Five clip-in lenses and a light that go wherever you look.',
+    excerpt:
+      'A rechargeable head-worn magnifier with five interchangeable acrylic lenses from 1.0x to 3.5x and a two-level LED light. Wear it as glasses or with the included headband.',
+    bestFor: 'Through-hole kits and joint checks, hands free.',
+    pros: [
+      'Five lenses: 1.0x, 1.5x, 2.0x, 2.5x, 3.5x',
+      'Rechargeable by USB',
+      'Glasses frame or headband',
+      'The light points where you look',
+    ],
+    cons: [
+      'Acrylic lenses, not glass',
+      'Stronger lenses focus closer, so your face nears the iron',
+      'USB charger not included',
+    ],
+    features: [
+      '5 interchangeable lenses, 1.0x–3.5x',
+      'LED light with two brightness levels',
+      'Built-in rechargeable battery',
+      'Head strap included',
+    ],
+    verdict:
+      'For through-hole kits you do not need a microscope. You need the joint a little bigger and well lit, and you need both hands. A head magnifier does that for little money: the lens and the light move with your head, and nothing stands on the bench between you and the board. The listing itself suggests the 3.5x lens for soldering. Higher power means a shorter focus distance, so start with a lower lens and see whether it is enough. The lenses are acrylic, which keeps the weight down; the listing calls them scratch-resistant.',
+    roundupNote:
+      'For through-hole kits: five lenses from 1.0x to 3.5x and a light, worn on your head. Both hands stay free and nothing stands on the bench.',
+    inTheBox: ['Head magnifier frame with LED light', '5 lenses', 'Head strap', 'USB charging cable'],
+    firstSteps:
+      'Charge it, then try the 1.5x or 2.0x lens first. Hold a board where the joint looks sharp and note the distance: that is where your head will be while you solder. Move up a lens only if you cannot see the joint clearly. The lens is not eye protection; keep your safety glasses for clipping leads.',
+    alternatives: [
+      {
+        slug: 'brightech-lightview-pro-magnifying-lamp',
+        why: 'A lamp magnifier on an arm, if you would rather wear nothing on your head.',
+      },
+      {
+        slug: 'tomlov-dm9-digital-microscope',
+        why: 'A screen microscope, for inspecting joints at higher magnification.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What magnification is best for soldering with a head magnifier?',
+        answer:
+          'Start at 1.5x to 2.0x for through-hole work. The listing suggests 3.5x for soldering, but stronger lenses focus closer to your face, so use the lowest power that shows the joint clearly.',
+      },
+      {
+        question: 'Is a head magnifier enough for surface-mount work?',
+        answer:
+          'For larger parts such as 1206 resistors and SOIC chips, 2.5x to 3.5x is workable. For fine pitch, a microscope is easier.',
+      },
+      {
+        question: 'How is the YOCTOSUN head magnifier powered?',
+        answer:
+          'By a built-in rechargeable lithium battery, charged with the included USB cable. A USB charger is not included.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41ENCf3a4TL.jpg',
+    imageWidth: 750,
+    imageHeight: 750,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B016LTTS8S',
+    slug: 'brightech-lightview-pro-magnifying-lamp',
+    title: 'Brightech LightView PRO Magnifying Lamp',
+    fullTitle: 'Brightech LightView PRO Magnifying Desk Lamp, 2.25x Light Magnifier',
+    brand: 'Brightech',
+    category: 'accessory',
+    award: 'Best Magnifying Lamp',
+    rank: 85,
+    ourScore: 8.4,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'A glass lens with a modest, believable 2.25x and its own light.',
+    excerpt:
+      'A clamp-on LED lamp with a 5-diopter (2.25x) optical glass lens on a swing arm. The listing says items stay in focus 8 inches away, which leaves room to work underneath.',
+    bestFor: 'Through-hole soldering and general bench light.',
+    pros: [
+      'Real glass lens, 2.25x (5 diopter)',
+      'Focus about 8 in from the lens (per listing)',
+      'Clamp and swing arm keep the bench clear',
+      '3-year warranty stated',
+    ],
+    cons: [
+      '2.25x is too little for fine-pitch parts',
+      'Needs a bench edge to clamp to',
+      'Corded, 110 V',
+    ],
+    features: [
+      '5-diopter (2.25x) optical glass lens',
+      'LED light',
+      'Swing arm with desk clamp',
+      '3-year limited warranty',
+    ],
+    verdict:
+      'Lamp magnifiers on Amazon are full of 10x, 15x and 30x claims on lenses the size of a saucer. A lens with real 10x power would have to sit a couple of centimetres from the work. Brightech states 2.25x, five diopters, with focus about 8 inches away, and those numbers agree with each other. That is why it is on this list. At 2.25x you see a through-hole joint comfortably with both eyes, in good light, with space for the iron. The lens is glass, and the listing says it resists scratching, warping and yellowing. It will not get you through fine-pitch surface-mount work.',
+    roundupNote:
+      'A glass lens at an honest 2.25x, focusing about 8 inches away, with LED light on a clamp arm. Right for through-hole work; too little for fine pitch.',
+    inTheBox: ['Magnifying lamp with swing arm', 'Desk clamp'],
+    firstSteps:
+      'Clamp it at the back of the bench and swing the lens over the work, about 8 inches above the board. Look through with both eyes from a comfortable sitting position, and move the lens, not your neck. Swing it aside when you use hot air, so the lens does not sit in the heat.',
+    alternatives: [
+      {
+        slug: 'yoctosun-head-magnifier',
+        why: 'Head-worn lenses up to 3.5x that take no bench space.',
+      },
+      {
+        slug: 'tomlov-dm9-digital-microscope',
+        why: 'A screen microscope, when 2.25x is not enough.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is 2.25x enough for soldering?',
+        answer:
+          'For through-hole joints and wires, yes: it enlarges the joint while you keep both eyes and a wide view. For small surface-mount parts you will want more.',
+      },
+      {
+        question: 'Why do some magnifying lamps claim 10x or 30x?',
+        answer:
+          'Those figures do not fit a large lens that focuses at a comfortable distance. A 5-diopter lens like this one gives 2.25x with focus around 8 inches; real 10x would put the lens about an inch from the work.',
+      },
+      {
+        question: 'What does 5 diopter mean?',
+        answer:
+          'Diopter measures lens strength. Five diopters focuses at about 20 cm, roughly 8 inches, and gives 2.25x.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41x3HFgZShL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B00XNYXQHE',
+    slug: 'plugable-usb-digital-microscope',
+    title: 'Plugable USB Digital Microscope',
+    fullTitle: 'Plugable USB Digital Microscope 250x, 2MP Micro Camera, Flexible Arm Stand',
+    brand: 'Plugable',
+    category: 'accessory',
+    award: 'Best USB Microscope',
+    rank: 86,
+    ourScore: 8.2,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'A microscope that shows up as a webcam on almost anything.',
+    excerpt:
+      'A 2-megapixel USB microscope with a flexible arm stand, 60x–250x magnification and a dimmable LED ring. It uses a standard webcam chipset, so ordinary camera software sees it.',
+    bestFor: 'Checking joints and reading part markings on a laptop screen.',
+    pros: [
+      'Works as a standard webcam on Windows, Mac, Linux, ChromeOS and Android',
+      'USB and USB-C connectors included',
+      'Flexible arm stand and observation pad',
+      'Lifetime support stated',
+    ],
+    cons: [
+      'Needs a computer, tablet or phone as its screen',
+      '2 MP sensor',
+      'The 60x minimum is a tight view for soldering under it',
+    ],
+    features: [
+      '2 MP camera, 60x–250x',
+      'LED ring light with brightness control',
+      'Flexible arm stand',
+      'USB and USB-C connection',
+    ],
+    verdict:
+      'This is an inspection tool. It plugs into a laptop, appears as a camera, and shows a solder joint or a part marking on a screen you already own. The webcam chipset is the point: there is no special driver to stop working after an operating system update. For soldering under it, the range starts at 60x, which is a tight view, and the picture goes through a computer before you see it. Use it to look, and solder with your eyes or a head magnifier.',
+    roundupNote:
+      'An inspection camera for the laptop you already have. It appears as a webcam, so any camera app works. The range starts at 60x: for looking, not for soldering under.',
+    inTheBox: ['USB microscope', 'Flexible arm stand', 'Observation pad', 'USB and USB-C connectors'],
+    firstSteps:
+      'Plug it in, open the camera app and choose the microscope as the source. Set the arm so the lens is just above the board, then focus. Turn the LED ring down until solder joints stop glaring. The observation pad has markings for judging size.',
+    alternatives: [
+      {
+        slug: 'tomlov-dm9-digital-microscope',
+        why: 'Has its own screen and battery, so no computer is needed.',
+      },
+      {
+        slug: 'yoctosun-head-magnifier',
+        why: 'For magnification while you solder, which this is not suited to.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the Plugable microscope work with a Mac or Chromebook?',
+        answer:
+          'Yes, per the listing. It uses a standard webcam chipset and supports Windows, Mac, Linux, ChromeOS 108 or above, Android and iPad.',
+      },
+      {
+        question: 'Can I solder under a USB microscope?',
+        answer:
+          'It is awkward. The view at 60x is small, the lens sits close to the board, and the picture goes through a computer first. USB microscopes are best for inspection.',
+      },
+      {
+        question: 'What software does it need?',
+        answer: 'Any standard camera or webcam app, per the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41kgR7c+OcL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B073RFB6BX',
+    slug: 'kaisi-s-130-silicone-soldering-mat',
+    title: 'Kaisi S-130 Silicone Soldering Mat',
+    fullTitle: 'Kaisi S130 Insulation Silicone Soldering Mat Repair Mat, Silicone Work Mats',
+    brand: 'Kaisi',
+    category: 'accessory',
+    award: 'Best Small Soldering Mat',
+    rank: 87,
+    ourScore: 8.8,
+    priceTier: '$',
+    featured: false,
+    tagline: 'A heat-proof patch of bench with a place for every screw.',
+    excerpt:
+      'A 13.8 × 9.8 inch silicone mat rated to 932°F (500°C) in the listing, with a 25 cm ruler, 124 screw positions and 8 parts notches. This version has no magnets.',
+    bestFor: 'Kit building on a kitchen table or small desk.',
+    pros: [
+      'Heat resistant to 932°F / 500°C (per listing)',
+      'Ruler, 124 screw positions, 8 notches',
+      'Non-slip on both sides',
+      '2-year warranty stated',
+    ],
+    cons: [
+      'No anti-static claim: heat protection only',
+      'Small: 13.8 × 9.8 in',
+      'No magnetic areas on this version',
+    ],
+    features: [
+      'Silicone, 13.8 × 9.8 × 0.14 in',
+      'Heat resistant to 932°F (500°C)',
+      'Built-in 0–25 cm ruler',
+      '124 screw positions and 8 notches',
+    ],
+    verdict:
+      'A silicone mat does two jobs: it stops a dropped iron or a blob of solder marking the table, and it stops small parts rolling away. The S-130 is the small, cheap version, sized for a kit board and a few tools. The moulded ruler and screw positions suit phone repair more than kits, but the compartments will hold resistors and screws just as well. Do not confuse it with an ESD mat. The listing calls it an insulation mat and makes no anti-static claim; for static-sensitive parts, add a wrist strap or work on a grounded ESD mat.',
+    roundupNote:
+      'The small, cheap silicone mat: heat resistant to 932°F per the listing, with compartments for small parts. It protects the table, not the chips. No anti-static claim.',
+    inTheBox: ['Kaisi S-130 silicone mat'],
+    firstSteps:
+      'Unroll it and let it flatten. Put the board in the middle, loose parts in the compartments, and the iron stand at the edge or off the mat. A silicone mat survives a touch from the iron, but do not park a hot iron on it. Wipe flux off afterwards.',
+    alternatives: [
+      {
+        slug: 'strebito-large-silicone-soldering-mat',
+        why: 'The same idea at bench size, with magnetic areas.',
+      },
+      {
+        slug: 'ifixit-portable-anti-static-mat',
+        why: 'An anti-static mat kit, for boards with sensitive chips.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is a silicone soldering mat anti-static?',
+        answer:
+          'Usually not. Silicone is an insulator. Unless the listing gives a surface resistivity and a grounding point, treat a silicone mat as heat and scratch protection only.',
+      },
+      {
+        question: 'Can a soldering iron touch a silicone mat?',
+        answer:
+          'Briefly, yes: this mat is listed as resisting 932°F (500°C). That is protection against accidents, not a place to rest a hot iron.',
+      },
+      {
+        question: 'How big is the Kaisi S-130?',
+        answer: '13.8 × 9.8 inches and 0.14 inch thick, per the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41Yg5XJPMAL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B0FR7PBPCN',
+    slug: 'strebito-large-silicone-soldering-mat',
+    title: 'STREBITO Large Silicone Soldering Mat',
+    fullTitle: 'STREBITO Soldering Mat Large, Repair Mat 932°F Heat Resistant 21.7"x15.8"',
+    brand: 'STREBITO',
+    category: 'accessory',
+    award: 'Best Large Soldering Mat',
+    rank: 88,
+    ourScore: 8.6,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'A bench-sized mat whose listing says plainly what it is not.',
+    excerpt:
+      'A 21.65 × 15.75 inch silicone mat rated to 932°F (500°C), with 133 small compartments, three magnetic areas, raised edges and rulers in both units. The listing states that it is not an anti-static mat.',
+    bestFor: 'A permanent bench where repairs and kits share the space.',
+    pros: [
+      'Large: 21.65 × 15.75 in',
+      '133 compartments, 3 magnetic areas, raised edges',
+      'Heat resistant to 932°F / 500°C (per listing)',
+      'Listing is clear that it is not anti-static',
+    ],
+    cons: [
+      'Not an ESD mat; pair it with a wrist strap',
+      'Takes up most of a small desk',
+      'More compartments than kit building needs',
+    ],
+    features: [
+      'Silicone, 21.65 × 15.75 in',
+      'Heat resistant to 932°F (500°C)',
+      '3 magnetic areas, 133 compartments',
+      'Metric and imperial rulers',
+    ],
+    verdict:
+      'This is the bench-sized silicone mat: room for a board, the tools around it and trays of parts along the edge. Raised edges keep small parts from rolling off, and three magnetic areas hold steel screws during a repair. What sets the listing apart is one sentence. The seller writes that this is not an anti-static mat and recommends a wrist strap alongside it. The other silicone mat listings we read for this page do not say that, and it is correct: silicone protects the bench from heat, and static needs a separate answer.',
+    roundupNote:
+      'Bench size, with raised edges, magnetic areas and 133 compartments. The listing says outright that it is not anti-static and suggests a wrist strap with it.',
+    inTheBox: ['STREBITO large silicone mat'],
+    firstSteps:
+      'Lay it flat and decide where things live: board in the open area, screws on a magnetic patch, small parts in the compartments. Keep the iron in its stand at the edge. Per the listing it cleans with water or alcohol.',
+    alternatives: [
+      {
+        slug: 'kaisi-s-130-silicone-soldering-mat',
+        why: 'A small silicone mat, for a table you have to clear afterwards.',
+      },
+      {
+        slug: 'arctic-eagle-anti-static-wrist-strap',
+        why: 'The wrist strap this mat\'s own listing recommends pairing with it.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is the STREBITO soldering mat ESD safe?',
+        answer:
+          'No. The listing states that it is not an anti-static mat and suggests pairing it with an anti-static wrist strap.',
+      },
+      {
+        question: 'What are the magnetic areas for?',
+        answer: 'Holding steel screws in place while a device is apart, so they do not roll away or get mixed up.',
+      },
+      {
+        question: 'Can the mat be rolled up?',
+        answer: 'Yes. Per the listing the silicone can be folded or rolled without deforming.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41BVx6C3OuL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B01BLPBOS4',
+    slug: 'ifixit-portable-anti-static-mat',
+    title: 'iFixit Portable Anti-Static Mat',
+    fullTitle: 'iFixit Portable Anti-Static Mat - ESD Pad, Wrist Strap, Grounding Cord',
+    brand: 'iFixit',
+    category: 'accessory',
+    award: 'Best ESD Mat Kit',
+    rank: 89,
+    ourScore: 8.7,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Mat, wrist strap and ground cord in one fold-up kit, with the numbers stated.',
+    excerpt:
+      'A 60 × 60 cm folding anti-static mat sold with a wrist strap and a grounding cord. The listing gives the surface resistivity: 10⁷ to 10⁹ ohms.',
+    bestFor: 'Working on microcontrollers, sensors and repair boards.',
+    pros: [
+      'Complete kit: mat, wrist strap, grounding cord',
+      'Surface resistivity stated: 10⁷–10⁹ Ω',
+      'Folds for storage and travel',
+      'Wrist strap adjusts up to size XL',
+    ],
+    cons: [
+      'Listing gives no heat rating',
+      'You still need a real ground point to connect to',
+      '60 × 60 cm, not a full-bench mat',
+    ],
+    features: [
+      'Anti-static mat, 60 × 60 cm',
+      'Surface resistivity 10⁷–10⁹ Ω',
+      'Wrist strap and 1.8 m grounding cord',
+      '10 mm grounding snap',
+    ],
+    verdict:
+      'An ESD mat is only worth buying if the seller tells you its resistance, because that number is the product. iFixit gives it: 10⁷ to 10⁹ ohms across the surface, which is the dissipative range, slow enough to bleed charge away without a spark. The kit includes the two things a mat needs in order to work: a cord to ground and a strap to connect you to it. The listing gives no heat rating, so treat it as a static-control surface and keep the iron in its stand.',
+    roundupNote:
+      'Mat, wrist strap and ground cord together, with the surface resistivity stated (10⁷–10⁹ Ω). Folds away. No heat rating on the listing, so keep the iron in its stand.',
+    inTheBox: ['Anti-static mat, 60 × 60 cm', 'Wrist strap', 'Grounding cord, 1.8 m'],
+    firstSteps:
+      'Snap the cord onto the mat and connect the other end to a real ground: the ground pin of an earthed outlet through an adapter made for the purpose, or a grounded metal chassis. Put the strap on bare skin and connect it. Leave parts in their anti-static bags until they are on the mat.',
+    alternatives: [
+      {
+        slug: 'lutico-esd-mat-17x25',
+        why: 'A two-layer bench mat with its own strap and cords, for a fixed bench.',
+      },
+      {
+        slug: 'arctic-eagle-anti-static-wrist-strap',
+        why: 'A wrist strap alone, the cheapest first step.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does an ESD mat work without grounding?',
+        answer:
+          'No. An ungrounded mat has nowhere to send the charge. The cord has to reach a real ground point.',
+      },
+      {
+        question: 'What does surface resistivity mean on an ESD mat?',
+        answer:
+          'How easily charge moves across the mat. Dissipative mats sit in a middle range, such as the 10⁷–10⁹ ohms listed here: low enough to drain charge, high enough to do it slowly.',
+      },
+      {
+        question: 'Can I solder on an anti-static mat?',
+        answer:
+          'This listing gives no heat rating, so do not rest hot tools on it. Solder on the board, keep the iron in its stand, and expect an ESD mat to mark more easily than silicone.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41QhfxnPD4L.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B08CXQN86W',
+    slug: 'arctic-eagle-anti-static-wrist-strap',
+    title: 'ARCTIC EAGLE Anti-Static Wrist Strap',
+    fullTitle: 'ARCTIC EAGLE Anti Static Wrist Strap 11" Grounding Bracelet with Alligator Clip',
+    brand: 'ARCTIC EAGLE',
+    category: 'accessory',
+    award: 'Best Anti-Static Wrist Strap',
+    rank: 90,
+    ourScore: 8.5,
+    priceTier: '$',
+    featured: false,
+    tagline: 'The cheapest effective ESD step: a strap, a resistor and a long cord.',
+    excerpt:
+      'An adjustable hook-and-loop wrist strap with conductive yarn, a built-in 1 MΩ resistor and a coiled cord that stretches to 9.8 feet, ending in an alligator clip.',
+    bestFor: 'A first ESD precaution for any bench.',
+    pros: [
+      'Built-in 1 MΩ resistor (per listing)',
+      'Coiled cord stretches to 9.8 ft',
+      'Adjustable; listed for 6–8.5 in wrists',
+      'Alligator clip for the ground point',
+    ],
+    cons: [
+      'Only works when clipped to a real ground',
+      'The listing\'s "0.1 second" claim comes with no test data',
+      'Cords break inside; test it now and then',
+    ],
+    features: [
+      'Hook-and-loop strap, 11 in long',
+      'Conductive yarn lining',
+      '1 MΩ resistor',
+      'Coiled cord to 9.8 ft with alligator clip',
+    ],
+    verdict:
+      'A wrist strap is the most effective single ESD step and also the cheapest. It connects you to ground through a resistor, so charge drains off continuously and never builds up to a spark. This one states the resistor value, 1 MΩ, which is the number you can check yourself with a multimeter. The cord is long enough to move around a bench. The strap does nothing unless the clip is on a real ground, and the conductive side has to touch skin.',
+    roundupNote:
+      'A strap, a 1 MΩ resistor and a cord that stretches to 9.8 feet. The cheapest real ESD protection, as long as the clip is on a proper ground.',
+    inTheBox: ['Wrist strap', 'Coiled cord with alligator clip'],
+    firstSteps:
+      'Before first use, measure from the metal contact inside the band to the clip with a multimeter: it should read about 1 MΩ. Wear it snug on bare skin and clip to a verified ground point. Repeat the measurement every few months, since cords break inside the insulation.',
+    alternatives: [
+      {
+        slug: 'ifixit-anti-static-wrist-strap',
+        why: 'An elastic strap that adjusts up to size XL.',
+      },
+      {
+        slug: 'ifixit-portable-anti-static-mat',
+        why: 'A mat, strap and ground cord sold together.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How do I test an anti-static wrist strap?',
+        answer:
+          'Measure resistance from the metal contact inside the band to the clip. A working strap reads about 1 MΩ: not zero and not open circuit.',
+      },
+      {
+        question: 'Where do I clip an anti-static wrist strap?',
+        answer:
+          'To a verified ground: the snap of a grounded ESD mat, a grounded metal chassis, or an outlet ground adapter made for the purpose. When repairing a device, its bare metal chassis keeps you and the device at the same potential.',
+      },
+      {
+        question: 'Why does a wrist strap have a resistor?',
+        answer:
+          'For safety and for a controlled discharge. The 1 MΩ resistor limits current if you touch a live circuit while strapped in, and it lets static drain gradually.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31Vfye1fgCL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B0CB81S8VV',
+    slug: 'lutico-esd-mat-17x25',
+    title: 'LUTICO ESD Mat with Grounding Kit',
+    fullTitle: 'LUTICO Anti Static ESD Mat for Electronics Repair, 17"X25", Grounding Kit',
+    brand: 'LUTICO',
+    category: 'accessory',
+    award: 'Best Bench ESD Mat',
+    rank: 91,
+    ourScore: 8.4,
+    priceTier: '$',
+    featured: false,
+    tagline: 'A two-layer bench mat with resistivity figures and a strap in the box.',
+    excerpt:
+      'A 17 × 25 inch two-layer ESD mat. The listing gives a surface resistivity of 10⁶–10⁸ ohms and includes a wrist strap, coil cord and ground cord. An outlet ground adapter is not included.',
+    bestFor: 'A fixed bench where the mat stays grounded.',
+    pros: [
+      'Surface resistivity stated: 10⁶–10⁸ Ω',
+      'Two layers: dissipative top, conductive base',
+      'Wrist strap, coil cord and ground cord included',
+      'Bench size: 17 × 25 in',
+    ],
+    cons: [
+      'Outlet ground adapter not included',
+      'Ground cord ends in a ring terminal you have to attach',
+      'Listing gives no heat rating for soldering',
+    ],
+    features: [
+      'Two-layer ESD mat, 17 × 25 × 0.08 in',
+      'Surface resistivity 10⁶–10⁸ Ω',
+      'Wrist strap and coil cord',
+      'Common-point ground cord with ring terminal',
+    ],
+    verdict:
+      'This is the mat for a bench that stays set up. It is larger than the fold-away kits and built in two layers, a dissipative top over a conductive base, with the resistivity of each given in the listing. A wrist strap and both cords are in the box. The listing is also clear about the gap: the ground cord ends in a ring terminal and no outlet adapter is supplied, so you need a grounded point to fix it to. It gives no heat rating, so the iron belongs in its stand, not on the mat.',
+    roundupNote:
+      'A 17 × 25 inch two-layer mat with stated resistivity, a wrist strap and both cords. No outlet adapter: the ground cord ends in a ring terminal.',
+    inTheBox: ['ESD mat, 17 × 25 in', 'Wrist strap', 'Coil cord', 'Common-point ground cord with ring terminal'],
+    firstSteps:
+      'Fix the ring terminal to a verified ground point before anything else, or fit an outlet ground adapter made for ESD cords. Snap the wrist strap cord to the mat. Check with a multimeter that the strap reads about 1 MΩ to the ground point.',
+    alternatives: [
+      {
+        slug: 'ifixit-portable-anti-static-mat',
+        why: 'A folding mat kit, for a bench you pack away.',
+      },
+      {
+        slug: 'strebito-large-silicone-soldering-mat',
+        why: 'A silicone mat, if you need heat protection and not static control.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the LUTICO mat come with everything needed?',
+        answer:
+          'Almost. It includes the wrist strap, coil cord and a ground cord with a ring terminal. Per the listing, the outlet ground adapter is not included.',
+      },
+      {
+        question: 'Where does the ring terminal go?',
+        answer:
+          'On a verified ground point, such as a grounded metal chassis, or on an outlet ground adapter made for ESD cords. If you are not sure a point is grounded, do not guess: measure it or ask an electrician.',
+      },
+      {
+        question: 'Why does an ESD mat have two layers?',
+        answer:
+          'Per the listing the top layer is dissipative and the bottom layer conductive: the top slows the discharge and the bottom carries it to the ground cord.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/312BVaUgs4L.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B00B2T9C8Y',
+    slug: 'ifixit-anti-static-wrist-strap',
+    title: 'iFixit Anti-Static Wrist Strap',
+    fullTitle: 'iFixit Anti-Static Wrist Strap (Adjustable up to Size XL)',
+    brand: 'iFixit',
+    category: 'accessory',
+    award: 'Best Wrist Strap for Large Wrists',
+    rank: 92,
+    ourScore: 8.3,
+    priceTier: '$',
+    featured: false,
+    tagline: 'An elastic strap that fits larger wrists, with its specs written down.',
+    excerpt:
+      'An elastic wrist strap with an adjustable buckle, 8.25 inches around unstretched, on a 6-foot coiled cord with 1 MΩ resistance. Covered by iFixit\'s lifetime warranty, per the listing.',
+    bestFor: 'Anyone who finds standard wrist straps too tight.',
+    pros: [
+      'Adjusts up to size XL (8.25 in unstretched)',
+      'Cord resistance stated: 1 MΩ',
+      '6 ft / 2 m coiled cord',
+      'Lifetime warranty stated',
+    ],
+    cons: [
+      'Shorter cord than the ARCTIC EAGLE strap',
+      'Only works when connected to a real ground',
+      'Listing does not describe the clip',
+    ],
+    features: [
+      'Elastic band with adjustable buckle',
+      'Polyester and stainless steel weave',
+      '6 ft coiled cord, 1 MΩ',
+      'Lifetime warranty',
+    ],
+    verdict:
+      'Most wrist straps come in one size, and the listing for this one says as much: small to medium is the norm. This strap is elastic with a buckle and measures 8.25 inches around before it stretches, so it sits comfortably on a larger wrist and still makes contact. The rest is written down plainly: a woven polyester and stainless steel band, a 6-foot coiled cord, 1 MΩ of resistance. Like every strap, it works only when the other end is on a real ground.',
+    roundupNote:
+      'The strap for larger wrists: elastic, 8.25 inches unstretched, with a 6-foot cord at 1 MΩ. Specs are stated plainly and the warranty is lifetime, per the listing.',
+    inTheBox: ['Wrist strap with coiled cord'],
+    firstSteps:
+      'Adjust the buckle so the band is snug on bare skin without pinching. Measure from the inside of the band to the far end of the cord: about 1 MΩ means it is working. Connect it to a verified ground point before you open an anti-static bag.',
+    alternatives: [
+      {
+        slug: 'arctic-eagle-anti-static-wrist-strap',
+        why: 'A hook-and-loop strap with a longer cord and an alligator clip.',
+      },
+      {
+        slug: 'ifixit-portable-anti-static-mat',
+        why: 'The same maker\'s mat kit, which includes a wrist strap.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What wrist size does the iFixit strap fit?',
+        answer:
+          'Per the listing it adjusts up to size XL, with an unstretched circumference of 8.25 inches (210 mm).',
+      },
+      {
+        question: 'How long is the cord?',
+        answer: 'Six feet, about 2 metres, coiled, with 1 MΩ of resistance.',
+      },
+      {
+        question: 'Does a wrist strap need a mat?',
+        answer:
+          'No. A strap on a real ground is useful on its own. A grounded mat adds protection for the board and parts lying on the bench.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/419DiOZqouL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
 
   // ---- Complete kits (iron + consumables in one box) ----
   {

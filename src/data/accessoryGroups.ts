@@ -67,6 +67,32 @@ export const ACCESSORY_GROUPS = [
     ],
   },
   {
+    key: 'magnifiers',
+    label: 'Microscopes & Magnifiers',
+    href: '/best-soldering-microscopes-and-magnifiers',
+    slugs: [
+      'tomlov-dm9-digital-microscope',
+      'andonstar-ad246s-m-hdmi-microscope',
+      'amscope-se400x-stereo-microscope',
+      'yoctosun-head-magnifier',
+      'brightech-lightview-pro-magnifying-lamp',
+      'plugable-usb-digital-microscope',
+    ],
+  },
+  {
+    key: 'mats-esd',
+    label: 'Soldering Mats & ESD',
+    href: '/best-soldering-mats-and-esd-protection',
+    slugs: [
+      'kaisi-s-130-silicone-soldering-mat',
+      'strebito-large-silicone-soldering-mat',
+      'ifixit-portable-anti-static-mat',
+      'lutico-esd-mat-17x25',
+      'arctic-eagle-anti-static-wrist-strap',
+      'ifixit-anti-static-wrist-strap',
+    ],
+  },
+  {
     key: 'essentials',
     label: 'Soldering Accessories',
     href: '/best-soldering-accessories',
