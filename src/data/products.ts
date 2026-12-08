@@ -441,8 +441,8 @@ export const PRODUCTS: Product[] = [
       'Pick the difficulty level honestly — the easiest level still teaches every joint type, and finishing beats struggling. Fit the low components first and save the display and controls for last so nothing blocks your iron. Before closing the housing, power the console and test every button, because a button that does not respond is usually one unsoldered pin and is far easier to reach before assembly.',
     alternatives: [
       {
-        slug: 'akeysrc-led-arcade-soldering-kit',
-        why: 'More joints and a dot-matrix arcade with seven games, if you want a longer build with more practice.',
+        slug: 'tkxec-7-game-handheld-soldering-kit',
+        why: 'Another seven-game handheld that runs from USB or four AAA batteries, if you do not need the difficulty levels.',
       },
       {
         slug: 'mioyoow-line-following-robot-soldering-kit',
@@ -595,8 +595,8 @@ export const PRODUCTS: Product[] = [
       'Check LED polarity once and then set up a rhythm: every LED goes in the same way round, so a single system — long leg toward the marked pad, every time — prevents the one mistake this kit punishes. Solder in rows of ten and inspect each row before moving on. If the chase pattern skips a position later, the fault is almost always that one LED reversed or one dull joint in that row.',
     alternatives: [
       {
-        slug: 'akeysrc-led-arcade-soldering-kit',
-        why: 'Also LED-heavy, but the finished board is a playable arcade rather than a light display.',
+        slug: 'tkxec-7-game-handheld-soldering-kit',
+        why: 'Also LED-heavy, but the finished board is a playable handheld console rather than a light display.',
       },
       {
         slug: 'tingbowie-soldering-practice-kit',
@@ -1372,8 +1372,8 @@ export const PRODUCTS: Product[] = [
         why: 'Similar price and difficulty if you would rather finish with a small game than an instrument.',
       },
       {
-        slug: 'akeysrc-led-arcade-soldering-kit',
-        why: 'A longer, more rewarding build for someone who wants more practice and a playable arcade.',
+        slug: 'tkxec-7-game-handheld-soldering-kit',
+        why: 'A seven-game handheld for someone who would rather end up with a console than an instrument.',
       },
     ],
     faqs: [
@@ -1399,54 +1399,55 @@ export const PRODUCTS: Product[] = [
     updatedAt: UPDATED,
   },
   {
-    asin: 'B0GK5LYVN2',
-    slug: 'akeysrc-led-arcade-soldering-kit',
-    title: 'AKEYSRC 7-Game LED Arcade Soldering Kit',
+    asin: 'B0F42QYKP8',
+    slug: 'tkxec-7-game-handheld-soldering-kit',
+    title: 'TKXEC 7-Game Handheld Soldering Kit',
     fullTitle:
-      'AKEYSRC 7-Game LED Dot Matrix Soldering Kit, Electronics Project DIY Arcade Console, STEM Gift for Boys Girls Ages 7-14 & Adults Beginner Soldering Practice Kit with Playable Result, USB Powered',
-    brand: 'AKEYSRC',
+      'TKXEC DIY Soldering Project Game Kit Electronic Practice Solder Soldering Kit',
+    brand: 'TKXEC',
     category: 'project',
     award: null,
     rank: 19,
-    ourScore: 8.6,
-    priceTier: '$$',
+    ourScore: 8.4,
+    priceTier: '$',
     featured: false,
-    tagline: 'Build a 7-game LED dot-matrix arcade you can actually play.',
+    tagline: 'Build a palm-sized console with seven retro games.',
     excerpt:
-      'A USB-powered dot-matrix arcade with seven built-in games. Plenty of LEDs to solder for satisfying repetition, and a genuinely playable console at the end that holds attention long after the soldering is done.',
-    bestFor: 'Teens and gamers who want a playable arcade as the reward.',
+      'A handheld game console you solder yourself: an LED dot-matrix screen, a score display and seven built-in retro games. It runs from USB or four AAA batteries, so it works on a desk or in a pocket once the last joint is done.',
+    bestFor: 'Teens and adults who want a playable handheld as the reward.',
     pros: [
-      'Seven playable games once built',
-      'Lots of joints for solid practice',
-      'USB powered — no battery hassle',
-      'Appeals to kids (with supervision) and adults',
+      'Seven playable retro games once built',
+      'Runs from 5V USB or four AAA batteries',
+      'USB cable and battery case in the box',
+      'Illustrated English manual plus a build video',
     ],
     cons: [
-      'Many LEDs means a longer build',
-      'Dot-matrix graphics are retro-simple',
+      'No adjustable difficulty levels',
+      'AAA batteries are not included',
     ],
     features: [
-      'LED dot-matrix display',
-      'Seven built-in games',
-      'USB powered',
-      'High joint count for practice',
+      'LED dot-matrix game screen',
+      'Seven built-in retro games',
+      'USB or 4 × AAA power',
+      'Clear acrylic case',
     ],
     verdict:
-      'The dot-matrix arcade hits the sweet spot of practice and payoff: enough LEDs to genuinely build your technique, and a console you actually want to play afterward. A strong gift pick for a teen who likes games and is curious about how they work.',
+      'A straightforward game-console build: the listing covers the essentials (seven games, two ways to power it, a manual and a video), and the finished handheld is something a teen will keep using. Pick the PEMENOL console instead if you want selectable difficulty; pick this one if you want USB power and a simpler box.',
     roundupNote:
-      'The best balance of practice and payoff for a teenager: a long run of LED joints that genuinely builds technique, and a seven-game arcade to play once the last one is done.',
+      'A seven-game handheld that runs from USB or AAA batteries, with a manual and a build video to follow. A good second option for a gamer once the build itself is the fun part.',
     inTheBox: [
-      'LED dot-matrix arcade PCB',
-      'Dot-matrix display and control components',
-      'USB power connection',
-      'Iron, solder and tools not included',
+      'Game console PCB and components',
+      'Clear acrylic case',
+      '5V USB power cable and AAA battery case',
+      'English manual with pictures (the listing also mentions a build video)',
+      'Iron, solder, tools and batteries not included',
     ],
     firstSteps:
-      'Work in sections and power the board over USB between them rather than saving all the testing for the end. Dot-matrix displays are unforgiving about orientation, so check the marked pin against the silkscreen before soldering more than two pins. If a column or row is dead later, look for a single unsoldered or bridged pin on the display header.',
+      'Solder the lowest parts first and work up to the tallest, so the board sits flat while you work. Check the orientation of the chip socket, the displays and the transistor against the board markings before soldering more than two pins of each. Power it from USB for the first test; if a row or column of the screen stays dark, look for one unsoldered or bridged pin on the display.',
     alternatives: [
       {
         slug: 'pemenol-retro-game-console-soldering-kit',
-        why: 'A shorter build with adjustable difficulty, better suited to someone soldering for the first time.',
+        why: 'Three selectable difficulty levels, better suited to someone soldering for the first time.',
       },
       {
         slug: 'gikfun-led-chaser-soldering-kit',
@@ -1455,25 +1456,25 @@ export const PRODUCTS: Product[] = [
     ],
     faqs: [
       {
-        question: 'How long does this kit take to build?',
+        question: 'How is the TKXEC game kit powered?',
         answer:
-          'Longer than a beginner kit — there are a lot of joints. Most people split it across two sessions, which also makes it easier to test in stages rather than debugging a finished board.',
+          'According to the listing, from a 5V USB supply (a power bank works) or four AAA batteries. A USB cable and a battery case are in the box; the batteries are not.',
       },
       {
-        question: 'Does it need batteries?',
+        question: 'Does it come with instructions?',
         answer:
-          'No, it runs from USB power, which removes the battery hassle and makes it easy to test partway through the build.',
+          'Yes. The listing describes an English manual with pictures and a soldering video that walks through the build.',
       },
       {
         question: 'Is it suitable for kids?',
         answer:
-          'For older children with supervision, yes. The joints are ordinary through-hole work, but the length of the build means younger makers may need it split across sittings.',
+          'The listing pitches it at teens and adults. The joints are ordinary through-hole work, so a younger maker can manage it with an adult handling the iron safety and checking part orientation.',
       },
     ],
-    image: 'https://m.media-amazon.com/images/I/51Eisz71cJL.jpg',
+    image: 'https://m.media-amazon.com/images/I/51IiePQwqmL.jpg',
     imageWidth: 500,
     imageHeight: 500,
-    updatedAt: UPDATED,
+    updatedAt: '2026-12-08',
   },
   {
     asin: 'B0BJDVDSTJ',
@@ -1603,8 +1604,8 @@ export const PRODUCTS: Product[] = [
         why: 'Also has moving parts, but teaches sensors and motor control rather than being purely decorative.',
       },
       {
-        slug: 'akeysrc-led-arcade-soldering-kit',
-        why: 'A similar price with a playable result, if you want the recipient to keep using it rather than display it.',
+        slug: 'tkxec-7-game-handheld-soldering-kit',
+        why: 'A playable result, if you want the recipient to keep using it rather than display it.',
       },
     ],
     faqs: [
