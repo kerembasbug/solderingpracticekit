@@ -56,7 +56,7 @@ Your iron is set far above the melting point of the solder — and that is corre
 | SAC305 (tin-silver-copper, lead-free) | 217–220°C (423–428°F) | 350–370°C (660–700°F) |
 | Sn99.3/Cu0.7 (tin-copper, lead-free) | about 227°C (441°F) | 360–380°C (680–715°F) |
 
-Lead-free solder melts around 35–40°C higher than leaded, which is why every lead-free row in these charts sits a little hotter. For the full comparison, see [lead-free vs leaded solder](/guides/lead-free-vs-leaded-solder).
+Lead-free solder melts around 35–40°C higher than leaded, which is why every lead-free row in these charts sits a little hotter. For the full comparison, see [lead-free vs leaded solder](/guides/lead-free-vs-leaded-solder). If you are choosing a spool, our [solder wire list](/best-solder-wire-for-electronics) has one pick for each alloy.
 
 ## Temperature by task
 

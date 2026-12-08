@@ -54,7 +54,7 @@ That is why flux burns off if the iron is far too hot: once it has cooked away, 
 - **No-clean flux** — leaves a minimal, safe residue you can usually leave in place. The most convenient choice for hobby work and the most common in flux pens and modern pastes.
 - **Water-soluble flux** — the most aggressive and best at cleaning heavily oxidised metal, but the residue is corrosive and **must** be washed off completely with water.
 
-For learning and general electronics, a **no-clean flux pen or paste** is the easiest starting point. Our recommended [solder wick and flux kit](/reviews/towot-solder-wick-flux-kit) pairs a tube of no-clean paste with desoldering braid, which covers most situations a beginner meets.
+For learning and general electronics, a **no-clean flux pen or paste** is the easiest starting point. Our recommended [solder wick and flux kit](/reviews/towot-solder-wick-flux-kit) pairs a tube of no-clean paste with desoldering braid, which covers most situations a beginner meets. To pick a form for a specific job, our [flux list](/best-flux-for-soldering) matches a jar, a syringe, a pen and a liquid to the work each suits.
 
 ## Flux forms: paste, pen, liquid or gel?
 

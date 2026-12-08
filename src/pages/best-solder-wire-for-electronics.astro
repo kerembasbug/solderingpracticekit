@@ -1,0 +1,220 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-solder-wire-for-electronics';
+const group = accessoryGroup('solder-wire');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// Start from the job on the bench, not the brand. `mm` draws the wire at ten times its real thickness.
+const jobs = [
+  {
+    mm: 0.8,
+    job: 'Through-hole kits, headers and small wires',
+    spec: '63/37 · 0.8 mm',
+    slug: 'maiyum-63-37-rosin-core-solder-wire',
+  },
+  {
+    mm: 0.3,
+    job: 'Surface-mount pads and fine-pitch touch-ups',
+    spec: '63/37 · 0.3 mm',
+    slug: 'towot-63-37-fine-solder-wire-0-3mm',
+  },
+  {
+    mm: 0.8,
+    job: 'Lead-free: school work, kits for kids, anything you sell',
+    spec: 'SAC305 · 0.8 mm',
+    slug: 'mg-chemicals-4900-sac305-solder-wire',
+  },
+  {
+    mm: 0.8,
+    job: 'A bench that gets used every week',
+    spec: '63/37 · 0.8 mm · 1 lb',
+    slug: 'kester-44-63-37-solder-wire-1lb',
+  },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Soldering Accessories', url: '/best-soldering-accessories' },
+  { name: 'Best Solder Wire', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'What is the best solder wire for electronics?',
+    answer:
+      'For learning and hobby work, 0.8 mm rosin-core wire in 63/37 or 60/40 tin-lead alloy. It melts at about 183°C and flows easily, which makes good joints easier to get. If the work must be lead-free, use a tin-silver-copper wire such as SAC305 and run the iron about 35°C hotter.',
+  },
+  {
+    question: 'What diameter solder wire should I buy?',
+    answer:
+      '0.8 mm (0.031") for through-hole parts, headers and small wires. Add a 0.3–0.5 mm spool for surface-mount pads. Wire of 1.0 mm and thicker is for heavy cables, connectors and battery leads.',
+  },
+  {
+    question: 'Is 63/37 or 60/40 solder better?',
+    answer:
+      'They are very close. 63/37 is eutectic: it turns from liquid to solid at one temperature, so a joint that moves while cooling is less likely to go dull. 60/40 has a short pasty stage. If both are available, take 63/37.',
+  },
+  {
+    question: 'Do I need separate flux if the solder has a rosin core?',
+    answer:
+      'Not for clean, new parts; the core carries enough. Extra flux helps on oxidised leads, old joints you are reworking, surface-mount pads and desoldering. Our flux list covers which form suits which job.',
+  },
+  {
+    question: 'Is leaded solder safe to use at home?',
+    answer:
+      'With ordinary habits, yes. Lead does not vaporise at soldering temperatures; the smoke is flux. The risk is getting lead on your hands and then into your mouth, so wash your hands after soldering, do not eat at the bench, and ventilate the flux fumes. Use lead-free wire for anything children will handle.',
+  },
+  {
+    question: 'Can I use plumbing solder on a circuit board?',
+    answer:
+      'No. Plumbing solder is usually acid-core or meant to be used with acid flux, which corrodes copper traces and component leads. Electronics solder has a rosin or no-clean core.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Solder Wire for Electronics (2026)',
+    description:
+      'Solder wire for electronics, chosen by job: a 63/37 spool to learn on, fine wire for surface-mount pads, two lead-free options and a one-pound bench spool.',
+    url: PATH,
+    datePublished: '2026-12-08',
+    dateModified: '2026-12-08',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Solder Wire for Electronics (2026)"
+  description={`${items.length} solder wires for electronics, chosen by job: 63/37 to learn on, fine wire for SMD pads, two lead-free spools and a one-pound bench spool. Alloy, diameter and flux for each.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-08"
+  modifiedTime="2026-12-08"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Solder Wire for Electronics
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        Three things on the label decide how a spool behaves: the alloy, the diameter and the flux
+        in the core. Brand comes a long way after those. This list picks one wire for each job a
+        hobby bench actually sees, and says what to set the iron to for it. For the theory behind
+        the numbers, see our
+        <a href="/guides/solder-wire-types-and-gauge" class="font-semibold text-brand-600 hover:text-brand-700">solder wire types and gauge chart</a>.
+      </p>
+      <Byline updated="December 8, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: wire drawn at 10x so the difference between 0.3 and 0.8 mm is visible -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="wire-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="wire-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">drawn at 10×</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900" aria-hidden="true">
+                    <span class="block w-11 rounded-full bg-gradient-to-b from-ink-100 to-ink-400" style={`height:${j.mm * 10}px`} />
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">
+                      {j.product.brand}
+                      <span class="tabular-nums text-ink-500"> · {j.spec}</span>
+                    </span>
+                  </span>
+                  <span class="shrink-0 text-sm font-semibold text-brand-600 group-hover:text-brand-700" aria-hidden="true">↓</span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          The grey bar is the wire, ten times thicker than life. Iron: 315–340°C for leaded wire, 350–370°C for lead-free.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The solder wires, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose solder wire</h2>
+      <h3>Alloy: leaded or lead-free</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[560px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Alloy</th><th scope="col" class="px-4 py-3">Melts at</th><th scope="col" class="px-4 py-3">Iron setting</th><th scope="col" class="px-4 py-3">Choose it when</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">63/37 tin-lead</th><td class="px-4 py-3 tabular-nums">183°C</td><td class="px-4 py-3 tabular-nums">315–340°C</td><td class="px-4 py-3">You are learning, or repairing older gear</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">60/40 tin-lead</th><td class="px-4 py-3 tabular-nums">183–190°C</td><td class="px-4 py-3 tabular-nums">315–340°C</td><td class="px-4 py-3">Same jobs; has a short pasty stage as it cools</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">SAC305 lead-free</th><td class="px-4 py-3 tabular-nums">217–220°C</td><td class="px-4 py-3 tabular-nums">350–370°C</td><td class="px-4 py-3">The work is sold, or handled by children</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Low-silver lead-free</th><td class="px-4 py-3 tabular-nums">217–227°C</td><td class="px-4 py-3 tabular-nums">350–380°C</td><td class="px-4 py-3">Lead-free on a budget</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Leaded wire is easier: it melts lower, wets faster and leaves a shiny joint that is simple
+        to judge. Lead-free needs more heat and gives a duller surface, which is normal for the
+        alloy. The <a href="/guides/lead-free-vs-leaded-solder">lead-free vs leaded guide</a> covers
+        the trade-off, and the <a href="/guides/soldering-iron-temperature-guide">temperature guide</a>
+        has settings for every common task.
+      </p>
+      <h3>Diameter</h3>
+      <p>
+        Diameter sets how much solder each touch delivers. 0.8 mm is the all-rounder for
+        through-hole work. On surface-mount pads it puts on too much at once, which is where a
+        0.3–0.5 mm spool comes in. Most benches end up with two spools: one thick, one thin.
+      </p>
+      <h3>Flux core</h3>
+      <p>
+        Every wire here has flux in the core, so clean parts need nothing extra. Rosin cores leave
+        amber residue that is usually cleaned off; no-clean cores leave a light film that can stay.
+        For oxidised leads, rework and surface-mount pads, add flux from our
+        <a href="/best-flux-for-soldering">flux list</a>.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these spools. Each one is on the list because its listing states the
+        alloy, the diameter and the flux content, and because together they cover the jobs above
+        without overlap. Where a listing leaves something out or contradicts itself, the review
+        says so. Our <a href="/how-we-rank">ranking method</a> explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

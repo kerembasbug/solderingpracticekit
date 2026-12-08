@@ -7,6 +7,7 @@ import FAQ from '@/components/FAQ.astro';
 import SetCard from '@/components/SetCard.astro';
 import { getSets } from '@/lib/sets';
 import { getProducts, getTopPicks } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
 import {
   websiteSchema,
   organizationSchema,
@@ -76,6 +77,8 @@ const path = [
     body: 'The small things that make every later job easier: flux, wick, a stand, a meter.',
     links: [
       { href: '/best-soldering-accessories', label: 'Soldering accessories' },
+      { href: '/best-solder-wire-for-electronics', label: 'Solder wire, by job' },
+      { href: '/best-flux-for-soldering', label: 'Flux, by job' },
       { href: '/sets/beginner-soldering-bench', label: 'Beginner bench shopping set' },
       { href: '/electronics-workbench-essentials', label: 'Test gear for the bench' },
     ],
@@ -142,7 +145,7 @@ const categories = [
     title: 'Accessories',
     desc: 'Solder suckers, wick, flux, helping hands and fume extractors for a better bench.',
     href: '/best-soldering-accessories',
-    count: all.filter((p) => p.category === 'accessory').length,
+    count: accessoryGroup('essentials').slugs.length,
   },
   {
     title: 'Test & Measurement',

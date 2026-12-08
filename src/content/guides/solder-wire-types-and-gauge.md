@@ -116,7 +116,7 @@ A typical spool might read: **Sn63Pb37 · 0.8 mm · 2.2% · RMA · 100 g**
 
 ## How much to buy
 
-A 50–100 g spool lasts a beginner a long time. Buy a small spool of leaded 0.8 mm to learn on, and add a thinner 0.5–0.6 mm spool and a lead-free spool later as your projects demand. Pair it with good [flux](/reviews/towot-solder-wick-flux-kit) and a [temperature-controlled iron](/best-soldering-irons), and you have everything the metal side of soldering requires.
+A 50–100 g spool lasts a beginner a long time. Buy a small spool of leaded 0.8 mm to learn on, and add a thinner 0.5–0.6 mm spool and a lead-free spool later as your projects demand. Our [solder wire picks](/best-solder-wire-for-electronics) name one spool for each of those jobs. Pair it with good [flux](/reviews/towot-solder-wick-flux-kit) and a [temperature-controlled iron](/best-soldering-irons), and you have everything the metal side of soldering requires.
 
 ## Storage and safety
 

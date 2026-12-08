@@ -43,6 +43,8 @@ ${SITE.name} is an independent review and buying-guide site for soldering practi
 - [Best Soldering Stations](${origin}/best-soldering-stations): Beginner station kits, Hakko and Weller pro benches, and a 2-in-1 hot air station.
 - [Best Cordless Soldering Irons](${origin}/best-cordless-soldering-irons): Battery, USB-C and butane irons for repairs away from the bench.
 - [Best Soldering Accessories](${origin}/best-soldering-accessories): Desoldering pumps, wick and flux, helping hands, and fume extractors.
+- [Best Solder Wire for Electronics](${origin}/best-solder-wire-for-electronics): Solder wire chosen by job, with alloy, diameter, flux content and iron setting for each.
+- [Best Flux for Soldering](${origin}/best-flux-for-soldering): Paste, syringe, pen, tack and liquid flux matched to the job, with which residue to clean.
 - [Best Soldering Kits for Kids & Teens](${origin}/best-soldering-kits-for-kids): Safe, fun STEM builds ranked for younger makers.
 - [Best Soldering Kits for Teens](${origin}/best-soldering-kits-for-teens): Harder builds for 13–17-year-olds — game consoles, speakers, radios and surface-mount practice.
 - [Best Electronics Kits for Adults](${origin}/best-electronics-kits-for-adults): Ten soldering builds for adults that are worth finishing.

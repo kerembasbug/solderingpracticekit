@@ -1,0 +1,227 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-flux-for-soldering';
+const group = accessoryGroup('flux');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// Flux is chosen by the job and the form it comes in; `after` is what to do with the residue.
+const jobs = [
+  {
+    form: 'Jar',
+    job: 'Splicing and tinning wires',
+    after: 'Wipe off',
+    slug: 'sra-135-rosin-paste-flux',
+  },
+  {
+    form: 'Syringe',
+    job: 'Surface-mount pads, one at a time',
+    after: 'Can stay',
+    slug: 'mg-chemicals-8341-no-clean-flux-paste',
+  },
+  {
+    form: 'Pen',
+    job: 'Touch-ups and a row of IC pins',
+    after: 'Wipe off',
+    slug: 'mg-chemicals-835-rosin-flux-pen',
+  },
+  {
+    form: 'Tack',
+    job: 'Hot-air rework and reflow',
+    after: 'Can stay',
+    slug: 'chip-quik-nc191-tack-flux',
+  },
+  {
+    form: 'Liquid',
+    job: 'Soaking wick, long connectors',
+    after: 'Wipe off',
+    slug: 'quimtech-rma-liquid-flux',
+  },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Soldering Accessories', url: '/best-soldering-accessories' },
+  { name: 'Best Soldering Flux', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'What is the best flux for soldering electronics?',
+    answer:
+      'A rosin or no-clean flux made for electronics. For circuit boards, a no-clean paste in a syringe or a flux pen is the easiest to control; for wires and tinning, a jar of rosin paste. Never use acid or plumbing flux on electronics.',
+  },
+  {
+    question: 'Do I need flux if my solder already has a rosin core?',
+    answer:
+      'Not for clean, new through-hole parts. Extra flux earns its keep on oxidised leads, joints you are reworking, surface-mount pads, drag soldering and desoldering with wick, where the flux in the core burns off before the job is done.',
+  },
+  {
+    question: 'Flux pen, paste or liquid: which should I buy first?',
+    answer:
+      'For work on boards, a syringe of no-clean paste or a pen. Paste stays where you put it; a pen is quicker and tidier across a row of pins. Buy a jar of paste instead if most of your soldering is wire.',
+  },
+  {
+    question: 'Does flux residue have to be cleaned off?',
+    answer:
+      'No-clean flux is made to stay on the board. Rosin flux, especially activated (RA) types, leaves sticky amber residue that is best removed with isopropyl alcohol and a brush. Water-soluble and acid fluxes must always be washed off; neither is on this list.',
+  },
+  {
+    question: 'Can you use too much flux?',
+    answer:
+      'Yes. Excess flux does not improve the joint. It spreads under components, leaves more residue to clean and, with liquid flux, can carry solder where you did not want it. A thin film is enough.',
+  },
+  {
+    question: 'Is flux smoke harmful?',
+    answer:
+      'The smoke from soldering is mostly vaporised flux, and it irritates the lungs. Solder with a window open or a fume extractor pulling the smoke away from your face.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Flux for Soldering Electronics (2026)',
+    description:
+      'Soldering flux for electronics, chosen by job and form: a jar of rosin paste for wires, a no-clean syringe for SMD pads, a flux pen, tack flux for hot air and a liquid for wick.',
+    url: PATH,
+    datePublished: '2026-12-08',
+    dateModified: '2026-12-08',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Flux for Soldering Electronics (2026)"
+  description={`${items.length} soldering fluxes for electronics, chosen by job: rosin paste for wires, a no-clean syringe for SMD pads, a flux pen, tack flux for hot air and a liquid for wick. With what to clean afterwards.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-08"
+  modifiedTime="2026-12-08"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Flux for Soldering Electronics
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        When solder balls up and refuses to flow, the fix is almost always flux. The harder
+        question is which form: a jar, a syringe, a pen or a bottle each suit a different job, and
+        some leave residue you should clean while others do not. This list matches one flux to
+        each job. For technique, see
+        <a href="/guides/how-to-use-flux" class="font-semibold text-brand-600 hover:text-brand-700">how to use soldering flux</a>.
+      </p>
+      <Byline updated="December 8, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: the form the flux comes in, the job it suits, and what to do with the residue -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="flux-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="flux-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">form · job · residue</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.form}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.product.title}</span>
+                  </span>
+                  <span class="shrink-0 text-right text-xs leading-tight text-ink-500">
+                    Residue
+                    <span class="block text-sm font-semibold text-ink-800">{j.after}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          Wipe off = isopropyl alcohol and a stiff brush. Every flux here is acid-free and made for electronics.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The fluxes, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose flux</h2>
+      <h3>Chemistry: what the letters mean</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[560px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Type</th><th scope="col" class="px-4 py-3">Strength</th><th scope="col" class="px-4 py-3">Residue</th><th scope="col" class="px-4 py-3">On this list</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">No-clean</th><td class="px-4 py-3">Mild</td><td class="px-4 py-3">Light film, can stay</td><td class="px-4 py-3">MG 8341, Chip Quik NC191</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">RMA rosin</th><td class="px-4 py-3">Mild to medium</td><td class="px-4 py-3">Amber, usually cleaned</td><td class="px-4 py-3">QUIMTECH liquid. The MG 835 pens are rosin too; the listing does not give the grade</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">RA rosin</th><td class="px-4 py-3">Stronger</td><td class="px-4 py-3">Amber, clean it off boards</td><td class="px-4 py-3">SRA 135</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Water-soluble</th><td class="px-4 py-3">Very strong</td><td class="px-4 py-3">Must be washed promptly</td><td class="px-4 py-3">None</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Acid / plumbing</th><td class="px-4 py-3">Corrosive</td><td class="px-4 py-3">Eats copper</td><td class="px-4 py-3">Never for electronics</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Stronger flux cleans dirtier metal and leaves residue that matters more. For new parts and
+        clean boards, a mild no-clean is enough. For old, oxidised wire, an activated rosin does
+        what a no-clean cannot.
+      </p>
+      <h3>Form: how it gets onto the joint</h3>
+      <p>
+        Paste stays where you put it, so it suits single pads and wire ends. Liquid runs, so it
+        suits a row of pins or a strip of <a href="/guides/how-to-use-solder-wick">solder wick</a>.
+        A pen is liquid with a brake on it. Tack flux is paste thick enough to hold a part still
+        under <a href="/guides/smd-rework-hot-air-and-reflow">hot air</a>.
+      </p>
+      <h3>What flux will not fix</h3>
+      <p>
+        Flux removes oxide; it does not supply heat. If a joint stays dull and lumpy with flux on
+        it, the pad is not getting hot enough: check the tip is tinned and the
+        <a href="/guides/soldering-iron-temperature-guide">iron temperature</a> suits the solder.
+        The wire itself matters too; our <a href="/best-solder-wire-for-electronics">solder wire list</a>
+        covers alloys and diameters.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these fluxes. Each is on the list because its listing states what
+        kind of flux it is, and because the five cover different jobs and forms. Where a listing
+        is thin or contradicts itself, the review says so. Our
+        <a href="/how-we-rank">ranking method</a> explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

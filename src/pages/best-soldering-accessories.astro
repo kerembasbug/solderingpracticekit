@@ -9,7 +9,8 @@ import RankedReview from '@/components/RankedReview.astro';
 import FAQ from '@/components/FAQ.astro';
 import ProductSet from '@/components/ProductSet.astro';
 import { getSetById } from '@/lib/sets';
-import { getByCategory } from '@/lib/products';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
 import {
   itemListSchema,
   faqSchema,
@@ -18,7 +19,10 @@ import {
   jsonLdGraph,
 } from '@/lib/seo';
 
-const items = await getByCategory('accessory');
+const group = accessoryGroup('essentials');
+const items = sortByScore(
+  (await getProducts()).filter((p) => (group.slugs as readonly string[]).includes(p.slug)),
+);
 
 const shoppingSet = await getSetById('beginner-soldering-bench');
 if (!shoppingSet) throw new Error('Set beginner-soldering-bench not found');
@@ -108,6 +112,12 @@ const jsonLd = jsonLdGraph(
         solder, add a helping-hands tool the first time the board slips while both hands are busy,
         and add a fume extractor as soon as you are soldering indoors regularly. Wick and flux round
         out the cleanup kit for when you move on to surface-mount work.
+      </p>
+      <p>
+        Two consumables have their own lists: <a href="/best-solder-wire-for-electronics">solder wire
+        by job</a> (alloy, diameter and what to set the iron to) and
+        <a href="/best-flux-for-soldering">flux by job</a> (jar, syringe, pen or liquid, and which
+        residue to clean).
       </p>
       <p>
         New to all of this? Our <a href="/guides/soldering-tools-checklist-for-beginners">beginner

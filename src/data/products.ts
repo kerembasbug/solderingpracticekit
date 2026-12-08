@@ -2403,6 +2403,693 @@ export const PRODUCTS: Product[] = [
     imageHeight: 500,
     updatedAt: UPDATED,
   },
+  // ---- Solder wire (2026-12-08). Specs are taken from each Amazon listing. ----
+  {
+    asin: 'B075WB98FJ',
+    slug: 'maiyum-63-37-rosin-core-solder-wire',
+    title: 'MAIYUM 63/37 Rosin-Core Solder Wire (0.8 mm)',
+    fullTitle: 'MAIYUM 63-37 Rosin Core Solder Wire 0.8mm 50g Tin Lead Electrical Soldering',
+    brand: 'MAIYUM',
+    category: 'accessory',
+    award: 'Best Solder Wire Overall',
+    rank: 56,
+    ourScore: 9.0,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Eutectic 63/37 in the diameter that suits most joints.',
+    excerpt:
+      'A small spool of 0.8 mm 63/37 tin-lead wire with a rosin core. 63/37 goes from liquid to solid at one temperature, so a joint that gets nudged while cooling is less likely to turn dull and weak.',
+    bestFor: 'A first spool for through-hole kits and general electronics.',
+    pros: [
+      '63/37 sets at a single temperature (183°C)',
+      '0.8 mm covers most through-hole joints',
+      'Rosin flux in the core, 1.8% by the listing',
+      'Small spool is easy to store',
+    ],
+    cons: [
+      'Contains lead: wash hands and ventilate',
+      'The 50 g on the listing is gross weight, spool included',
+    ],
+    features: [
+      'Sn63/Pb37 tin-lead alloy',
+      'Rosin flux core, 1.8%',
+      '0.8 mm (0.0315") diameter',
+      'Melting point 183°C (361°F)',
+      '50 g gross weight',
+    ],
+    verdict:
+      'If you buy one spool to learn on, this is the specification to buy: 63/37 alloy, 0.8 mm, rosin core. The alloy has no pasty stage as it cools, which removes one common cause of cold joints while your hands are still learning to keep still. The listing is short on detail about the flux grade, so treat it as a general-purpose rosin core and wipe heavy residue off with isopropyl alcohol.',
+    roundupNote:
+      'The specification we would hand a beginner: 63/37 so the joint sets at one temperature, 0.8 mm so one spool covers most through-hole work, rosin in the core so no separate flux is needed for clean parts.',
+    inTheBox: ['One spool of 0.8 mm 63/37 rosin-core solder (50 g gross)'],
+    firstSteps:
+      'Set a temperature-controlled iron to about 315–340°C. Touch the tip to the pad and the lead together, feed the wire into the joint rather than onto the tip, and stop as soon as the solder forms a small cone. If the solder balls up instead of flowing, the parts are dirty or too cold; clean them and try again rather than adding more wire.',
+    alternatives: [
+      {
+        slug: 'hgmzzq-60-40-rosin-core-solder',
+        why: 'The 60/40 version of the same idea. It has a short pasty stage as it cools, otherwise it behaves much the same.',
+      },
+      {
+        slug: 'zshx-lead-free-solder-wire',
+        why: 'Lead-free in the same diameter, for work that children will handle or that will be sold.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is 63/37 better than 60/40 solder?',
+        answer:
+          'Slightly, for hand soldering. 63/37 is eutectic: it melts and sets at 183°C with no half-solid stage. 60/40 passes through a few degrees where it is pasty, and a joint moved in that window can come out dull and weak. Both work well; 63/37 is a little more forgiving.',
+      },
+      {
+        question: 'What temperature should the iron be for this solder?',
+        answer:
+          'About 315–340°C (600–650°F) for most through-hole joints. The alloy melts at 183°C; the extra heat is there so the pad and lead come up to temperature in a couple of seconds.',
+      },
+      {
+        question: 'Is 0.8 mm the right diameter for circuit boards?',
+        answer:
+          'For through-hole parts, headers and small wires, yes. For fine surface-mount pads a thinner wire of 0.3–0.5 mm gives better control over how much solder goes on.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51yc8-VU6yL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B0149K4JTY',
+    slug: 'kester-44-63-37-solder-wire-1lb',
+    title: 'Kester 44 63/37 Solder Wire (0.031", 1 lb)',
+    fullTitle: 'Kester 24-6337-0027 Solder Roll, Core Size 66, 63/37 Alloy, 0.031" Diameter',
+    brand: 'Kester',
+    category: 'accessory',
+    award: 'Best Bench Spool',
+    rank: 57,
+    ourScore: 8.8,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'The one-pound spool that stays on the bench for years.',
+    excerpt:
+      'A full pound of Kester 44 rosin-core wire in 63/37 alloy and 0.031" (0.8 mm) diameter. A named Kester part number with the flux content stated, in a quantity meant for regular use.',
+    bestFor: 'Regular solderers who want one known spool for years of work.',
+    pros: [
+      'Named part number: 24-6337-0027',
+      '63/37 alloy in the all-round 0.031" size',
+      'Core size 66, listed as 3.3% flux',
+      'One pound lasts a hobbyist a very long time',
+    ],
+    cons: [
+      'Far more wire than a first project needs',
+      'Contains lead: wash hands and ventilate',
+    ],
+    features: [
+      '63/37 tin-lead alloy',
+      'Kester 44 rosin flux core, size 66 (3.3%)',
+      '0.031" (0.8 mm) diameter',
+      '1 lb spool',
+    ],
+    verdict:
+      'This is the buy-once option. The specification is the same sensible 63/37 at 0.8 mm that we suggest for learning, but in a one-pound spool from a manufacturer that publishes exactly what is in the core. Kester describes its 44 flux as an activated rosin, so expect visible amber residue; clean it off boards you care about. For a first kit a small spool is the better buy, and this is the one to move to once you solder every month.',
+    roundupNote:
+      'Same alloy and diameter as our top pick, in a one-pound spool with a published part number and flux percentage. Worth it once you solder regularly; too much wire for a first kit.',
+    inTheBox: ['One 1 lb spool of Kester 44 63/37 solder, 0.031" diameter'],
+    firstSteps:
+      'Cut off a short working length and coil it, or feed from the spool on a stand; a pound of wire is awkward to hold. Run the iron at about 315–340°C. The flux core is generous, so most clean joints need no extra flux. Wipe the amber residue from finished boards with isopropyl alcohol and a brush.',
+    alternatives: [
+      {
+        slug: 'maiyum-63-37-rosin-core-solder-wire',
+        why: 'The same alloy and diameter on a small spool, for anyone who solders a few times a year.',
+      },
+      {
+        slug: 'mg-chemicals-4900-sac305-solder-wire',
+        why: 'A branded lead-free spool if the work has to be lead-free.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What does "core size 66" mean on Kester solder?',
+        answer:
+          'It is Kester\'s code for how much flux is in the wire. The listing gives the make-up as 63% tin, 37% lead with 3.3% flux, which is a generous core for hand soldering.',
+      },
+      {
+        question: 'Does Kester 44 residue need cleaning?',
+        answer:
+          'Kester 44 is an activated rosin flux and leaves amber residue. On hobby boards it is commonly cleaned off with isopropyl alcohol, both for appearance and so it does not collect dust.',
+      },
+      {
+        question: 'How long does a 1 lb spool of solder last?',
+        answer:
+          'For kit building and occasional repairs, years. A typical through-hole joint uses a few millimetres of 0.8 mm wire.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51+2ulD2A6L.jpg',
+    imageWidth: 428,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B0DB7XT6C9',
+    slug: 'towot-63-37-fine-solder-wire-0-3mm',
+    title: 'TOWOT 63/37 Fine Solder Wire (0.3 mm)',
+    fullTitle:
+      'TOWOT 63-37 High Purity Tin Lead Rosin Core Solder Wire for Electrical Soldering, Content 1.8% Solder Flux (0.3mm, 50g)',
+    brand: 'TOWOT',
+    category: 'accessory',
+    award: 'Best Fine Wire for SMD',
+    rank: 58,
+    ourScore: 8.5,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Hair-thin 63/37 for small pads.',
+    excerpt:
+      'A 0.3 mm spool of 63/37 rosin-core wire. At this diameter each touch adds a tiny amount of solder, which is what keeps fine-pitch surface-mount pads from bridging.',
+    bestFor: 'Surface-mount practice boards and fine-pitch rework.',
+    pros: [
+      '0.3 mm gives fine control on small pads',
+      '63/37 sets at a single temperature',
+      'Rosin core, 1.8% flux by the listing',
+    ],
+    cons: [
+      'Too thin for through-hole and wire joints',
+      'Contains lead: wash hands and ventilate',
+    ],
+    features: ['Sn63/Pb37 tin-lead alloy', 'Rosin flux core, 1.8%', '0.3 mm diameter', '50 g spool'],
+    verdict:
+      'A second spool, not a first. On a 0603 resistor or a fine-pitch IC, 0.8 mm wire delivers too much solder in one touch and bridges follow. Wire this thin fixes that. On a through-hole joint it is the wrong tool: you will be feeding wire for several seconds while the pad overheats. Buy it alongside a 0.8 mm spool when you start surface-mount work.',
+    roundupNote:
+      'For surface-mount pads, where 0.8 mm wire puts on too much solder at once. Keep it next to a thicker spool; it is slow and frustrating on through-hole joints.',
+    inTheBox: ['One spool of 0.3 mm 63/37 rosin-core solder (50 g)'],
+    firstSteps:
+      'Use a fine conical or small chisel tip at about 315–340°C. Tin one pad, slide the part into the molten solder with tweezers, then solder the other side. With wire this thin the core carries very little flux per joint, so a touch of extra flux on the pads helps a lot.',
+    alternatives: [
+      {
+        slug: 'maiyum-63-37-rosin-core-solder-wire',
+        why: 'The same alloy at 0.8 mm, the size to use for through-hole parts.',
+      },
+      {
+        slug: 'mg-chemicals-8341-no-clean-flux-paste',
+        why: 'Not a wire: the flux to pair with thin solder on surface-mount pads.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is 0.3 mm solder used for?',
+        answer:
+          'Fine surface-mount work: small chip resistors and capacitors, fine-pitch IC legs and touch-up of individual pins. It is too thin to fill a through-hole joint comfortably.',
+      },
+      {
+        question: 'Do I need extra flux with very thin solder?',
+        answer:
+          'Usually, yes. A thin wire carries less flux per joint than a thick one, so adding flux to the pads first makes the solder flow and helps prevent bridges.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41Km-nC2YkL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B07QZX9LG2',
+    slug: 'zshx-lead-free-solder-wire',
+    title: 'ZSHX Lead-Free Solder Wire (0.8 mm)',
+    fullTitle:
+      'ZSHX Lead Free Solder Wire Sn99 Ag0.3 Cu0.7 Rosin core solder wire for electrical soldering (0.8mm 50g)',
+    brand: 'ZSHX',
+    category: 'accessory',
+    award: 'Best Budget Lead-Free',
+    rank: 59,
+    ourScore: 8.4,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Low-silver lead-free wire on a small spool.',
+    excerpt:
+      'A 0.8 mm lead-free wire in Sn99/Ag0.3/Cu0.7 alloy with a 2% rosin core. A low-cost way to keep lead off the bench for school projects, kits children will handle, or anything you plan to sell.',
+    bestFor: 'Lead-free soldering on a small budget.',
+    pros: [
+      'No lead in the alloy',
+      '0.8 mm suits most through-hole joints',
+      'Rosin core, 2% flux by the listing',
+    ],
+    cons: [
+      'Needs a hotter iron and wets more slowly than leaded wire',
+      'Joints look duller, which makes them harder to judge',
+    ],
+    features: [
+      'Sn99/Ag0.3/Cu0.7 lead-free alloy',
+      'Rosin flux core, 2%',
+      '0.8 mm (0.0315") diameter',
+      '50 g gross weight',
+    ],
+    verdict:
+      'A sensible lead-free starter spool. The listing quotes a 217°C melting point; low-silver alloys like this one start melting there but are not fully liquid until closer to 227°C, so set the iron a little hotter than for SAC305, around 350–380°C. Expect grainier-looking joints than leaded solder gives; that is normal for the alloy and not a sign of a bad joint.',
+    roundupNote:
+      'The inexpensive way to go lead-free. Run the iron hotter than for leaded wire (350–380°C) and expect duller joints; that is the alloy, not your technique.',
+    inTheBox: ['One spool of 0.8 mm lead-free rosin-core solder (50 g gross)'],
+    firstSteps:
+      'Raise the iron to about 350–380°C and use a chisel tip rather than a fine cone; lead-free needs more heat delivered to the joint. Keep the tip tinned, because lead-free alloys wear a dry tip faster. If the solder refuses to flow, add flux before adding heat.',
+    alternatives: [
+      {
+        slug: 'mg-chemicals-4900-sac305-solder-wire',
+        why: 'SAC305 with 3% silver from a manufacturer that publishes the standards it meets; flows a little more readily.',
+      },
+      {
+        slug: 'maiyum-63-37-rosin-core-solder-wire',
+        why: 'Leaded 63/37 if lead-free is not a requirement and you want the easiest wire to learn on.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What temperature do I need for lead-free solder?',
+        answer:
+          'About 350–370°C (660–700°F) at the tip for most joints. Lead-free alloys melt roughly 35–45°C higher than leaded ones and transfer heat less readily, so a setting that works for 63/37 will feel sluggish.',
+      },
+      {
+        question: 'Why do lead-free joints look dull?',
+        answer:
+          'Tin-silver-copper alloys cool with a slightly grainy, satin surface. A lead-free joint is judged by its shape (a smooth cone that wets both pad and lead), not by its shine.',
+      },
+      {
+        question: 'Can I mix lead-free and leaded solder on one joint?',
+        answer:
+          'Avoid it. Remove the old solder with wick or a pump first, then resolder with one alloy, so the joint has a known melting behaviour.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41VRh6HMzfL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B008OA7SYE',
+    slug: 'mg-chemicals-4900-sac305-solder-wire',
+    title: 'MG Chemicals 4900 SAC305 Lead-Free Solder (0.032")',
+    fullTitle:
+      'MG Chemicals 4900 SAC305, 96.3% Tin, 0.7% Copper, 3% Silver, No Clean Non Leaded Solder, 0.032" Diameter, 1/4 lbs Spool',
+    brand: 'MG Chemicals',
+    category: 'accessory',
+    award: 'Best Lead-Free (SAC305)',
+    rank: 60,
+    ourScore: 8.7,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Branded SAC305 with a no-clean core.',
+    excerpt:
+      'A quarter-pound spool of SAC305 lead-free wire, 0.032" (0.8 mm), with a no-clean flux core. The listing states the alloy and flux standards it meets, which is the reason to pay more than for an unbranded spool.',
+    bestFor: 'Lead-free work where you want a documented alloy.',
+    pros: [
+      'SAC305, the standard lead-free electronics alloy',
+      'No-clean flux core',
+      'Listing cites J-STD-006C (alloy) and J-STD-004B (flux)',
+      'A quarter pound is a practical hobby quantity',
+    ],
+    cons: [
+      'Costs more than low-silver lead-free wire',
+      'Still needs a hotter iron than leaded solder',
+    ],
+    features: [
+      'SAC305 tin-silver-copper alloy',
+      'No-clean flux core',
+      '0.032" (0.8 mm) diameter',
+      '1/4 lb (112 g) spool',
+    ],
+    verdict:
+      'The lead-free spool for people who want to know what they are soldering with. SAC305 carries about 3% silver, melts at 217–220°C and wets better than the cheaper low-silver alloys, and MG Chemicals states the standards the alloy and flux meet. The no-clean core leaves light residue that can stay on the board. It is the right choice for repairs to modern lead-free boards and for anything you sell.',
+    roundupNote:
+      'The documented lead-free option: SAC305 alloy and a no-clean core, with the standards named on the listing. Flows more readily than low-silver wire and costs more.',
+    inTheBox: ['One 1/4 lb (112 g) spool of SAC305 no-clean solder, 0.032" diameter'],
+    firstSteps:
+      'Set the iron to about 350–370°C with a chisel tip. Heat the pad and lead together for a second before feeding the wire; lead-free needs the joint properly hot to wet. The no-clean residue can be left in place, or wiped with isopropyl alcohol if you want a clean-looking board.',
+    alternatives: [
+      {
+        slug: 'zshx-lead-free-solder-wire',
+        why: 'A low-silver lead-free wire at a lower price, if documentation matters less than cost.',
+      },
+      {
+        slug: 'kester-44-63-37-solder-wire-1lb',
+        why: 'Leaded 63/37 from another named manufacturer, where lead is acceptable.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is SAC305 solder?',
+        answer:
+          'A lead-free alloy of tin with about 3% silver and 0.5% copper. It is the most widely used lead-free alloy in electronics manufacturing and melts at 217–220°C.',
+      },
+      {
+        question: 'Is SAC305 easier to use than cheaper lead-free solder?',
+        answer:
+          'A little. The higher silver content lowers the temperature at which the alloy is fully liquid and helps it wet the joint, so it feels less sluggish than tin-copper or low-silver wire.',
+      },
+      {
+        question: 'Does no-clean flux have to be removed?',
+        answer:
+          'No. It is formulated so the residue can stay on the board. Many people still clean it off for appearance.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41o62rvDnUL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  // ---- Flux (2026-12-08). Specs are taken from each Amazon listing. ----
+  {
+    asin: 'B008ZIV85A',
+    slug: 'sra-135-rosin-paste-flux',
+    title: 'SRA 135 Rosin Paste Flux (2 oz Jar)',
+    fullTitle:
+      'SRA Solder 135 Rosin Paste Soldering Flux For Electronics, No Clean Flux Made for Lead and Lead-Free Solder Circuit Boards and Copper Electrical Wire (2oz Jar)',
+    brand: 'SRA Soldering Products',
+    category: 'accessory',
+    award: 'Best Paste Flux',
+    rank: 61,
+    ourScore: 8.9,
+    priceTier: '$',
+    featured: false,
+    tagline: 'A jar of rosin flux for wires, tinning and stubborn joints.',
+    excerpt:
+      'A 2 oz jar of semi-solid rosin flux made for electronics. You dip a stripped wire into it or dab it on a pad, and oxidised metal that refused solder starts taking it.',
+    bestFor: 'Wire splices, tinning leads and general through-hole work.',
+    pros: [
+      'Acid-free rosin flux made for electronics',
+      'Semi-solid, so it stays where you put it',
+      'Works with leaded and lead-free solder',
+      'A 2 oz jar lasts a long time',
+    ],
+    cons: [
+      'Activated rosin (type RA): wipe the residue off boards',
+      'A jar is less precise than a pen or syringe on small pads',
+    ],
+    features: [
+      'Type RA rosin paste flux',
+      'Active range 93–315°C (200–600°F)',
+      '2 oz (56.6 g) jar',
+      'For leaded and lead-free solder',
+    ],
+    verdict:
+      'The jar to keep next to the iron for anything involving wire. Dipping a stripped, twisted end into the paste before tinning makes solder wick into the strands in a second. The listing describes it both as no-clean and as type RA; RA is an activated rosin, so on a circuit board we would still wipe the residue off with isopropyl alcohol. For fine surface-mount pads a syringe or pen puts flux down more neatly.',
+    roundupNote:
+      'The general-purpose jar. Dip a wire end or dab a pad and solder flows onto metal that refused it. It is an activated rosin, so clean the residue off circuit boards afterwards.',
+    inTheBox: ['One 2 oz (56.6 g) jar of rosin paste flux'],
+    firstSteps:
+      'For wires: strip, twist, dip the end a couple of millimetres into the paste, then tin. For a pad: pick up a little flux on a toothpick or small brush and dab it on before heating. A thin film is enough. Clean boards afterwards with isopropyl alcohol and a stiff brush.',
+    alternatives: [
+      {
+        slug: 'mg-chemicals-8341-no-clean-flux-paste',
+        why: 'A no-clean paste in a syringe, neater on surface-mount pads and safe to leave on the board.',
+      },
+      {
+        slug: 'mg-chemicals-835-rosin-flux-pen',
+        why: 'Liquid rosin flux in a pen, for a row of pins rather than a single joint.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I use paste flux from the hardware store on electronics?',
+        answer:
+          'Not if it is plumbing flux. Those are acid-based and corrode copper traces and component leads. Use a rosin or no-clean flux sold for electronics, like this one.',
+      },
+      {
+        question: 'Does SRA 135 residue need cleaning?',
+        answer:
+          'The listing calls it no-clean and also type RA (rosin activated). Activated rosin residue is best removed from circuit boards with isopropyl alcohol; on a wire splice that will be covered with heat-shrink it matters less.',
+      },
+      {
+        question: 'How much flux should I apply?',
+        answer:
+          'A thin film on the joint. More flux does not make a better joint; it only leaves more residue to clean.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41CWW+v4uOL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B00425FUW2',
+    slug: 'mg-chemicals-8341-no-clean-flux-paste',
+    title: 'MG Chemicals 8341 No-Clean Flux Paste (10 mL Syringe)',
+    fullTitle:
+      'MG Chemicals - 8341-10ML 8341 No Clean Flux Paste, 10 milliliters Pneumatic Dispenser (Complete with Plunger & Dispensing Tip)',
+    brand: 'MG Chemicals',
+    category: 'accessory',
+    award: 'Best No-Clean Syringe',
+    rank: 62,
+    ourScore: 8.8,
+    priceTier: '$',
+    featured: false,
+    tagline: 'No-clean paste you can place one pad at a time.',
+    excerpt:
+      'A 10 mL syringe of no-clean flux paste with a plunger and dispensing tip. It puts a small bead of flux exactly on a pad or along a row of pins, and the residue is made to stay on the board.',
+    bestFor: 'Surface-mount parts, drag soldering and board repairs.',
+    pros: [
+      'No-clean: residue can be left in place',
+      'Syringe places flux precisely',
+      'Plunger and dispensing tip included',
+      'Works with leaded and lead-free solder',
+    ],
+    cons: [
+      'Only 10 mL in the syringe',
+      'Residue stays visible unless you clean it',
+    ],
+    features: [
+      'No-clean flux paste',
+      '10 mL syringe with plunger and tip',
+      'Non-corrosive, non-conductive residue (per listing)',
+      'For leaded and lead-free solder',
+    ],
+    verdict:
+      'The flux to reach for when the work is on a board. A syringe lets you lay a thin line along one side of an IC or a dot on a single pad, and the paste holds its place under the iron. MG Chemicals describes the residue as non-corrosive, non-conductive and moisture resistant, so cleaning is optional. Ten millilitres sounds small and goes a long way at the rate surface-mount work uses it.',
+    roundupNote:
+      'Flux for work on a board: a syringe to place it precisely and a no-clean formula whose residue can stay. The one to buy if you are starting surface-mount soldering.',
+    inTheBox: ['One 10 mL syringe of no-clean flux paste', 'Plunger', 'Dispensing tip'],
+    firstSteps:
+      'Fit the plunger and tip, then press out a line about as thick as a pencil lead along the pads. Solder as normal; the paste turns liquid as it heats. Cap the syringe after use and store it upright so the tip does not clog.',
+    alternatives: [
+      {
+        slug: 'chip-quik-nc191-tack-flux',
+        why: 'A tackier no-clean flux that holds parts in place for hot-air rework.',
+      },
+      {
+        slug: 'sra-135-rosin-paste-flux',
+        why: 'A larger jar of rosin paste for wires and through-hole joints.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What does no-clean flux mean?',
+        answer:
+          'The residue left after soldering is non-corrosive and non-conductive, so it does not have to be washed off. You can still remove it with isopropyl alcohol for a cleaner-looking board.',
+      },
+      {
+        question: 'Is paste or liquid flux better for SMD soldering?',
+        answer:
+          'Paste stays where you put it, which suits placing parts and working pad by pad. Liquid spreads along a row of pins quickly, which suits drag soldering. Many benches keep both.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31QRatkwixL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B0CN29BZKV',
+    slug: 'quimtech-rma-liquid-flux',
+    title: 'QUIMTECH RMA Liquid Flux (30 mL Dropper)',
+    fullTitle:
+      'QUIMTECH Liquid Solder Flux Dropper (30 ml/1 Oz.), RMA Liquid Solder Flux, No Clean Liquid Flux, Rosin Flux for Electronics',
+    brand: 'QUIMTECH',
+    category: 'accessory',
+    award: 'Best Liquid Flux',
+    rank: 63,
+    ourScore: 8.4,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Thin rosin flux in a dropper bottle.',
+    excerpt:
+      'A 30 mL dropper bottle of mildly activated rosin (RMA) liquid flux. A drop spreads along a whole row of pins, which is what you want for drag soldering and for lifting solder with wick.',
+    bestFor: 'Drag soldering, wick work and reflowing old joints.',
+    pros: [
+      'Liquid spreads along a row of pins from one drop',
+      'RMA: a mild rosin flux',
+      '30 mL is a lot of liquid flux for hobby use',
+      'Listing says it works on leaded and lead-free solder',
+    ],
+    cons: [
+      'Easy to apply too much; it runs under parts',
+      'A young brand with less history than the big names',
+    ],
+    features: [
+      'RMA (rosin mildly activated) liquid flux',
+      '30 mL dropper bottle',
+      'For tin-lead and lead-free alloys (per listing)',
+      'RoHS compliant (per listing)',
+    ],
+    verdict:
+      'Liquid flux earns its place for jobs where flux has to travel: a row of IC pins, a strip of wick, a connector with twenty joints. One drop wets the lot. The trade-off is control, because liquid goes where it wants, including under components. The maker describes it as non-corrosive and no-clean; we would still wipe a flooded board with isopropyl alcohol. For single pads, a syringe paste is tidier.',
+    roundupNote:
+      'For jobs where flux needs to spread: a row of pins, a length of wick. One drop covers them. Easy to over-apply, so use the dropper sparingly.',
+    inTheBox: ['One 30 mL dropper bottle of RMA liquid flux'],
+    firstSteps:
+      'Put one drop at the end of a row of pins and let it run along them, then drag the iron down the row. For wick, put a drop on the braid before pressing it onto the joint. Keep the bottle capped; the solvent evaporates.',
+    alternatives: [
+      {
+        slug: 'mg-chemicals-835-rosin-flux-pen',
+        why: 'Liquid rosin flux in a pen, which meters it out and is harder to spill.',
+      },
+      {
+        slug: 'mg-chemicals-8341-no-clean-flux-paste',
+        why: 'A paste that stays put, for single pads and placing parts.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is RMA flux?',
+        answer:
+          'Rosin mildly activated: a rosin flux with a small amount of activator added to help it clean lightly oxidised metal. It is the traditional general-purpose flux for hand-soldering electronics.',
+      },
+      {
+        question: 'When is liquid flux better than paste?',
+        answer:
+          'When the flux needs to cover distance. A drop spreads along a row of pins or soaks into wick, which paste does not do until it melts.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31UaWhmcZFL.jpg',
+    imageWidth: 230,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B077GVRMZQ',
+    slug: 'mg-chemicals-835-rosin-flux-pen',
+    title: 'MG Chemicals 835 Rosin Flux Pens (2 × 10 mL)',
+    fullTitle: 'MG Chemicals 835-PX2 Flux Pen Soldering, 2 x 10 mL, Amber',
+    brand: 'MG Chemicals',
+    category: 'accessory',
+    award: 'Best Flux Pen',
+    rank: 64,
+    ourScore: 8.6,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Rosin flux you draw on like a marker.',
+    excerpt:
+      'Two 10 mL pens filled with liquid rosin flux. Press the tip, draw along the pads, solder. A pen is the least messy way to keep flux on a small bench.',
+    bestFor: 'Tidy flux application on circuit boards.',
+    pros: [
+      'Pen meters out a thin, even film',
+      'Two pens in the pack',
+      'Works with leaded and lead-free solder',
+      'Non-corrosive residue (per listing)',
+    ],
+    cons: [
+      'Rosin residue is amber and worth cleaning off',
+      'Pen tip has to be pressed to start the flow',
+    ],
+    features: [
+      'Liquid rosin flux',
+      '2 × 10 mL pens',
+      'For leaded and lead-free solder',
+      'RoHS compliant (per listing)',
+    ],
+    verdict:
+      'A flux pen is the form most people end up using daily, because it is fast and nothing spills. This pack gives you two pens of MG Chemicals rosin flux. It wets quickly, and the amber residue comes off easily with isopropyl alcohol. A pen lays down a thin film, which is right for touch-ups and rows of pins; for a badly oxidised wire, paste from a jar does more.',
+    roundupNote:
+      'The tidy option: press, draw, solder. Two rosin flux pens that suit touch-ups and rows of pins. Wipe the amber residue off afterwards.',
+    inTheBox: ['Two 10 mL rosin flux pens'],
+    firstSteps:
+      'Press the tip down on scrap a few times until it is wet, then draw a single pass over the pads. Do not pump the tip on the board itself or it floods. Cap it firmly; the tip dries out if left open.',
+    alternatives: [
+      {
+        slug: 'quimtech-rma-liquid-flux',
+        why: 'The same kind of liquid flux in a dropper bottle, with more volume and less control.',
+      },
+      {
+        slug: 'mg-chemicals-8341-no-clean-flux-paste',
+        why: 'A no-clean paste, if you would rather not clean residue at all.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How do you use a flux pen?',
+        answer:
+          'Press the tip on scrap to start the flow, draw it once across the pads or pins, then solder while the flux is still wet. A single thin pass is enough.',
+      },
+      {
+        question: 'Does rosin flux pen residue need cleaning?',
+        answer:
+          'MG Chemicals lists it as non-corrosive, so it will not harm the board. It is sticky and amber-coloured, though, so most people remove it with isopropyl alcohol.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/318m+BRcbDL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B08KJPG3NZ',
+    slug: 'chip-quik-nc191-tack-flux',
+    title: 'Chip Quik NC191 No-Clean Tack Flux (10 cc Syringe)',
+    fullTitle: 'CHIP QUIK NC191 Smooth Flow Tack Flux No-Clean (10cc Syringe)',
+    brand: 'Chip Quik',
+    category: 'accessory',
+    award: 'Best Tack Flux for Rework',
+    rank: 65,
+    ourScore: 8.5,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Sticky no-clean flux that holds parts for hot air.',
+    excerpt:
+      'A 10 cc syringe of tacky, halogen-free no-clean flux. Tack flux is thick enough to hold a small part on its pads while hot air or an iron brings the solder up to temperature.',
+    bestFor: 'Hot-air rework and reflowing surface-mount parts.',
+    pros: [
+      'Tacky: holds small parts in place',
+      'No-clean, classified ROL0',
+      'Halogen free (EN14582, per listing)',
+      'Works with leaded and lead-free solder',
+    ],
+    cons: [
+      'More than a plain through-hole joint needs',
+      'Listing does not mention a dispensing needle',
+    ],
+    features: [
+      'Synthetic no-clean tack flux',
+      'Flux classification ROL0',
+      'Activation temperature 140°C (284°F)',
+      '10 cc syringe',
+    ],
+    verdict:
+      'This is rework flux. When you lift a chip with hot air, reflow a QFN or reseat a connector, a tack flux keeps the part from skating off its pads and stays active through a longer heating cycle than thin liquid does. Chip Quik states the classification (ROL0), the activation temperature and the halogen test method on the listing. For ordinary through-hole kits it is unnecessary; a pen or the flux already in your solder is enough.',
+    roundupNote:
+      'For hot-air and surface-mount rework: thick enough to hold a part on its pads and active through a long heat cycle. Unnecessary for ordinary through-hole kits.',
+    inTheBox: ['One 10 cc syringe of no-clean tack flux'],
+    firstSteps:
+      'Squeeze a thin bead across the pads, set the part into it with tweezers, then heat. Under hot air the flux turns clear and the part pulls itself into line as the solder melts. The residue can stay; wipe it with isopropyl alcohol if you want the board clean.',
+    alternatives: [
+      {
+        slug: 'mg-chemicals-8341-no-clean-flux-paste',
+        why: 'A no-clean paste with plunger and tip included, for iron work on surface-mount pads.',
+      },
+      {
+        slug: 'towot-solder-wick-flux-kit',
+        why: 'No-clean flux bundled with desoldering braid, if you are removing solder rather than reflowing it.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is tack flux?',
+        answer:
+          'A thick, sticky flux. Its tackiness holds small surface-mount parts on their pads before and during heating, which is why it is used for hot-air rework and reflow.',
+      },
+      {
+        question: 'What does ROL0 mean on flux?',
+        answer:
+          'It is a flux classification: rosin-based (RO), low activity (L), with no detectable halides (0). In practice it marks a mild flux whose residue is safe to leave on a board.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41GI-ZQV+lL.jpg',
+    imageWidth: 500,
+    imageHeight: 400,
+    updatedAt: '2026-12-08',
+  },
 
   // ---- Complete kits (iron + consumables in one box) ----
   {

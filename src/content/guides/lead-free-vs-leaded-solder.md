@@ -94,7 +94,7 @@ With leaded solder, the realistic exposure route is **hand-to-mouth**: residue o
 ## So which should you buy?
 
 - **Learning at home, by yourself?** Leaded 63/37 or 60/40 (0.6–0.8 mm) is the gentlest way to build technique. Wash your hands and ventilate. Our pick is a spool of [60/40 rosin-core solder](/reviews/hgmzzq-60-40-rosin-core-solder).
-- **Soldering with or for [kids and teens](/best-soldering-kits-for-kids#parents-guide), or building something others will handle?** Choose lead-free.
+- **Soldering with or for [kids and teens](/best-soldering-kits-for-kids#parents-guide), or building something others will handle?** Choose lead-free. Our [solder wire list](/best-solder-wire-for-electronics) has a budget spool and a SAC305 one.
 - **Building products to sell, or in a RoHS region?** Lead-free is required.
 
 Whatever you pick, get **thin, rosin-core** solder so flux is built in — our [solder wire guide](/guides/solder-wire-types-and-gauge) explains the diameters and alloy codes — and pair it with the right [iron](/guides/how-to-choose-a-soldering-iron) and a [practice kit](/best-soldering-practice-kits). Then work through our [beginner soldering guide](/guides/how-to-solder-for-beginners).
