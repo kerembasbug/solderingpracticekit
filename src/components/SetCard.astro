@@ -1,4 +1,5 @@
 ---
+import ProductImage from '@/components/ProductImage.astro';
 import type { ResolvedSet } from '@/lib/sets';
 import { setHref } from '@/lib/sets';
 
@@ -17,7 +18,7 @@ const preview = set.items.slice(0, 4);
     {
       preview.map((i) => (
         <span class="h-14 w-14 overflow-hidden rounded-lg border border-ink-100 bg-white p-1">
-          <img src={i.image} alt="" width={i.imageWidth} height={i.imageHeight} loading="lazy" decoding="async" class="h-full w-full object-contain" />
+          <ProductImage src={i.image} alt="" width={i.imageWidth} height={i.imageHeight} variant="thumb" class="h-full w-full object-contain" />
         </span>
       ))
     }

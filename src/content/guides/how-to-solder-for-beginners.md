@@ -1,5 +1,5 @@
 ---
-heroImage: '/images/guides/how-to-solder-for-beginners.jpg'
+heroImage: '/images/guides/how-to-solder-for-beginners.svg'
 title: 'How to Solder for Beginners: A Complete Step-by-Step Guide'
 seoTitle: 'How to Solder for Beginners: Step-by-Step Guide'
 description: 'Learn how to solder from scratch: the tools you need, safety, tinning the tip, making a good joint, soldering wires, fixing mistakes and a simple practice plan.'

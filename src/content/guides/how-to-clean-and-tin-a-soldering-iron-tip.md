@@ -1,5 +1,5 @@
 ---
-heroImage: '/images/guides/how-to-clean-and-tin-a-soldering-iron-tip.jpg'
+heroImage: '/images/guides/how-to-clean-and-tin-a-soldering-iron-tip.svg'
 title: 'How to Clean and Tin a Soldering Iron Tip (and Make It Last)'
 seoTitle: 'How to Clean a Soldering Iron Tip (and Tin It Properly)'
 description: 'How to clean a soldering iron tip, tin a new one, revive a black oxidized tip, which cleaners to use (brass wool, sponge, tip tinner) and the habits that make tips last.'

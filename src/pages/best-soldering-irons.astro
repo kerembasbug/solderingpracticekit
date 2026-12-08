@@ -1,4 +1,5 @@
 ---
+import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
@@ -189,7 +190,10 @@ const jsonLd = jsonLdGraph(
       <p>
         Want a narrower list? See our dedicated rankings of the
         <a href="/best-soldering-stations">best soldering stations</a> and the
-        <a href="/best-cordless-soldering-irons">best cordless soldering irons</a>.
+        <a href="/best-cordless-soldering-irons">best cordless soldering irons</a>, or our
+        <a href="/best-soldering-irons-for-hobbyists">soldering irons for hobbyists</a> picks, chosen by
+        how often you solder. Not sure an iron is even the right tool for the job? See
+        <a href="/soldering-gun-vs-soldering-iron">soldering gun vs soldering iron</a>.
       </p>
       <p>
         Still weighing your options? Compare a bench station against a battery iron in our
@@ -208,4 +212,5 @@ const jsonLd = jsonLdGraph(
 
     <section class="mt-16"><FAQ faqs={faqs} /></section>
   </div>
+  <StickyCta product={tools[0]} label="Our #1 pick" />
 </BaseLayout>

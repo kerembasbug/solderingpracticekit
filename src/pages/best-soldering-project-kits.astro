@@ -1,4 +1,5 @@
 ---
+import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
@@ -105,10 +106,13 @@ const jsonLd = jsonLdGraph(
         <a href="/guides/how-to-solder-for-beginners">beginner soldering guide</a> before you start.
         Still deciding between a plain trainer and a gadget kit? Our
         <a href="/practice-kit-vs-project-kit">practice kit vs project kit guide</a> explains
-        the difference and gives you a clear first-buy recommendation.
+        the difference and gives you a clear first-buy recommendation. Buying for yourself rather
+        than a child? Our <a href="/best-electronics-kits-for-adults">electronics kits for adults</a>
+        list has ten builds worth finishing.
       </p>
     </section>
 
     <section class="mt-16"><FAQ faqs={faqs} /></section>
   </div>
+  <StickyCta product={kits[0]} label="Our #1 pick" />
 </BaseLayout>

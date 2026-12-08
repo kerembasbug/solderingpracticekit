@@ -44,6 +44,9 @@ ${SITE.name} is an independent review and buying-guide site for soldering practi
 - [Best Cordless Soldering Irons](${origin}/best-cordless-soldering-irons): Battery, USB-C and butane irons for repairs away from the bench.
 - [Best Soldering Accessories](${origin}/best-soldering-accessories): Desoldering pumps, wick and flux, helping hands, and fume extractors.
 - [Best Soldering Kits for Kids & Teens](${origin}/best-soldering-kits-for-kids): Safe, fun STEM builds ranked for younger makers.
+- [Best Soldering Kits for Teens](${origin}/best-soldering-kits-for-teens): Harder builds for 13–17-year-olds — game consoles, speakers, radios and surface-mount practice.
+- [Best Electronics Kits for Adults](${origin}/best-electronics-kits-for-adults): Ten soldering builds for adults that are worth finishing.
+- [Best Soldering Irons for Hobbyists](${origin}/best-soldering-irons-for-hobbyists): Soldering irons for electronics hobbyists, picked by how often you solder.
 - [Best Complete Soldering Kits for Beginners](${origin}/best-complete-soldering-kits): Kits that bundle the iron, solder and basic tools in one box.
 - [Soldering Gift Guide](${origin}/soldering-gift-guide): STEM soldering and electronics gifts matched to the recipient, from first kits for children to upgrades for makers.
 - [Electronics Workbench Essentials](${origin}/electronics-workbench-essentials): Which test and bench tools to buy after a soldering iron, and in what order.
@@ -63,6 +66,7 @@ ${SITE.name} is an independent review and buying-guide site for soldering practi
 - [Jitterbug vs Robot Car Kit](${origin}/jitterbug-vs-robot-car-kit): The best first soldering kit for kids, by age and joint count.
 - [YIHUA 926 III vs Weller WE1010NA](${origin}/yihua-926-iii-vs-weller-we1010na): Budget station bundle versus the premium, professional-grade Weller brand.
 - [Hakko FX-888DX vs Weller WE1010NA](${origin}/hakko-fx888dx-vs-weller-we1010na): The two trusted pro station brands compared on tips, control and value.
+- [Soldering Gun vs Soldering Iron](${origin}/soldering-gun-vs-soldering-iron): Which tool suits which job, by the size of what you are joining.
 
 ## Shopping sets (complete kit lists by job)
 
@@ -71,11 +75,13 @@ ${setLines}
 
 ## Tools
 
+- [Calculators & Reference Charts](${origin}/tools): Every free calculator and reference chart in one place.
 - [Resistor Color Code Calculator](${origin}/tools/resistor-color-code-calculator): 4- and 5-band resistor values and tolerance from their colors, with a color chart.
 - [LED Resistor Calculator](${origin}/tools/led-resistor-calculator): Resistor value, standard part and wattage for an LED from supply voltage, LED type and current.
 
 ## Guides
 
+- [All Guides](${origin}/guides): Every how-to and technique guide.
 ${guideLines}
 
 ## Product reviews

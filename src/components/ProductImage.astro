@@ -1,0 +1,57 @@
+---
+import { amazonImg } from '@/lib/amazon/images';
+
+interface Props {
+  src: string;
+  alt: string;
+  /** Intrinsic size of the source image (keeps the aspect-ratio box stable). */
+  width: number;
+  height: number;
+  /** thumb: boxes up to ~64px · card: list/grid cards · hero: the main product shot. */
+  variant?: 'thumb' | 'card' | 'hero';
+  loading?: 'lazy' | 'eager';
+  fetchpriority?: 'high' | 'low' | 'auto';
+  /** Overrides the default `sizes` for the variant. */
+  sizes?: string;
+  class?: string;
+}
+
+const {
+  src,
+  alt,
+  width,
+  height,
+  variant = 'card',
+  loading = 'lazy',
+  fetchpriority,
+  sizes,
+  class: className,
+} = Astro.props;
+
+const longest = Math.max(width, height) || 500;
+const ladder = variant === 'thumb' ? [160] : variant === 'hero' ? [500, 800, 1200] : [320, 500, 800];
+// Never request more pixels than the source has (the CDN would return the same file).
+const steps = ladder.filter((s, i) => i === 0 || s <= longest);
+const srcset =
+  steps.length > 1
+    ? steps.map((s) => `${amazonImg(src, s)} ${Math.round((s * width) / longest)}w`).join(', ')
+    : undefined;
+const fallback = amazonImg(src, variant === 'thumb' ? 160 : Math.min(500, longest));
+const defaultSizes =
+  variant === 'hero'
+    ? '(min-width: 1024px) 330px, 90vw'
+    : '(min-width: 1024px) 300px, (min-width: 640px) 45vw, 90vw';
+---
+
+<img
+  src={fallback}
+  srcset={srcset}
+  sizes={srcset ? (sizes ?? defaultSizes) : undefined}
+  alt={alt}
+  width={width}
+  height={height}
+  loading={loading}
+  decoding="async"
+  fetchpriority={fetchpriority}
+  class={className}
+/>

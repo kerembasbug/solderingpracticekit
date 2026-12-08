@@ -1,4 +1,5 @@
 ---
+import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
@@ -183,4 +184,5 @@ const jsonLd = jsonLdGraph(
       <FAQ faqs={faqs} />
     </section>
   </div>
+  <StickyCta product={kits[0]} label="Our #1 pick" />
 </BaseLayout>

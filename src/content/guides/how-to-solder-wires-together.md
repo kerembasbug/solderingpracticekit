@@ -10,7 +10,7 @@ takeaways:
 pubDate: 2026-06-23
 updatedDate: 2026-10-20
 category: 'Technique'
-heroImage: '/images/guides/how-to-solder-wires-together.jpg'
+heroImage: '/images/guides/how-to-solder-wires-together.svg'
 set: 'wire-splicing-kit'
 relatedProducts:
   - kaisiking-helping-hands-magnifier

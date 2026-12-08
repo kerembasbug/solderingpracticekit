@@ -1,4 +1,5 @@
 ---
+import ProductImage from '@/components/ProductImage.astro';
 import type { Product } from '@/lib/types';
 import StarRating from '@/components/StarRating.astro';
 import AffiliateButton from '@/components/AffiliateButton.astro';
@@ -32,15 +33,7 @@ const cards: Product[] = [a, b];
           </span>
         )}
         <a href={`/reviews/${p.slug}`} class="block aspect-square overflow-hidden rounded-xl border border-ink-100 bg-white p-4">
-          <img
-            src={p.image}
-            alt={p.fullTitle}
-            width={p.imageWidth}
-            height={p.imageHeight}
-            loading="lazy"
-            decoding="async"
-            class="h-full w-full object-contain"
-          />
+          <ProductImage src={p.image} alt={p.fullTitle} width={p.imageWidth} height={p.imageHeight} sizes="(min-width: 768px) 440px, 85vw" class="h-full w-full object-contain" />
         </a>
         <p class="mt-4 text-xs font-semibold uppercase tracking-wide text-ink-500">{p.brand}</p>
         <h3 class="mt-1 text-xl font-bold leading-snug text-ink-900">

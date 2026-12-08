@@ -7,6 +7,7 @@ import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
 import RankedReview from '@/components/RankedReview.astro';
 import FAQ from '@/components/FAQ.astro';
+import StickyCta from '@/components/StickyCta.astro';
 import ProductSet from '@/components/ProductSet.astro';
 import { getSetById } from '@/lib/sets';
 import { getProducts } from '@/lib/products';
@@ -223,4 +224,5 @@ const jsonLd = jsonLdGraph(
 
     <section class="mt-16"><FAQ faqs={faqs} /></section>
   </div>
+  {picks[0] && <StickyCta product={picks[0].product} label="Our #1 pick" />}
 </BaseLayout>

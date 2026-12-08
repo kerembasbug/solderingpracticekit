@@ -2,6 +2,7 @@
 import type { Product } from '@/lib/types';
 import { affiliateUrl } from '@/lib/amazon/links';
 import StarRating from '@/components/StarRating.astro';
+import ProductImage from '@/components/ProductImage.astro';
 
 interface Props {
   products: Product[];
@@ -10,7 +11,45 @@ interface Props {
 const { products, caption } = Astro.props;
 ---
 
-<div class="relative overflow-x-auto rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+<!-- Phones: one row per product, nothing clipped, button always in reach. -->
+<div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)] md:hidden">
+  {caption && <p class="border-b border-ink-100 px-4 py-3 text-sm text-ink-500">{caption.replace(' — scroll for more.', '.')}</p>}
+  <ol class="divide-y divide-ink-100">
+    {
+      products.map((p, i) => (
+        <li class="px-4 py-5">
+          <div class="flex items-start gap-3.5">
+            <span class="mt-0.5 w-5 shrink-0 text-sm font-bold tabular-nums text-ink-400" aria-hidden="true">{i + 1}</span>
+            <ProductImage src={p.image} alt="" width={p.imageWidth} height={p.imageHeight} variant="thumb" class="h-16 w-16 shrink-0 rounded-lg border border-ink-100 bg-white object-contain" />
+            <div class="min-w-0 flex-1">
+              {p.award && <span class="block text-[0.7rem] font-bold uppercase tracking-wide text-brand-600">{p.award}</span>}
+              <a href={`/reviews/${p.slug}`} class="block font-semibold leading-snug text-ink-900 hover:text-brand-600">{p.title}</a>
+              <p class="mt-1 text-sm leading-snug text-ink-600">{p.bestFor}</p>
+              <div class="mt-2 flex items-center gap-2">
+                <StarRating score={p.ourScore} size={14} />
+                <span class="text-sm font-bold text-ink-700">{p.ourScore.toFixed(1)}</span>
+                <span class="text-xs text-ink-500">· {p.priceTier}</span>
+              </div>
+            </div>
+          </div>
+          <a
+            href={affiliateUrl(p.asin)}
+            target="_blank"
+            rel="sponsored nofollow noopener"
+            aria-label={`Check Price: ${p.title} (opens in a new tab)`}
+            data-cta-label="Check Price →"
+            data-cta-position="inline"
+            class="btn-buy hover:btn-buy-hover mt-4 min-h-11 w-full px-4 py-2.5 text-sm"
+          >
+            Check Price →
+          </a>
+        </li>
+      ))
+    }
+  </ol>
+</div>
+
+<div class="relative hidden overflow-x-auto rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)] md:block">
   <table class="w-full min-w-[720px] border-collapse text-left">
     {caption && <caption class="px-5 pt-4 text-left text-sm text-ink-500">{caption}</caption>}
     <thead>
@@ -28,7 +67,7 @@ const { products, caption } = Astro.props;
           <tr class="align-middle transition-colors hover:bg-ink-50/60">
             <td class="px-5 py-4">
               <div class="flex items-center gap-3">
-                <img src={p.image} alt={p.fullTitle} width="48" height="48" loading="lazy" decoding="async" class="h-12 w-12 shrink-0 rounded-md object-contain" />
+                <ProductImage src={p.image} alt={p.fullTitle} width={p.imageWidth} height={p.imageHeight} variant="thumb" class="h-12 w-12 shrink-0 rounded-md object-contain" />
                 <div class="min-w-0">
                   {p.award && <span class="text-[0.7rem] font-bold uppercase tracking-wide text-brand-600">{p.award}</span>}
                   <a href={`/reviews/${p.slug}`} class="block truncate font-semibold text-ink-900 hover:text-brand-600">{p.title}</a>

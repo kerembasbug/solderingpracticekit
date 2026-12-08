@@ -10,7 +10,7 @@ takeaways:
 pubDate: 2026-06-23
 updatedDate: 2026-10-20
 category: 'Technique'
-heroImage: '/images/guides/how-to-solder-battery-tabs.jpg'
+heroImage: '/images/guides/how-to-solder-battery-tabs.svg'
 set: 'battery-pack-tabbing-kit'
 relatedProducts:
   - fnirsi-hs-02a-soldering-iron

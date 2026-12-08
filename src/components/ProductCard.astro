@@ -1,4 +1,5 @@
 ---
+import ProductImage from '@/components/ProductImage.astro';
 import type { Product } from '@/lib/types';
 import StarRating from '@/components/StarRating.astro';
 import AffiliateButton from '@/components/AffiliateButton.astro';
@@ -32,15 +33,7 @@ const displayRank = rank ?? product.rank;
 
   <a href={reviewHref} class="block bg-white p-5" aria-label={`Read our ${product.title} review`}>
     <div class="aspect-square w-full overflow-hidden rounded-lg bg-white">
-      <img
-        src={product.image}
-        alt={product.fullTitle}
-        width={product.imageWidth}
-        height={product.imageHeight}
-        loading="lazy"
-        decoding="async"
-        class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
-      />
+      <ProductImage src={product.image} alt={product.fullTitle} width={product.imageWidth} height={product.imageHeight} class="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105" />
     </div>
   </a>
 

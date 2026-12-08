@@ -10,7 +10,7 @@ takeaways:
 pubDate: 2026-06-23
 updatedDate: 2026-10-20
 category: 'Materials'
-heroImage: '/images/guides/solder-wire-types-and-gauge.jpg'
+heroImage: '/images/guides/solder-wire-types-and-gauge.svg'
 relatedProducts:
   - hgmzzq-60-40-rosin-core-solder
   - towot-solder-wick-flux-kit

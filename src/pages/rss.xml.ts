@@ -12,6 +12,8 @@ export async function GET(context: APIContext) {
     title: `${SITE.name} — Guides`,
     description: SITE.description,
     site: context.site ?? SITE.url,
+    // The site serves slash-free URLs; without this every feed link costs a redirect.
+    trailingSlash: false,
     items: guides.map((guide) => ({
       title: guide.data.title,
       description: guide.data.description,
