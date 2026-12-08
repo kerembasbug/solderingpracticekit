@@ -13,7 +13,7 @@ const dry = args.includes('--dry');
 const all = args.includes('--all');
 const sinceAt = args.indexOf('--since');
 const since = sinceAt >= 0 ? args[sinceAt + 1] : null;
-const paths = args.filter((a, i) => a.startsWith('/') && i !== sinceAt + 1);
+const paths = args.filter((a, i) => a.startsWith('/') && (sinceAt < 0 || i !== sinceAt + 1));
 
 async function sitemapEntries() {
   const index = await (await fetch(`${ORIGIN}/sitemap-index.xml`)).text();
