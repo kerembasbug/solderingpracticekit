@@ -1,0 +1,271 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-soldering-iron-tips-and-tip-cleaners';
+const group = accessoryGroup('tip-care');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// Ordered as the routine runs: clean, rescue, park, and only then replace.
+const jobs = [
+  {
+    tool: 'Wool',
+    job: 'Between joints',
+    pick: 'Hakko 599B-02',
+    step: 'Clean',
+    slug: 'hakko-599b-02-tip-cleaner',
+  },
+  {
+    tool: 'Paste',
+    job: 'Tip gone black',
+    pick: 'Thermaltronics tinner',
+    step: 'Rescue',
+    slug: 'thermaltronics-tmt-tc-2-tip-tinner',
+  },
+  {
+    tool: 'Stand',
+    job: 'Park a hot iron',
+    pick: 'YIHUA D-2',
+    step: 'Park',
+    slug: 'yihua-d-2-soldering-iron-holder',
+  },
+  {
+    tool: 'Slots',
+    job: 'Iron and spares',
+    pick: 'YIHUA X-4',
+    step: 'Park',
+    slug: 'yihua-x-4-soldering-iron-holder',
+  },
+  {
+    tool: 'ET',
+    job: 'Weller WE1010NA',
+    pick: 'Weller ETSET-5',
+    step: 'Replace',
+    slug: 'weller-etset-5-tip-set',
+  },
+  {
+    tool: 'T18',
+    job: 'Hakko T18 irons',
+    pick: 'Hakko chisel pack',
+    step: 'Replace',
+    slug: 'hakko-t18-chisel-tip-pack',
+  },
+  {
+    tool: '900M',
+    job: 'Yihua-type irons',
+    pick: 'HANGLIFE, 12 shapes',
+    step: 'Replace',
+    slug: 'hanglife-900m-soldering-tips-12-pack',
+  },
+  {
+    tool: 'TS100',
+    job: 'Pinecil, TS100',
+    pick: 'LUMINZENLUX B2',
+    step: 'Replace',
+    slug: 'luminzenlux-ts100-b2-soldering-tip',
+  },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Soldering Accessories', url: '/best-soldering-accessories' },
+  { name: 'Best Tips, Stands & Tip Cleaners', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'Are soldering iron tips universal?',
+    answer:
+      'No. Tips are sold in series, and each series fits certain irons: ET for the Weller WE1010NA, T18 for Hakko irons such as the FX-888D, 900M for many Yihua-type stations, and TS100-type cartridges for pen irons like the Pinecil. A tip from one series does not fit another.',
+  },
+  {
+    question: 'How do I know which tips fit my soldering iron?',
+    answer:
+      'Look for the series name on your current tip, in the manual, or in the listing for your iron. If nothing is marked, measure the old tip: outer diameter, inner bore and length. Buy by series name, not by shape alone.',
+  },
+  {
+    question: 'How do I clean a soldering iron tip?',
+    answer:
+      'Wipe the hot tip on brass wool every few joints, then melt a little fresh solder onto it. Leave a coat of solder on the tip whenever the iron goes back in the stand and before you switch it off.',
+  },
+  {
+    question: 'What is tip tinner and when do I need it?',
+    answer:
+      'A paste for tips that have oxidised and turned black, so solder no longer sticks. Roll the hot tip in it, wipe, and re-coat with solder. It is for rescue, not for every joint.',
+  },
+  {
+    question: 'When should I replace a soldering tip?',
+    answer:
+      'When the working end is pitted or misshapen, when bare copper shows, or when it will not take solder even after tip tinner. Never file a plated tip; that removes the plating and ends it.',
+  },
+  {
+    question: 'Do I need a separate soldering iron stand?',
+    answer:
+      'If your iron came with a weighted stand, no. If it came with a small bent-wire rest or nothing, yes: a hot iron on the table is how benches and cables get burned.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Soldering Iron Tips, Tip Cleaners and Stands (2026)',
+    description:
+      'Brass wool, tip tinner, iron stands and replacement tips by series: ET for Weller, T18 for Hakko, 900M for Yihua-type stations, TS100 for pen irons.',
+    url: PATH,
+    datePublished: '2026-12-09',
+    dateModified: '2026-12-09',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Soldering Iron Tips, Stands & Tip Cleaners (2026)"
+  description={`${items.length} picks for looking after a soldering tip: a brass wool cleaner, tip tinner, two stands, and replacement tips matched to the iron they fit.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-09"
+  modifiedTime="2026-12-09"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Soldering Iron Tips, Tip Cleaners and Stands
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        Most "my iron stopped working" problems are tip problems. The tip has gone black, solder
+        rolls off it, and the joint never gets hot. The fix is usually a cleaner and a habit, and
+        only sometimes a new tip. When it is a new tip, the series has to match your iron, because
+        tips are not interchangeable. This page follows that order: clean, rescue, park, replace.
+        For the method, see
+        <a href="/guides/how-to-clean-and-tin-a-soldering-iron-tip" class="font-semibold text-brand-600 hover:text-brand-700">how to clean and tin a soldering iron tip</a>.
+      </p>
+      <Byline updated="December 9, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: the product type, the job, and where it sits in the tip-care routine -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="tip-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="tip-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">type · job · step</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.pick}</span>
+                  </span>
+                  <span class="w-16 shrink-0 text-right text-xs leading-tight text-ink-500">
+                    Step
+                    <span class="block text-sm font-semibold text-ink-800">{j.step}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          Replacement tips fit one series only. Check the name on your current tip first.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The cleaners, stands and tips, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose tips and tip-care gear</h2>
+      <h3>Match the tip series to the iron</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[560px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Series</th><th scope="col" class="px-4 py-3">Irons the listings name</th><th scope="col" class="px-4 py-3">Pick here</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">ET</th><td class="px-4 py-3">Weller WE1010NA</td><td class="px-4 py-3">Weller ETSET-5</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">T18</th><td class="px-4 py-3">Hakko FX-888, FX-888D, FX-600, FX-8801 handpiece</td><td class="px-4 py-3">Hakko chisel pack</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">900M</th><td class="px-4 py-3">YIHUA 926 III; Hakko 936, 937, 907; Atten, Quick, Aoyue, X-Tronic stations</td><td class="px-4 py-3">HANGLIFE 12-piece</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">TS100 type</th><td class="px-4 py-3">TS100, TS101, Pinecil V2</td><td class="px-4 py-3">LUMINZENLUX B2</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        The series name is what matters. Two tips can look alike and differ by a fraction of a
+        millimetre in the bore, and then the tip either will not go on or sits loose and heats
+        badly. If your iron is not in the table, find the name on the old tip or in the manual
+        before you order anything.
+      </p>
+      <h3>Clean first, rescue second, replace last</h3>
+      <p>
+        A tip that will not take solder is usually oxidised, not worn out. Wipe it on brass wool
+        and feed it fresh solder. If it stays black, use tip tinner. Replace the tip only when the
+        end is pitted, the shape has changed or copper shows through. Our
+        <a href="/guides/how-to-clean-and-tin-a-soldering-iron-tip">tip cleaning guide</a> walks
+        through each step.
+      </p>
+      <h3>Brass wool or a wet sponge?</h3>
+      <p>
+        Brass wool for everyday use. It cleans without water, so the tip stays at temperature. A
+        wet sponge cools the tip on every wipe. Both YIHUA stands above include a sponge as well as
+        brass wool; if you use the sponge, keep it damp and no more.
+      </p>
+      <h3>What to check on a stand</h3>
+      <p>
+        Three things: the opening, the weight and the cable. The iron has to slide in without the
+        grip touching hot metal, so compare the opening with your iron. The YIHUA D-2 listing gives
+        1.02 inches; the X-4 listing asks you to check and leaves the figure to the photos. A light
+        stand moves when a stiff cable pulls on it, so run the cable behind the stand. A
+        <a href="/best-soldering-mats-and-esd-protection">silicone mat</a> under it stops the
+        sliding.
+      </p>
+      <h3>Which tip shape?</h3>
+      <p>
+        A chisel around 2.4 mm for through-hole kits. Its flat face carries heat into the pad and
+        the lead together. Go narrower, 1.2 mm or 0.8 mm, for small surface-mount parts, and wider
+        for thick wire and connectors. Fine conical points look precise and carry little heat, so
+        they frustrate beginners on ordinary joints. Pair the tip with the right temperature from
+        our <a href="/guides/soldering-iron-temperature-guide">temperature chart</a>.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these products. Sizes, materials and compatibility on this page come
+        from the listings. Replacement tips were picked for the irons and stations reviewed on this
+        site. Where a listing leaves something out, such as the five shapes in the Weller set or
+        the stations the Hakko pack fits, the review says so. Our
+        <a href="/how-we-rank">ranking method</a> explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

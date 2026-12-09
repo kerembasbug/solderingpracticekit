@@ -108,6 +108,6 @@ High-tin **lead-free** alloys are harder on tips than leaded solder. Expect tips
 
 ## When to replace a tip
 
-Replace a tip when the working end is visibly pitted, hollowed or deformed, when bare copper shows through, or when it will not tin even after tip tinner. Tips are consumables; keeping a spare of your everyday shape avoids interrupting a project.
+Replace a tip when the working end is visibly pitted, hollowed or deformed, when bare copper shows through, or when it will not tin even after tip tinner. Tips are consumables; keeping a spare of your everyday shape avoids interrupting a project. Tips are sold by series and are not interchangeable; our [tips and tip cleaners list](/best-soldering-iron-tips-and-tip-cleaners) matches each one to the iron it fits.
 
 Look after your tips and a single one can last a long time. Pair good tip care with the right [solder](/guides/solder-wire-types-and-gauge) and a [practice kit](/best-soldering-practice-kits), and your joints will improve immediately.

@@ -93,6 +93,21 @@ export const ACCESSORY_GROUPS = [
     ],
   },
   {
+    key: 'tip-care',
+    label: 'Tips & Tip Care',
+    href: '/best-soldering-iron-tips-and-tip-cleaners',
+    slugs: [
+      'hakko-599b-02-tip-cleaner',
+      'thermaltronics-tmt-tc-2-tip-tinner',
+      'yihua-d-2-soldering-iron-holder',
+      'yihua-x-4-soldering-iron-holder',
+      'weller-etset-5-tip-set',
+      'hakko-t18-chisel-tip-pack',
+      'hanglife-900m-soldering-tips-12-pack',
+      'luminzenlux-ts100-b2-soldering-tip',
+    ],
+  },
+  {
     key: 'essentials',
     label: 'Soldering Accessories',
     href: '/best-soldering-accessories',

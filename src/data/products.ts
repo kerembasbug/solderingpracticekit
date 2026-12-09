@@ -5048,6 +5048,579 @@ export const PRODUCTS: Product[] = [
     imageHeight: 500,
     updatedAt: '2026-12-08',
   },
+  {
+    asin: 'B00NS4J6BY',
+    slug: 'thermaltronics-tmt-tc-2-tip-tinner',
+    title: 'Thermaltronics TMT-TC-2 Tip Tinner',
+    fullTitle: 'Thermaltronics TMT-TC-2 Tip Tinner (20g) in 0.8oz Container',
+    brand: 'Thermaltronics',
+    category: 'accessory',
+    award: 'Best Tip Tinner',
+    rank: 93,
+    ourScore: 8.8,
+    priceTier: '$',
+    featured: false,
+    tagline: 'A small tin of lead-free paste for the tip that has gone black.',
+    excerpt:
+      'A 20 g tin of lead-free tip tinner. Per the listing it removes tip oxidation, re-tins badly oxidised tips quickly, leaves minimal residue and is compatible with no-clean work.',
+    bestFor: 'Bringing back a tip that solder no longer sticks to.',
+    pros: [
+      'Lead-free and RoHS compliant, per the listing',
+      'Made for badly oxidised tips',
+      'No-clean compatible formulation',
+      'Small tin that sits next to the stand',
+    ],
+    cons: [
+      'Listing does not state the alloy or the flux type',
+      'No instructions in the listing text',
+      'A rescue product, not for every joint',
+    ],
+    features: [
+      '20 g in a 0.8 oz container',
+      'Lead-free, RoHS compliant',
+      'No-clean compatible',
+      'Minimal residue, per the listing',
+    ],
+    verdict:
+      'A tip turns black when it sits hot with no solder on it. The oxide layer blocks heat, so solder balls up and rolls off. Brass wool cannot fix that. A tip tinner can: it is a paste made to strip the oxide and leave solder behind. This tin is the plain version: 20 g, lead-free, and described in the listing as made for badly oxidised tips. The listing is short. It gives no alloy and no directions, so follow the general method: hot tip, a quick roll in the paste, wipe, then fresh solder.',
+    roundupNote:
+      'The rescue tin. Lead-free, 20 g, and described in the listing as re-tinning badly oxidised tips. Keep it for the tip that brass wool cannot bring back. The listing gives no alloy and no directions.',
+    inTheBox: ['One 20 g tin of tip tinner'],
+    firstSteps:
+      'Heat the iron to working temperature. Roll the black part of the tip in the paste for a second or two, wipe it on brass wool, then melt fresh solder onto the tip. Repeat once if dull patches remain. If bare copper shows through, the tip is worn out and paste will not save it.',
+    alternatives: [
+      {
+        slug: 'hakko-599b-02-tip-cleaner',
+        why: 'The everyday cleaner. Use it between joints so the tinner is rarely needed.',
+      },
+      {
+        slug: 'hanglife-900m-soldering-tips-12-pack',
+        why: 'A set of new tips, for when the old one is past rescue.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How often should I use tip tinner?',
+        answer:
+          'Only when a tip has oxidised and will not take solder. For everyday cleaning, wipe on brass wool and re-coat the tip with ordinary solder.',
+      },
+      {
+        question: 'Is the Thermaltronics TMT-TC-2 lead-free?',
+        answer: 'Yes. The listing describes it as lead free and RoHS compliant.',
+      },
+      {
+        question: 'Can tip tinner fix a pitted tip?',
+        answer:
+          'No. Tinner removes oxide from intact plating. A tip that is pitted or worn through to copper needs replacing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51zuuNWwBjL.jpg',
+    imageWidth: 500,
+    imageHeight: 486,
+    updatedAt: '2026-12-09',
+  },
+  {
+    asin: 'B00FZPGDLA',
+    slug: 'hakko-599b-02-tip-cleaner',
+    title: 'Hakko 599B-02 Tip Cleaner',
+    fullTitle: 'Hakko 599B-02 Solder Tip Cleaning Wire and Holder, 1 PACK',
+    brand: 'Hakko',
+    category: 'accessory',
+    award: 'Best Dry Tip Cleaner',
+    rank: 94,
+    ourScore: 8.7,
+    priceTier: '$',
+    featured: false,
+    tagline: 'A pot of coiled wire you stab the tip into. No water.',
+    excerpt:
+      'A holder filled with coiled cleaning wire. Per the listing it needs no water, does not reduce tip temperature and does not cause premature tip wear.',
+    bestFor: 'Everyday tip cleaning between joints, with any iron.',
+    pros: [
+      'No water, so no temperature drop at the tip',
+      'Holder keeps the wire and the solder dross in one place',
+      'From a soldering-station maker',
+      'About 3 in across, small on the bench',
+    ],
+    cons: [
+      'Listing does not name the wire material',
+      'Listing does not mention replacement wire',
+      'Does not hold the iron; you still need a stand',
+    ],
+    features: [
+      'Cleaning wire in a holder',
+      'No water required',
+      'About 3 × 3 × 3.5 in',
+      'Model 599B-02',
+    ],
+    verdict:
+      'This is the habit that makes tips last: a quick stab into coiled wire every few joints, then a touch of fresh solder. A wet sponge does the same cleaning but cools the tip each time. The 599B is a small pot with the wire inside, so the knocked-off solder stays in the pot. The listing makes its case in five short lines and leaves out two things you might want: what the wire is made of, and whether refills exist.',
+    roundupNote:
+      'The everyday cleaner: coiled wire in a pot, no water. Per the listing it does not cool the tip or wear it early. The listing does not name the wire material or mention refills.',
+    inTheBox: ['Holder', 'Cleaning wire'],
+    firstSteps:
+      'Put it within reach of your soldering hand. Push the hot tip into the wire and pull it out once or twice; do not scrub. Tin the tip with a little solder straight after. Tip the loose solder beads out of the pot when they build up.',
+    alternatives: [
+      {
+        slug: 'yihua-d-2-soldering-iron-holder',
+        why: 'A stand with brass wool and a sponge built in, if you need a place to park the iron too.',
+      },
+      {
+        slug: 'thermaltronics-tmt-tc-2-tip-tinner',
+        why: 'For a tip that is already black and will not take solder.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is brass wool or a wet sponge better for cleaning a soldering tip?',
+        answer:
+          'Dry wire is the better everyday choice because it does not cool the tip. This listing says the cleaner needs no water and will not reduce tip temperature. If you use a sponge, keep it damp, not wet.',
+      },
+      {
+        question: 'Does the Hakko 599B work with other brands of iron?',
+        answer:
+          'It is a pot of wire, so any tip that fits in the opening can be cleaned in it. The listing does not limit it to Hakko irons.',
+      },
+      {
+        question: 'Does the Hakko 599B hold the soldering iron?',
+        answer: 'No. It only cleans the tip. Keep the iron in a stand.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51Og3p2G+AL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-09',
+  },
+  {
+    asin: 'B08ZDSXJN5',
+    slug: 'weller-etset-5-tip-set',
+    title: 'Weller ETSET-5 Tip Set',
+    fullTitle: 'Weller Genuine 5 Piece Tip Set for WE1010NA | ETSET-5',
+    brand: 'Weller',
+    category: 'accessory',
+    award: 'Best Tips for the Weller WE1010',
+    rank: 95,
+    ourScore: 8.6,
+    priceTier: '$$',
+    featured: false,
+    tagline: "Five of Weller's own tips for the WE1010NA.",
+    excerpt:
+      'A set of five genuine Weller tips sold for the WE1010NA station. Per the listing they are copper with iron plating, for general-purpose soldering.',
+    bestFor: 'WE1010NA owners who want more than the one tip in the box.',
+    pros: [
+      'Genuine Weller tips, per the listing',
+      'Sold specifically for the WE1010NA',
+      'Copper core with iron plating',
+      'Five tips in one purchase',
+    ],
+    cons: [
+      'Listing text does not say which five shapes',
+      'Only for Weller irons that take ET tips',
+      'Costs more than third-party tip assortments',
+    ],
+    features: [
+      '5 tips',
+      'Copper with iron plating',
+      'For the Weller WE1010NA',
+      'Model ETSET-5',
+    ],
+    verdict:
+      'The WE1010NA ships with a single ETA screwdriver tip, 1.6 mm wide, according to its own listing. That one shape covers most through-hole work and struggles at both ends: fine pitch parts and heavy wires. This set adds five more from Weller itself, so fit and plating are not a gamble. The listing has one clear gap. It names the material and the station, and never lists the five shapes, so look at the product photos before you buy.',
+    roundupNote:
+      "Weller's own five-tip set for the WE1010NA, copper with iron plating. The safe way to add shapes to a station that ships with one. The listing text does not say which five shapes are inside.",
+    inTheBox: ['5 Weller soldering tips'],
+    firstSteps:
+      'Change tips with the iron cold. Undo the tip retainer, swap the tip, and tighten by hand. Tin the new tip as it first heats up: feed solder onto it while the temperature climbs, so it never sits hot and bare.',
+    alternatives: [
+      {
+        slug: 'weller-we1010na-soldering-station',
+        why: 'The station these tips are sold for.',
+      },
+      {
+        slug: 'hakko-t18-chisel-tip-pack',
+        why: "The equivalent pack for Hakko's T18 irons.",
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which station does the Weller ETSET-5 fit?',
+        answer:
+          'The listing sells it for the Weller WE1010NA. That station includes an ETA tip, per its own listing, and this set comes from the same maker.',
+      },
+      {
+        question: 'Which tips are in the ETSET-5?',
+        answer:
+          'The listing text says five pieces in various sizes and does not name them. Check the product photos on the listing for the shapes.',
+      },
+      {
+        question: 'What are Weller tips made of?',
+        answer: 'Copper with iron plating, per the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41d-BtuMK5S.jpg',
+    imageWidth: 433,
+    imageHeight: 500,
+    updatedAt: '2026-12-09',
+  },
+  {
+    asin: 'B0DXKW6ZJW',
+    slug: 'yihua-d-2-soldering-iron-holder',
+    title: 'YIHUA D-2 Soldering Iron Holder',
+    fullTitle:
+      'YIHUA D-2 Soldering Iron Holder, Heat-resistant Tip Cleaner with Brass Wool Tip Cleaner and Cleaning Sponge for Stable Soldering Iron Storage and Cleaning',
+    brand: 'YIHUA',
+    category: 'accessory',
+    award: 'Best Budget Iron Stand',
+    rank: 96,
+    ourScore: 8.5,
+    priceTier: '$',
+    featured: false,
+    tagline: 'A metal stand with brass wool and a sponge on board.',
+    excerpt:
+      'An all-metal soldering iron stand with a brass wool tip cleaner and a cleaning sponge. Per the listing it weighs 0.5 lb and the holder opening is 1.02 in across.',
+    bestFor: 'Pen-style and kit irons that came with a flimsy stand or none.',
+    pros: [
+      'Stand, brass wool and sponge in one piece',
+      'Full metal construction, per the listing',
+      'Opening diameter stated: 1.02 in',
+      '12-month coverage stated',
+    ],
+    cons: [
+      'Half a pound is light for a stiff, heavy cable',
+      'Listing does not mention refills for the wool or sponge',
+      'No slots for spare tips',
+    ],
+    features: [
+      'Metal holder with brass wool and sponge',
+      '6.57 × 2.72 × 2.87 in',
+      'Weight 0.5 lb',
+      'Holder opening 1.02 in',
+    ],
+    verdict:
+      'A hot iron needs somewhere to go that is not the table. Many kit irons ship with a bent-wire rest that tips over when the cable moves. The D-2 replaces it with a metal holder and adds both cleaners, brass wool for everyday use and a sponge if you prefer one. The listing gives real numbers: 6.57 inches long, half a pound, a 1.02 inch opening. Measure the widest part of your iron against that opening. Half a pound is not much, so route the cable so it does not drag the stand.',
+    roundupNote:
+      'A metal stand with brass wool and a sponge built in. Per the listing it weighs 0.5 lb and takes irons up to a 1.02 in opening. Light, so mind the cable. No tip storage.',
+    inTheBox: ['Metal iron holder', 'Brass wool tip cleaner', 'Cleaning sponge'],
+    firstSteps:
+      'Check that your iron slides into the holder without the grip touching metal. Set the stand on your soldering-hand side with the cable running behind it. If you use the sponge, dampen it and squeeze it out; it should not drip.',
+    alternatives: [
+      {
+        slug: 'yihua-x-4-soldering-iron-holder',
+        why: 'A larger holder from the same maker with tip slots and a weighted base.',
+      },
+      {
+        slug: 'hakko-599b-02-tip-cleaner',
+        why: 'Just the dry cleaner, if your station already has a good stand.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Will the YIHUA D-2 fit my soldering iron?',
+        answer:
+          'The listing gives a holder opening of 1.02 inches. Measure the widest part of your iron that has to pass into the holder and compare.',
+      },
+      {
+        question: 'Does the YIHUA D-2 include a tip cleaner?',
+        answer: 'Yes, two: a brass wool cleaner and a cleaning sponge, per the listing.',
+      },
+      {
+        question: 'How heavy is the stand?',
+        answer: 'Half a pound, per the listing. Keep the cable from pulling on it.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41j0lEnvQYL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-09',
+  },
+  {
+    asin: 'B013WII72Y',
+    slug: 'hakko-t18-chisel-tip-pack',
+    title: 'Hakko T18 Chisel Tip Pack',
+    fullTitle: 'Hakko T18 Series Chisel Pack with T18-D08/D12/D24/D32/S3 Tips Model (Japan Import)',
+    brand: 'Hakko',
+    category: 'accessory',
+    award: 'Best Tips for Hakko T18 Irons',
+    rank: 97,
+    ourScore: 8.4,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Five Hakko chisel tips, from 0.8 mm to 5.2 mm.',
+    excerpt:
+      'A pack of five Hakko T18 tips: D08, D12, D24, D32 and S3. The listing gives each size, from 0.8 × 14.5 mm up to 5.2 × 18 mm, and describes the pack as a Japan import.',
+    bestFor: 'Owners of a Hakko iron that takes T18 tips.',
+    pros: [
+      'Hakko-branded tips',
+      'Every tip size stated in the listing',
+      'Covers fine pads to heavy joints',
+      'Five tips in one pack',
+    ],
+    cons: [
+      'Listing does not name the stations it fits',
+      'Japan import from a marketplace seller',
+      'Chisels only; no conical or bevel tip',
+    ],
+    features: [
+      'T18-D08: 0.8 × 14.5 mm',
+      'T18-D12: 1.2 × 14.5 mm',
+      'T18-D24: 2.4 × 14.5 mm and T18-D32: 3.2 × 14.5 mm',
+      'T18-S3: 5.2 × 18 mm',
+    ],
+    verdict:
+      'A chisel tip is the shape most people should solder with, because its flat face carries heat into the joint. This pack gives a Hakko owner the whole range in one go: 0.8 mm for fine pads, 1.2 mm for small parts, 2.4 mm for everyday through-hole work, 3.2 mm and 5.2 mm for connectors and thick wire. The listing is only a list of sizes. It names no station, so confirm that your iron takes T18 tips. Other T18 listings on Amazon name the FX-888, the FX-888D and the FX-8801 handpiece.',
+    roundupNote:
+      'Five Hakko chisel tips from 0.8 mm to 5.2 mm, each size stated. The full working range for a T18 iron. The listing names no station and the pack is a Japan import, so confirm the T18 fit first.',
+    inTheBox: ['T18-D08', 'T18-D12', 'T18-D24', 'T18-D32', 'T18-S3'],
+    firstSteps:
+      'Check the series printed on your current tip or in your station manual: it should say T18. Change tips cold. Start with the 2.4 mm chisel for general work and tin it as it first heats.',
+    alternatives: [
+      {
+        slug: 'hakko-fx888dx-digital-soldering-station',
+        why: 'The Hakko station on this site. Confirm its tip series in the manual before ordering.',
+      },
+      {
+        slug: 'weller-etset-5-tip-set',
+        why: "The equivalent set for Weller's WE1010NA.",
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which tips are in the Hakko T18 chisel pack?',
+        answer:
+          'T18-D08 (0.8 × 14.5 mm), T18-D12 (1.2 × 14.5 mm), T18-D24 (2.4 × 14.5 mm), T18-D32 (3.2 × 14.5 mm) and T18-S3 (5.2 × 18 mm), per the listing.',
+      },
+      {
+        question: 'Which irons take Hakko T18 tips?',
+        answer:
+          'This listing does not say. Other T18 listings on Amazon name the Hakko FX-888, FX-888D, FX-600 and the FX-8801 handpiece. Check the series marked on your existing tip.',
+      },
+      {
+        question: 'Which chisel size should a beginner use?',
+        answer:
+          'Around 2.4 mm for through-hole kits. Go down to 1.2 mm or 0.8 mm for small surface-mount parts and up for thick wires.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31p6sv9C3fL.jpg',
+    imageWidth: 500,
+    imageHeight: 313,
+    updatedAt: '2026-12-09',
+  },
+  {
+    asin: 'B08TC4QHRT',
+    slug: 'yihua-x-4-soldering-iron-holder',
+    title: 'YIHUA X-4 Soldering Iron Holder',
+    fullTitle: 'YIHUA X-4 Premium Soldering Iron Holder with Brass Wool, Cleaning Sponge and Solder Tip Slots',
+    brand: 'YIHUA',
+    category: 'accessory',
+    award: 'Best Stand with Tip Storage',
+    rank: 98,
+    ourScore: 8.3,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Stand, both cleaners and a row of tip slots in one base.',
+    excerpt:
+      'A soldering iron holder that combines the stand, brass wool, a cleaning sponge and tip storage slots. Per the listing the base is weighted, sits low and has non-slip rubber strips.',
+    bestFor: 'A bench where the iron, the cleaners and the spare tips should live in one spot.',
+    pros: [
+      'Stand, brass wool, sponge and tip slots together',
+      'Weighted, low base with non-slip strips, per the listing',
+      'Holds a solder spool as well',
+      '12-month coverage stated',
+    ],
+    cons: [
+      'Ring size is not given in the listing text',
+      'Listing gives no weight figure',
+      'Takes more bench space than a plain stand',
+    ],
+    features: [
+      'Holder with brass wool and sponge',
+      'Tip storage slots at the rear',
+      '6.25 × 2.36 × 4.72 in',
+      'Non-slip rubber strips under the base',
+    ],
+    verdict:
+      'The X-4 is the stand for someone who now owns several tips. The slots at the back keep them upright and in view, which beats a bag in a drawer. The base carries brass wool and a sponge and, per the listing, is weighted and low so it stays put when you pull the iron out. The listing itself warns you to check that the ring matches your iron, then leaves the ring size out of the text. Look for it in the listing photos before ordering.',
+    roundupNote:
+      'One base for the iron, brass wool, sponge, spare tips and a solder spool. Weighted and non-slip, per the listing. The listing warns you to check the ring size and does not give it in the text.',
+    inTheBox: ['Iron holder', 'Brass wool', 'Cleaning sponge'],
+    firstSteps:
+      'Find the ring measurement in the listing photos and compare it with your iron before you buy. On the bench, let tips cool before they go into the storage slots. Keep the brass wool side nearest your soldering hand.',
+    alternatives: [
+      {
+        slug: 'yihua-d-2-soldering-iron-holder',
+        why: 'The smaller, cheaper holder from the same maker, without tip slots.',
+      },
+      {
+        slug: 'hanglife-900m-soldering-tips-12-pack',
+        why: 'Twelve 900M tips to fill the slots, if your station takes that series.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the YIHUA X-4 fit any soldering iron?',
+        answer:
+          'No. The listing tells buyers to read the measurements and check that the ring size matches their iron. The ring size is not in the listing text, so check the photos.',
+      },
+      {
+        question: 'What does the YIHUA X-4 hold?',
+        answer:
+          'Per the listing: the soldering iron, spare tips in rear slots, a solder wire spool, a brass wool cleaner and a cleaning sponge.',
+      },
+      {
+        question: 'How big is the YIHUA X-4?',
+        answer: 'About 6.25 × 2.36 × 4.72 inches, per the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51ucabpCyNL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-09',
+  },
+  {
+    asin: 'B0DC5848MP',
+    slug: 'hanglife-900m-soldering-tips-12-pack',
+    title: 'HANGLIFE 900M Soldering Tips (12)',
+    fullTitle:
+      'HANGLIFE 900M Soldering Iron Tips for Hakko, Yihua, Atten, Quick, Ryobi, and More Soldering Stations/Guns - Replacement Solder Tips for Welding Equipment & Accessories (12 pcs)',
+    brand: 'Hanglife',
+    category: 'accessory',
+    award: 'Best 900M Tip Assortment',
+    rank: 99,
+    ourScore: 8.2,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Twelve shapes for stations that take 900M tips.',
+    excerpt:
+      'Twelve 900M-series tips: three conical, two knife, three bevel and four chisel. Per the listing they are copper with multi-layer plating and fit stations from Yihua, Hakko, Atten, Quick, Aoyue and X-Tronic.',
+    bestFor: 'Owners of a 900M-type station who want to try every tip shape cheaply.',
+    pros: [
+      'Twelve shapes, all named in the listing',
+      'Four chisel sizes from 0.8 to 2.4 mm',
+      'Listing names compatible brands and station models',
+      'Listing explains how to check compatibility',
+    ],
+    cons: [
+      'Third-party tips, not from the station maker',
+      'Listing gives no plating thickness or life figure',
+      'Several shapes most beginners will not use',
+    ],
+    features: [
+      'Conical: I, B, IS',
+      'Knife: SK, K. Bevel: 2C, 3C, 4C',
+      'Chisel: 0.8D, 1.2D, 1.6D, 2.4D',
+      'Copper with multi-layer plating, per the listing',
+    ],
+    verdict:
+      'Many low-cost stations use 900M tips; the YIHUA 926 III listing, for one, describes its own tips as 900M series. This set is the cheap way to find out which shape suits you. Most people end up on a chisel, and four of the twelve are chisels. The tips are not made by your station maker, and the listing offers no figure for plating or life, so treat them as a sampler. When you know your shape, buy that one again.',
+    roundupNote:
+      'Twelve 900M tips with every shape named: conical, knife, bevel and four chisels. A cheap way to find your shape on a Yihua-type station. Third-party tips, and the listing gives no life figure.',
+    inTheBox: ['12 soldering tips, 900M series'],
+    firstSteps:
+      'Confirm that your station takes 900M tips: compare the outer diameter, inner bore and length of your old tip, as the listing suggests. Fit tips with the iron cold. Start with the 2.4D chisel and tin it as it heats for the first time.',
+    alternatives: [
+      {
+        slug: 'yihua-926-iii-soldering-station',
+        why: 'A station whose listing describes its tips as 900M series.',
+      },
+      {
+        slug: 'hakko-t18-chisel-tip-pack',
+        why: 'Brand-name chisels, if your iron takes Hakko T18 tips instead.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which stations take 900M tips?',
+        answer:
+          'The listing names Hakko 936, 937 and 907 irons and stations from Atten, Quick, Aoyue, Yihua, X-Tronic and others. Compare your old tip before ordering.',
+      },
+      {
+        question: 'Which shapes are in the HANGLIFE 12-piece set?',
+        answer:
+          'Conical I, B and IS; knife SK and K; bevel 2C, 3C and 4C; chisel 0.8D, 1.2D, 1.6D and 2.4D, per the listing.',
+      },
+      {
+        question: 'Do 900M tips fit a Hakko FX-888D?',
+        answer:
+          'Do not assume so. Listings for FX-888D tips use the T18 series name. Check the series marked on your current tip.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/419yEmTJuiL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-09',
+  },
+  {
+    asin: 'B0FP1CX4J3',
+    slug: 'luminzenlux-ts100-b2-soldering-tip',
+    title: 'LUMINZENLUX TS100-B2 Tip',
+    fullTitle:
+      'TS100-B2 Soldering Iron Tips, Rapid Heating Replacement Solder Tips Compatible with TS100, TS101, Pine64 and Pinecil Soldering Irons -Accurate Soldering Easy to Install',
+    brand: 'LUMINZENLUX',
+    category: 'accessory',
+    award: 'Best Spare Tip for Pinecil and TS100',
+    rank: 100,
+    ourScore: 8.0,
+    priceTier: '$',
+    featured: false,
+    tagline: 'A spare B2 tip for the pen irons that take TS100 tips.',
+    excerpt:
+      'A single B2-shape replacement tip. Per the listing it fits the TS100, TS101 and Pinecil V2, has a copper core with plating, and locks in with the iron\'s screw.',
+    bestFor: 'Pinecil and TS100 owners who want a spare of the standard tip.',
+    pros: [
+      'Listing names TS100, TS101 and Pinecil V2',
+      'Same B2 shape the Pinecil ships with',
+      'Copper core with plating, per the listing',
+      'Held by one screw',
+    ],
+    cons: [
+      'Third-party tip, not from Pine64 or the TS100 maker',
+      'Listing gives no dimensions or resistance',
+      'One tip only',
+    ],
+    features: [
+      'B2 shape, model TS100-B2',
+      'For TS100, TS101, Pinecil V2',
+      'Copper core with plating',
+      'Secured by the iron\'s screw',
+    ],
+    verdict:
+      'Pen irons such as the Pinecil use a tip with the heater built in, so a worn tip means buying the whole cartridge. The Pinecil listing says the iron ships with one Type B2 tip. This is a spare in the same shape from a third-party seller, and the listing names the TS100, TS101 and Pinecil V2. It gives no measurements, so keep the packaging until you have checked the fit. For a first spare, staying with the B2 shape you already know is the sensible move.',
+    roundupNote:
+      'A third-party spare in the B2 shape the Pinecil ships with. The listing names TS100, TS101 and Pinecil V2 and gives no dimensions. A sensible first spare for a pen iron.',
+    inTheBox: ['One TS100-B2 soldering tip'],
+    firstSteps:
+      'Unplug the iron and let it cool. Loosen the tip screw, slide the old tip out and the new one in fully, then tighten the screw gently. Tin the tip as it heats for the first time.',
+    alternatives: [
+      {
+        slug: 'pinecil-smart-mini-portable-soldering-iron',
+        why: 'The iron this tip is a spare for. It includes one B2 tip.',
+      },
+      {
+        slug: 'thermaltronics-tmt-tc-2-tip-tinner',
+        why: 'Try reviving the original tip first if it is only oxidised.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does this tip fit the Pinecil?',
+        answer:
+          'The listing names the Pinecil V2 and Pine64 irons along with the TS100 and TS101. It is a third-party tip, not made by Pine64.',
+      },
+      {
+        question: 'What shape is a B2 tip?',
+        answer:
+          'A general-purpose pointed shape. The Pinecil listing names Type B2 as the tip included with the iron.',
+      },
+      {
+        question: 'How do I change a TS100 or Pinecil tip?',
+        answer:
+          'With the iron cold and unplugged: loosen the screw, slide the tip out, push the new one in and tighten the screw, per the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/214HF5KQnAL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-09',
+  },
 
   // ---- Complete kits (iron + consumables in one box) ----
   {
