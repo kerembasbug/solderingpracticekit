@@ -1,7 +1,7 @@
 ---
 heroImage: '/images/guides/how-to-desolder.jpg'
 title: 'How to Desolder: Removing Solder and Components Safely'
-seoTitle: 'How to Desolder: Wick, Pump, Hot Air & SMD Parts'
+seoTitle: 'How to Desolder and Remove Solder: Wick, Pump, Hot Air'
 description: 'How to desolder: using solder wick and a solder sucker, removing through-hole and SMD components, clearing stubborn holes, and avoiding lifted pads.'
 quickAnswer: 'To desolder, melt the joint with a clean, tinned iron and remove the solder with a spring-loaded solder sucker for through-hole joints or desoldering braid (wick) for surface-mount pads and the last film of solder. Add fresh flux first — old solder has lost its flux and will not flow — and never pry a component before its pads are fully clear.'
 takeaways:
@@ -33,7 +33,7 @@ faqs:
     answer: 'Start 10–30°C above your normal soldering temperature for that joint and add fresh flux. Increasing tip size is usually more effective than increasing temperature further.'
 ---
 
-Everyone makes mistakes, and the ability to *undo* a joint is just as important as making one. Desoldering lets you fix bridges, remove wrong components and salvage parts. This guide covers every common method and when to use each.
+Everyone makes mistakes, and the ability to *undo* a joint is just as important as making one. Desoldering means removing solder from a joint so a part can come out, a hole can be cleared or a bridge can be undone. It lets you fix mistakes, remove wrong components and salvage parts. This guide covers every common method and when to use each.
 
 ## Which desoldering method to use
 

@@ -1,7 +1,7 @@
 ---
 heroImage: '/images/guides/how-to-solder-for-beginners.svg'
 title: 'How to Solder for Beginners: A Complete Step-by-Step Guide'
-seoTitle: 'How to Solder for Beginners: Step-by-Step Guide'
+seoTitle: 'How to Solder: Step-by-Step Guide for Beginners'
 description: 'Learn how to solder from scratch: the tools you need, safety, tinning the tip, making a good joint, soldering wires, fixing mistakes and a simple practice plan.'
 quickAnswer: 'To solder, heat the pad and the component lead together with a clean, tinned iron tip for about two seconds, touch solder wire to the joint (not the tip) until it flows into a small shiny cone, remove the solder, then the iron, and let the joint cool without moving it. A temperature-controlled iron around 320–350°C, thin rosin-core solder and a practice board are all you need to learn.'
 takeaways:

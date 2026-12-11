@@ -1,7 +1,7 @@
 ---
 heroImage: '/images/guides/how-to-clean-and-tin-a-soldering-iron-tip.svg'
 title: 'How to Clean and Tin a Soldering Iron Tip (and Make It Last)'
-seoTitle: 'How to Clean a Soldering Iron Tip (and Tin It Properly)'
+seoTitle: 'How to Clean and Tin a Soldering Iron Tip (Step by Step)'
 description: 'How to clean a soldering iron tip, tin a new one, revive a black oxidized tip, which cleaners to use (brass wool, sponge, tip tinner) and the habits that make tips last.'
 quickAnswer: 'Clean a soldering iron tip by wiping it on brass wool between joints and coating it with a thin layer of fresh solder (tinning) every time it rests in the stand. A black, oxidized tip is revived with tip tinner or by rubbing it in flux and solder at a moderate temperature; a tip that no longer takes solder after that is worn out and should be replaced.'
 takeaways:
@@ -57,9 +57,9 @@ A shiny, silver tip works. A dull, blackened tip does not — no matter how hot 
 - Joints take longer than usual to form at your normal temperature.
 - You find yourself turning the temperature up to compensate.
 
-## Tinning a brand-new tip
+## How to tin a soldering iron tip
 
-Do this the first time the tip heats up — before it has a chance to oxidize:
+Do this the first time a new tip heats up, before it has a chance to oxidize. For a tip already in use, wipe it on brass wool and start at step 3.
 
 1. Fit the tip with the iron cold.
 2. Switch on and, as it comes up to temperature, touch rosin-core solder to the tip repeatedly so it coats the working end as soon as the solder will melt.
