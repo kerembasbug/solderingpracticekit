@@ -37,7 +37,7 @@ Joining two wires with solder is one of the most useful skills in electronics, r
 
 - A [temperature-controlled iron](/best-soldering-irons) with a chisel tip
 - Thin [rosin-core solder](/reviews/hgmzzq-60-40-rosin-core-solder) — 0.8 mm suits most wire
-- Wire strippers and a pair of [helping hands](/reviews/kaisiking-helping-hands-magnifier) to hold both wires
+- [Wire strippers](/best-wire-strippers-for-electronics) that fit your wire gauge, and a pair of [helping hands](/reviews/kaisiking-helping-hands-magnifier) to hold both wires
 - Heat-shrink tubing and a heat gun (or electrical tape in a pinch)
 - A little [flux](/guides/how-to-use-flux) for older or oxidized wire
 

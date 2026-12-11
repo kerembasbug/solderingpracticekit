@@ -1,0 +1,256 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-wire-strippers-for-electronics';
+const group = accessoryGroup('wire-strippers');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// Thin wire first, because that is what electronics uses. The last column is the solid-wire range.
+const jobs = [
+  {
+    tool: 'Fine',
+    job: 'Jumper wire',
+    pick: 'Klein 11057',
+    range: '20–30',
+    slug: 'klein-11057-fine-wire-stripper',
+  },
+  {
+    tool: 'Micro',
+    job: 'Hair-thin wire',
+    pick: 'ENGINEER PA-14',
+    range: '20–32',
+    slug: 'engineer-pa-14-precision-wire-stripper',
+  },
+  {
+    tool: 'Budget',
+    job: 'Thin wire, cheap',
+    pick: 'DOWELL',
+    range: '22–30',
+    slug: 'dowell-22-30-awg-wire-stripper',
+  },
+  {
+    tool: 'Small',
+    job: 'Stranded hookup',
+    pick: 'Klein 11046',
+    range: '16–26',
+    slug: 'klein-11046-wire-stripper',
+  },
+  {
+    tool: 'Auto',
+    job: 'Mixed sizes, fast',
+    pick: 'IRWIN Vise-Grip',
+    range: '10–24',
+    slug: 'irwin-vise-grip-self-adjusting-wire-stripper',
+  },
+  {
+    tool: 'Crimp',
+    job: 'Strip and crimp',
+    pick: 'WGGE WG-015',
+    range: '10–22',
+    slug: 'wgge-wg-015-wire-stripper',
+  },
+  {
+    tool: 'Heavy',
+    job: 'Battery leads',
+    pick: 'Klein 11061',
+    range: '10–20',
+    slug: 'klein-11061-self-adjusting-wire-stripper',
+  },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Soldering Accessories', url: '/best-soldering-accessories' },
+  { name: 'Best Wire Strippers', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'What size wire stripper do I need for electronics?',
+    answer:
+      'One that covers 22 to 30 AWG. Hookup wire is usually 22 AWG and jumper wire runs from 24 to 28 AWG. Many general-purpose strippers stop at 20 or 22 AWG and cannot strip thinner wire cleanly.',
+  },
+  {
+    question: 'Is an automatic wire stripper better than a manual one?',
+    answer:
+      'It is faster when you have many wires of mixed sizes, and it sets a repeatable strip length. A manual, notched stripper is more precise on thin wire. The two self-adjusting strippers here stop at 24 and 22 AWG.',
+  },
+  {
+    question: 'Why do solid and stranded wire have different ranges?',
+    answer:
+      'For the same gauge, stranded wire is slightly thicker overall than solid wire. Good strippers print two scales. Using the solid scale on stranded wire cuts strands off.',
+  },
+  {
+    question: 'How do I strip wire without cutting the strands?',
+    answer:
+      'Use the hole that matches the gauge, or one size larger if you are unsure. Close the jaws, then pull straight without twisting hard. If strands come off with the insulation, the hole is too small.',
+  },
+  {
+    question: 'Can I strip wire with flush cutters or a knife?',
+    answer:
+      'You can, and you will nick the conductor sooner or later. A nicked wire breaks at that point after a few bends. A stripper with the right hole avoids it.',
+  },
+  {
+    question: 'Do I need a wire stripper for a soldering kit?',
+    answer:
+      'Not for a kit that is only board-mounted parts. You need one as soon as a project has loose wires: battery holders, speakers, switches on leads, or anything you wire off the board.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Wire Strippers for Electronics (2026)',
+    description:
+      'Wire strippers chosen by the wire they fit: fine-wire strippers for 22–30 AWG jumpers, compact strippers for hookup wire, and self-adjusting ones for power leads.',
+    url: PATH,
+    datePublished: '2026-12-11',
+    dateModified: '2026-12-11',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Wire Strippers for Electronics (2026), by Wire Gauge"
+  description={`${items.length} wire strippers matched to wire size: fine-wire strippers for 22–30 AWG, compact ones for hookup wire, and self-adjusting strippers for power leads.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-11"
+  modifiedTime="2026-12-11"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Wire Strippers for Electronics
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        The wire on an electronics bench is thin. Hookup wire is about 22 AWG and jumper wire is
+        thinner still. Many popular wire strippers are made for house wiring and stop at 20 or 22
+        AWG, so they crush or miss the wire you actually use. This page sorts strippers by the
+        gauges they fit, thin wire first. For the joint that follows, see
+        <a href="/guides/how-to-solder-wires-together" class="font-semibold text-brand-600 hover:text-brand-700">how to solder wires together</a>.
+      </p>
+      <Byline updated="December 11, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: stripper type, the wiring job, and the solid-wire range from the listing -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="stripper-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="stripper-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the wire</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">type · job · range</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.pick}</span>
+                  </span>
+                  <span class="w-16 shrink-0 text-right text-xs leading-tight text-ink-500">
+                    AWG
+                    <span class="block text-sm font-semibold text-ink-800">{j.range}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          A higher AWG number means thinner wire. Ranges are from the listings; the table below
+          splits solid and stranded.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The wire strippers, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose a wire stripper for electronics</h2>
+      <h3>Check the range before anything else</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[560px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Stripper</th><th scope="col" class="px-4 py-3">Solid</th><th scope="col" class="px-4 py-3">Stranded</th><th scope="col" class="px-4 py-3">Type</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">ENGINEER PA-14</th><td class="px-4 py-3">20–32 AWG</td><td class="px-4 py-3">22–34 AWG</td><td class="px-4 py-3">Notched</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Klein 11057</th><td class="px-4 py-3">20–30 AWG</td><td class="px-4 py-3">22–32 AWG</td><td class="px-4 py-3">Notched</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">DOWELL</th><td class="px-4 py-3" colspan="2">22–30 AWG, not split in the listing</td><td class="px-4 py-3">Notched</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Klein 11046</th><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">16–26 AWG</td><td class="px-4 py-3">Notched</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">IRWIN Vise-Grip</th><td class="px-4 py-3" colspan="2">10–24 AWG</td><td class="px-4 py-3">Self-adjusting</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">WGGE WG-015</th><td class="px-4 py-3" colspan="2">10–22 AWG, solid and stranded</td><td class="px-4 py-3">Notched, with crimper</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Klein 11061</th><td class="px-4 py-3">10–20 AWG</td><td class="px-4 py-3">12–22 AWG</td><td class="px-4 py-3">Self-adjusting</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Read the gauge off your wire spool and find it in this table. If your wire is 24 AWG or
+        thinner, only the first three rows fit it properly. The AWG scale runs backwards: 30 AWG is
+        much thinner than 22 AWG, and 10 AWG is thick power cable.
+      </p>
+      <h3>Notched or self-adjusting?</h3>
+      <p>
+        A notched stripper has one hole per wire size. You choose the hole, so it is precise and
+        gentle on thin wire. A self-adjusting stripper grips whatever you put in and pulls the
+        insulation off in one squeeze. That is quick on thick and mixed wire and less reliable on
+        thin wire, which is why both self-adjusting models here stop well short of 30 AWG. Many
+        benches end up with one of each.
+      </p>
+      <h3>Solid and stranded scales</h3>
+      <p>
+        Stranded wire is a little thicker than solid wire of the same gauge. A stripper with two
+        printed scales accounts for that. Use the wrong scale on stranded wire and it shaves
+        strands off, which weakens the wire and the joint. Where a listing gives one range for
+        both, test on a scrap first.
+      </p>
+      <h3>Do you need a crimper?</h3>
+      <p>
+        Only if you fit crimp terminals: spade connectors, ring terminals, butt splices. The WGGE
+        and the IRWIN include one. For <a href="/guides/soldering-for-rc-and-drones">RC and drone
+        wiring</a>, where connectors are soldered, a crimper matters less than a stripper that
+        handles thick silicone wire.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these products. Gauge ranges, materials and features on this page
+        come from the listings. A stripper was included only when its listing states a clear gauge
+        range; one popular self-adjusting model was left out because its title and its bullets give
+        different ranges. Our <a href="/how-we-rank">ranking method</a> explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

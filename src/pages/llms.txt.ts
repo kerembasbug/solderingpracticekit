@@ -51,6 +51,8 @@ ${SITE.name} is an independent review and buying-guide site for soldering practi
 - [Best Soldering Microscopes and Magnifiers](${origin}/best-soldering-microscopes-and-magnifiers): Head magnifier, magnifying lamp, USB and screen microscopes and a stereo microscope, chosen by part size.
 - [Best Soldering Mats and ESD Protection](${origin}/best-soldering-mats-and-esd-protection): Silicone mats for heat, ESD mats and wrist straps for static, and why they are not the same thing.
 - [Best Soldering Iron Tips, Stands and Tip Cleaners](${origin}/best-soldering-iron-tips-and-tip-cleaners): Brass wool, tip tinner, stands, and replacement tips matched to the iron series they fit.
+- [Best Wire Strippers for Electronics](${origin}/best-wire-strippers-for-electronics): Wire strippers sorted by gauge range, from 30 AWG jumper wire to 10 AWG power leads.
+- [Best Flush Cutters and Tweezers](${origin}/best-flush-cutters-and-tweezers): Flush cutters for trimming leads and tweezers for placing small parts, with the limits each listing states.
 - [Best Soldering Kits for Kids & Teens](${origin}/best-soldering-kits-for-kids): Safe, fun STEM builds ranked for younger makers.
 - [Best Soldering Kits for Teens](${origin}/best-soldering-kits-for-teens): Harder builds for 13–17-year-olds — game consoles, speakers, radios and surface-mount practice.
 - [Best Electronics Kits for Adults](${origin}/best-electronics-kits-for-adults): Ten soldering builds for adults that are worth finishing.

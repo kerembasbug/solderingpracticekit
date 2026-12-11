@@ -1,0 +1,254 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-flush-cutters-and-tweezers';
+const group = accessoryGroup('cutters-tweezers');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// Two hand tools, two jobs: cutters trim what is soldered, tweezers hold what is not yet.
+const jobs = [
+  {
+    tool: 'Flush',
+    job: 'Trim kit leads',
+    pick: 'Klein D275-5',
+    does: 'Cut',
+    slug: 'klein-d275-5-flush-cutter',
+  },
+  {
+    tool: 'Pro',
+    job: 'Daily bench use',
+    pick: 'KNIPEX Super Knips',
+    does: 'Cut',
+    slug: 'knipex-78-61-125-super-knips',
+  },
+  {
+    tool: '2-pack',
+    job: 'One plus a spare',
+    pick: 'Hakko CHP-170',
+    does: 'Cut',
+    slug: 'hakko-chp-170-micro-cutter-2-pack',
+  },
+  {
+    tool: 'Budget',
+    job: 'Two, with caps',
+    pick: 'KATA micro cutters',
+    does: 'Cut',
+    slug: 'kata-micro-flush-cutters-2-pack',
+  },
+  {
+    tool: '3 pcs',
+    job: 'Placing SMD parts',
+    pick: 'iFixit tweezers',
+    does: 'Hold',
+    slug: 'ifixit-precision-tweezers-set',
+  },
+  {
+    tool: '3 pcs',
+    job: 'A first set',
+    pick: 'Kaverme tweezers',
+    does: 'Hold',
+    slug: 'kaverme-precision-tweezers-3-pack',
+  },
+  {
+    tool: '10 pcs',
+    job: 'A shared bench',
+    pick: 'XOOL ESD set',
+    does: 'Hold',
+    slug: 'xool-esd-tweezers-set-10-piece',
+  },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Soldering Accessories', url: '/best-soldering-accessories' },
+  { name: 'Best Flush Cutters & Tweezers', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'What is the difference between flush cutters and side cutters?',
+    answer:
+      'A flush cutter has one flat face, so the cut end is level. Ordinary side cutters have a bevel on both faces and leave a small point. On a circuit board the flat cut matters: no sharp stub above the solder joint.',
+  },
+  {
+    question: 'Should I cut leads before or after soldering?',
+    answer:
+      'After, for most through-hole parts. Solder the joint, then trim the lead just above it. Cutting into the solder itself can crack the joint.',
+  },
+  {
+    question: 'What can flush cutters not cut?',
+    answer:
+      'Hard wire: steel, stainless, piano wire, hardened pins. Three of the cutters here state a 16 AWG limit for soft wire. One cut on hard steel can notch the edge for good.',
+  },
+  {
+    question: 'Do I need ESD tweezers?',
+    answer:
+      'For LED and through-hole kits, any fine tweezers work. For chips, sensors and microcontrollers, coated anti-static tweezers are a sensible low-cost habit. None of the sets here gives a resistance figure for its coating.',
+  },
+  {
+    question: 'Which tweezers do I need for SMD soldering?',
+    answer:
+      'Two: a fine straight pair to pick up chip parts, and an angled pair to hold them down without your hand covering the pads. A flat pair helps with wire and larger parts.',
+  },
+  {
+    question: 'How do I stop cut leads from flying off?',
+    answer:
+      'Hold the lead with a finger, cup a hand over it, or cut with the board facing the bench. Wear safety glasses either way. The Klein cutter here is described as pinching the offcut to reduce fly-off.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Flush Cutters and Tweezers for Electronics (2026)',
+    description:
+      'Flush cutters for trimming component leads and tweezers for placing small parts: seven picks, with the cutting limits and tip shapes each listing states.',
+    url: PATH,
+    datePublished: '2026-12-11',
+    dateModified: '2026-12-11',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Flush Cutters & Tweezers for Electronics (2026)"
+  description={`${items.length} picks: flush cutters that trim component leads flat, and tweezers sets for placing small parts. Cutting limits and tip shapes from the listings.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-11"
+  modifiedTime="2026-12-11"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Flush Cutters and Tweezers for Electronics
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        Two small hand tools sit next to every soldering iron. Flush cutters trim the legs off a
+        part once it is soldered. Tweezers hold the parts your fingers cannot. Neither costs much,
+        and a bad one of either makes a kit harder than it should be. This page covers both. For
+        the rest of a first toolkit, see the
+        <a href="/guides/soldering-tools-checklist-for-beginners" class="font-semibold text-brand-600 hover:text-brand-700">soldering tools checklist</a>.
+      </p>
+      <Byline updated="December 11, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: the tool, the job, and whether it cuts or holds -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="cutter-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="cutter-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">type · job · does</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.pick}</span>
+                  </span>
+                  <span class="w-16 shrink-0 text-right text-xs leading-tight text-ink-500">
+                    Does
+                    <span class="block text-sm font-semibold text-ink-800">{j.does}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          Flush cutters are for copper leads and soft wire. Keep them away from steel.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The cutters and tweezers, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose flush cutters and tweezers</h2>
+      <h3>What the cutter listings state</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[560px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Cutter</th><th scope="col" class="px-4 py-3">Max wire</th><th scope="col" class="px-4 py-3">Hardness</th><th scope="col" class="px-4 py-3">In the pack</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Klein D275-5</th><td class="px-4 py-3">16 AWG</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">1</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">KNIPEX Super Knips</th><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">About 64 HRC</td><td class="px-4 py-3">1</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Hakko CHP-170</th><td class="px-4 py-3">16 AWG</td><td class="px-4 py-3">56 Rockwell</td><td class="px-4 py-3">2</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">KATA micro cutters</th><td class="px-4 py-3">16 AWG (1.3 mm)</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">2</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Hardness tells you how long an edge should last; maximum wire tells you what not to cut. No
+        listing here gives both except Hakko's. Component leads are thin copper or copper-clad
+        wire, well inside every limit above. What damages a flush cutter is the odd job: a steel
+        pin, a paper clip, a guitar string.
+      </p>
+      <h3>One good cutter or two cheap ones?</h3>
+      <p>
+        Both answers work. A hardened cutter such as the KNIPEX keeps its edge if it only ever
+        meets copper. A two-pack lets you keep one cutter clean for leads and use the other for zip
+        ties and plastic. What does not work is one cheap cutter used for everything.
+      </p>
+      <h3>Which tweezers shapes matter</h3>
+      <p>
+        Three. A fine straight pair picks up chip resistors and capacitors. An angled or curved
+        pair holds a part down while your hand stays out of the way. A flat pair grips wire and
+        larger parts without twisting. Larger sets mostly repeat these shapes. When you move on to
+        surface-mount work, pair them with a
+        <a href="/best-soldering-microscopes-and-magnifiers">magnifier</a> and read the
+        <a href="/guides/through-hole-vs-surface-mount-soldering">through-hole and surface-mount guide</a>.
+      </p>
+      <h3>About "anti-static" tweezers</h3>
+      <p>
+        All three sets here describe a coating as anti-static or ESD safe, and none gives a
+        resistance figure. Treat the coating as a help and keep the real protection where it
+        belongs: a grounded wrist strap and mat, covered in our
+        <a href="/best-soldering-mats-and-esd-protection">mats and ESD list</a>.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these products. Cutting limits, hardness figures and set contents on
+        this page come from the listings. Cutters were picked where a listing states at least one
+        hard number; tweezers were picked for the three basic shapes. Where a listing leaves
+        something out, the review says so. Our <a href="/how-we-rank">ranking method</a> explains
+        the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

@@ -5621,6 +5621,1003 @@ export const PRODUCTS: Product[] = [
     imageHeight: 500,
     updatedAt: '2026-12-09',
   },
+  {
+    asin: 'B000XEUPMQ',
+    slug: 'klein-11057-fine-wire-stripper',
+    title: 'Klein Tools 11057 Wire Stripper',
+    fullTitle:
+      'Klein Tools 11057 Wire Stripper/Cutter, Klein-Kurve Fine-Wire, 7.5-Inch | Made in USA, 20-30 AWG Solid, 22-32 AWG Stranded, Precision-Ground Holes, Self-Opening, Closure Lock, Screw Shearing',
+    brand: 'Klein Tools',
+    category: 'accessory',
+    award: 'Best Wire Stripper for Electronics',
+    rank: 101,
+    ourScore: 8.8,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Sized for the thin wire that electronics actually uses.',
+    excerpt:
+      'A notched stripper for fine wire: 20–30 AWG solid and 22–32 AWG stranded, per the listing. It also cuts, loops wire and shears 6-32 and 8-32 screws.',
+    bestFor: 'Breadboard jumpers, hookup wire and kit wiring from 22 to 30 AWG.',
+    pros: [
+      'Covers 20–30 AWG solid and 22–32 AWG stranded',
+      'Precision-ground stripping holes',
+      'Serrated nose for bending and pulling wire',
+      'Made in USA, per the listing',
+    ],
+    cons: [
+      'Nothing thicker than 20 AWG',
+      'No crimper',
+      'Costs more than the budget fine-wire stripper here',
+    ],
+    features: [
+      '20–30 AWG solid, 22–32 AWG stranded',
+      'Cuts, strips and loops wire',
+      'Shears 6-32 and 8-32 screws',
+      'Self-opening with closure lock',
+    ],
+    verdict:
+      'Many wire strippers sold for home wiring stop at 20 or 22 AWG. The wire on an electronics bench starts about there and gets thinner: 22 AWG hookup wire, 24 to 28 AWG jumpers, 30 AWG for fine repairs. The 11057 is built for that end of the scale, with holes sized from 20 down to 30 AWG solid. A notched stripper also teaches a good habit: you pick the hole to match the wire, so the conductor is less likely to get nicked. The limits are plain: no crimper, and nothing for thick power leads.',
+    roundupNote:
+      'The stripper sized for electronics: marked holes for 20–30 AWG solid and 22–32 AWG stranded. Cuts, loops and shears small screws too. No crimper, and it stops at 20 AWG on the thick end.',
+    inTheBox: ['Wire stripper/cutter'],
+    firstSteps:
+      'Find the gauge printed on your wire spool and use the matching hole. Close the jaws, rotate a little and pull straight. If strands come off with the insulation, move one hole larger. Stranded wire uses the stranded scale, which is offset from the solid one.',
+    alternatives: [
+      {
+        slug: 'engineer-pa-14-precision-wire-stripper',
+        why: 'Goes two sizes finer, to 32 AWG solid and 34 AWG stranded.',
+      },
+      {
+        slug: 'irwin-vise-grip-self-adjusting-wire-stripper',
+        why: 'Self-adjusting, for mixed and thicker wire from 10 to 24 AWG.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What wire sizes does the Klein 11057 strip?',
+        answer: 'Per the listing, 20–30 AWG solid wire and 22–32 AWG stranded wire.',
+      },
+      {
+        question: 'Is the Klein 11057 good for breadboard jumper wire?',
+        answer:
+          'Its range covers it. Jumper and hookup wire for electronics is commonly 22 to 28 AWG, which sits inside the 20–30 AWG solid range.',
+      },
+      {
+        question: 'Can the Klein 11057 crimp terminals?',
+        answer: 'No. The listing describes cutting, stripping, looping and screw shearing, and no crimper.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31Cy-McltVL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-11',
+  },
+  {
+    asin: 'B000OQ21CA',
+    slug: 'irwin-vise-grip-self-adjusting-wire-stripper',
+    title: 'IRWIN Vise-Grip Self-Adjusting Stripper',
+    fullTitle: 'IRWIN Vise-Grip Wire Stripper, 2 Inch Jaw, Cuts 10-24 AWG, ProTouch for Comfort, Blue (2078300)',
+    brand: 'IRWIN',
+    category: 'accessory',
+    award: 'Best Self-Adjusting Wire Stripper',
+    rank: 102,
+    ourScore: 8.6,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Squeeze once and it strips, whatever the size from 10 to 24 AWG.',
+    excerpt:
+      'A self-adjusting stripper for 10–24 AWG. Per the listing a swivel knob fine-tunes it for wire thinner than 20 AWG, a stopper sets the strip length, and it crimps and cuts as well.',
+    bestFor: 'Projects with many wires of mixed sizes: looms, speakers, power leads.',
+    pros: [
+      'No hole to choose: the jaws adjust to the wire',
+      'Stopper for a repeatable strip length',
+      'Crimps 10–22 AWG terminals and cuts wire',
+      'Lifetime guarantee stated',
+    ],
+    cons: [
+      'Stops at 24 AWG; fine jumpers are out of range',
+      'Thin wire needs the knob adjusted first',
+      'Larger and heavier than a notched stripper',
+    ],
+    features: [
+      'Self-adjusting, 10–24 AWG',
+      'Swivel knob for gauges under 20 AWG',
+      'Adjustable strip-length stopper',
+      'Crimper and wire cutter',
+    ],
+    verdict:
+      'A self-adjusting stripper grips the insulation and pulls it off in one squeeze, with no hole to pick. That speed matters when a project has forty wire ends. The Vise-Grip covers 10 to 24 AWG, and its listing is honest about thin wire: below 20 AWG you turn a knob to tune the grip. The stopper is the underrated part, since it makes every stripped end the same length. For 26 to 30 AWG you still need a notched fine-wire stripper beside it.',
+    roundupNote:
+      'One squeeze strips 10–24 AWG with no hole to choose. A stopper sets the strip length and a knob tunes it for wire under 20 AWG. Crimps and cuts too. Not for wire thinner than 24 AWG.',
+    inTheBox: ['Self-adjusting wire stripper'],
+    firstSteps:
+      'Set the stopper to the strip length you want. Try it on a scrap of the wire you will use. If the insulation stretches or strands break on thin wire, turn the swivel knob a little and try again.',
+    alternatives: [
+      {
+        slug: 'klein-11061-self-adjusting-wire-stripper',
+        why: 'The Klein self-adjusting stripper, with a tension dial and a cutter for heavier wire.',
+      },
+      {
+        slug: 'klein-11057-fine-wire-stripper',
+        why: 'A notched stripper for the 22–30 AWG wire this one cannot reach.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What gauge range does the IRWIN Vise-Grip stripper cover?',
+        answer:
+          'It strips 10 to 24 AWG, per the listing. For gauges thinner than 20 AWG the swivel knob micro-adjusts the grip.',
+      },
+      {
+        question: 'Can it crimp terminals?',
+        answer:
+          'Yes. The listing names 10–22 AWG insulated and non-insulated terminals and 7–9 mm ignition terminals.',
+      },
+      {
+        question: 'Is a self-adjusting stripper good for electronics?',
+        answer:
+          'For 18 to 24 AWG hookup and power wire, yes. For breadboard jumpers and anything thinner than 24 AWG, a notched fine-wire stripper is the right tool.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31I7iD+lnXL.jpg',
+    imageWidth: 300,
+    imageHeight: 500,
+    updatedAt: '2026-12-11',
+  },
+  {
+    asin: 'B001YHELPS',
+    slug: 'engineer-pa-14-precision-wire-stripper',
+    title: 'ENGINEER PA-14 Precision Stripper',
+    fullTitle:
+      'ENGINEER PA-14 Precision Wire Stripper for Micro-Thin Wire Made in Japan | Strips Solid Wire AWG 32-20, Stranded AWG 34-22, Sharp Round Finishing Edge, Fine Electronics & Repair, Professional Grade',
+    brand: 'ENGINEER',
+    category: 'accessory',
+    award: 'Best Stripper for Very Thin Wire',
+    rank: 103,
+    ourScore: 8.5,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Goes down to 32 AWG solid and 34 AWG stranded.',
+    excerpt:
+      'A Japanese-made stripper for micro-thin wire: 20–32 AWG solid and 22–34 AWG stranded, per the listing. Spring loaded, 175 mm long, 134 g, with a latch for storage.',
+    bestFor: 'Repair work and fine wiring where 30 AWG and thinner is normal.',
+    pros: [
+      'Finest range here: to 32 AWG solid, 34 AWG stranded',
+      'High-carbon steel jaws, per the listing',
+      'Spring loaded, handles latch shut',
+      'Length and weight stated: 175 mm, 134 g',
+    ],
+    cons: [
+      'Nothing thicker than 20 AWG',
+      'Costs more than the other fine-wire strippers',
+      'Sold by a marketplace seller',
+    ],
+    features: [
+      '20–32 AWG solid, 22–34 AWG stranded',
+      'High-carbon steel alloy jaws',
+      'Spring loaded with storage latch',
+      '175 mm, 134 g',
+    ],
+    verdict:
+      'Wire thinner than 30 AWG is where ordinary strippers give up. The conductor is so fine that a slightly wrong hole cuts it along with the insulation. The PA-14 has holes for those sizes, down to 32 AWG solid and 34 AWG stranded, and the listing describes the jaws as high-carbon steel made to leave the core undamaged. It is the specialist on this list. If your thinnest wire is 26 or 28 AWG, the Klein 11057 covers you for less.',
+    roundupNote:
+      'The specialist for hair-thin wire: 20–32 AWG solid, 22–34 AWG stranded. Spring loaded and made in Japan, per the listing. Only worth it if you work below 30 AWG.',
+    inTheBox: ['Precision wire stripper'],
+    firstSteps:
+      'Match the hole to the wire gauge and check it on a scrap first. Close gently, then pull straight. With very thin wire, look at the bare end under a magnifier: a nicked conductor will break later at that point.',
+    alternatives: [
+      {
+        slug: 'klein-11057-fine-wire-stripper',
+        why: 'Covers 20–30 AWG solid for less, which is enough for most kits.',
+      },
+      {
+        slug: 'dowell-22-30-awg-wire-stripper',
+        why: 'A low-cost stripper for 22–30 AWG.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What sizes does the ENGINEER PA-14 strip?',
+        answer: 'Solid wire from 32 to 20 AWG and stranded wire from 34 to 22 AWG, per the listing.',
+      },
+      {
+        question: 'How big is the PA-14?',
+        answer: 'The listing gives a length of 175 mm, a handle width of 50 mm and a weight of 134 g.',
+      },
+      {
+        question: 'Do I need a stripper this fine?',
+        answer:
+          'Only if you use wire thinner than 30 AWG, such as fine repair wire. For 22–28 AWG a standard fine-wire stripper is enough.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41U7SXKVtdL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-11',
+  },
+  {
+    asin: 'B073YG65N2',
+    slug: 'wgge-wg-015-wire-stripper',
+    title: 'WGGE WG-015 Wire Stripper',
+    fullTitle:
+      'WGGE WG-015 Professional Wire Stripper, Wire Cutter and Wire Crimper 8-inch | 10-22 AWG Cable Stripping, Wire Crimping, Multi-Function Design, Hand Tools',
+    brand: 'WGGE',
+    category: 'accessory',
+    award: 'Best Budget Stripper and Crimper',
+    rank: 104,
+    ourScore: 8.4,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Strip, cut and crimp 10–22 AWG with one low-cost tool.',
+    excerpt:
+      'An 8-inch stripper for 10–22 AWG stranded and solid copper wire, with a crimper for insulated and non-insulated terminals. High-carbon alloy steel and a 24-month warranty, per the listing.',
+    bestFor: 'Power wiring, speaker wire and crimp terminals on a small budget.',
+    pros: [
+      'Strips 10–22 AWG, stranded and solid',
+      'Crimps insulated and non-insulated terminals',
+      'Listing is clear about what the cutter is for',
+      '24-month warranty stated',
+    ],
+    cons: [
+      'Stops at 22 AWG: too coarse for jumper wire',
+      'Cutter is for stranded copper only, per the listing',
+      'Eight inches long, large for small boards',
+    ],
+    features: [
+      '10–22 AWG stripping',
+      'Terminal crimper',
+      'Cutting and looping',
+      'High-carbon alloy steel, 8.2 in',
+    ],
+    verdict:
+      'This is the general-purpose stripper: holes from 10 to 22 AWG, a crimper and a cutter. For power leads, speaker wire and spade terminals it does everything. For electronics it only reaches the thick end, because 22 AWG is its thinnest hole and most jumper wire is thinner. The listing adds a limit worth knowing: the cutter is meant for stranded copper, not solid copper or steel. Buy it for the crimper and the heavy wire, and pair it with a fine-wire stripper.',
+    roundupNote:
+      'The low-cost all-rounder for 10–22 AWG, with a terminal crimper. Good for power leads and connectors. Its thinnest hole is 22 AWG, and the listing limits the cutter to stranded copper.',
+    inTheBox: ['Wire stripper, cutter and crimper'],
+    firstSteps:
+      'Use the hole marked with your wire gauge; if in doubt, start one size larger. For crimping, match the terminal colour or size to the crimp die and squeeze fully. Do not cut solid copper or steel wire with it.',
+    alternatives: [
+      {
+        slug: 'klein-11057-fine-wire-stripper',
+        why: 'Picks up where this one stops, from 20 down to 30 AWG.',
+      },
+      {
+        slug: 'irwin-vise-grip-self-adjusting-wire-stripper',
+        why: 'Self-adjusting over a similar range, with a strip-length stopper.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What wire sizes does the WGGE WG-015 strip?',
+        answer: 'From 10 to 22 AWG, stranded and solid copper wire, per the listing.',
+      },
+      {
+        question: 'Can the WG-015 strip breadboard jumper wire?',
+        answer:
+          'Only if the wire is 22 AWG. Thinner jumper wire, 24 to 28 AWG, is below its range and needs a fine-wire stripper.',
+      },
+      {
+        question: 'What can the WG-015 cut?',
+        answer:
+          'The listing says the cutter is intended for stranded copper wire only and is not suitable for solid copper, steel, iron or other hard wire.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31S3aGOlARL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-11',
+  },
+  {
+    asin: 'B0000302WS',
+    slug: 'klein-11046-wire-stripper',
+    title: 'Klein Tools 11046 Wire Stripper',
+    fullTitle:
+      'Klein Tools 11046 Wire Stripper/Cutter, 16-26 AWG Stranded, 6.25-Inch | Made in USA, Compact, Hardened Steel, Precision-Ground Holes, Narrow Nose, Self-Opening, Shear Cutter, Loops and Bends Wire',
+    brand: 'Klein Tools',
+    category: 'accessory',
+    award: 'Best Compact Stripper for Stranded Wire',
+    rank: 105,
+    ourScore: 8.3,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'A small, narrow-nosed stripper for 16–26 AWG stranded wire.',
+    excerpt:
+      'A 6.25-inch stripper and cutter for 16–26 AWG stranded wire. Narrow nose, spring-loaded action, precision-ground holes and gauge markings on both sides, per the listing.',
+    bestFor: 'Stranded hookup wire and silicone wire in tight spaces.',
+    pros: [
+      'Range suits stranded hookup wire: 16–26 AWG',
+      'Narrow nose for confined spaces',
+      'Gauge markings on both sides',
+      'Made in USA, per the listing',
+    ],
+    cons: [
+      'Listing gives a stranded range only',
+      'Nothing finer than 26 AWG',
+      'No crimper',
+    ],
+    features: [
+      '16–26 AWG stranded',
+      '6.25 in, narrow nose',
+      'Self-opening, spring loaded',
+      'Hardened steel, precision-ground holes',
+    ],
+    verdict:
+      'The 11046 sits between the fine-wire strippers and the big ones. Its holes run from 16 to 26 AWG stranded, which is the wire most projects are actually wired with once they leave the breadboard: 22 AWG stranded hookup wire, 18 or 20 AWG for power. It is short, the nose is narrow, and the sizes are marked on both faces so you can strip from either side. The listing states a stranded range and no solid one, so check on a scrap if you use solid wire.',
+    roundupNote:
+      'A compact stripper for 16–26 AWG stranded wire with a narrow nose and markings on both sides. The middle of the range, for hookup and power wire. No solid-wire range is stated.',
+    inTheBox: ['Wire stripper/cutter'],
+    firstSteps:
+      'Read the gauge from the spool and use that hole. Twist the stranded end lightly after stripping so no strand strays, then tin it before soldering it to a board or connector.',
+    alternatives: [
+      {
+        slug: 'klein-11057-fine-wire-stripper',
+        why: 'The fine-wire model from the same maker, for 22–32 AWG stranded.',
+      },
+      {
+        slug: 'wgge-wg-015-wire-stripper',
+        why: 'Cheaper, with a crimper, for 10–22 AWG.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What sizes does the Klein 11046 strip?',
+        answer: 'It cuts and strips 16–26 AWG stranded wire, per the listing.',
+      },
+      {
+        question: 'Does the Klein 11046 work on solid wire?',
+        answer:
+          'The listing states only a stranded range. Solid wire of the same gauge is slightly thinner than stranded, so test on a scrap before relying on it.',
+      },
+      {
+        question: 'How long is the Klein 11046?',
+        answer: '6.25 inches, per the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/4180DSXVSOL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-11',
+  },
+  {
+    asin: 'B00CXKOEQ6',
+    slug: 'klein-11061-self-adjusting-wire-stripper',
+    title: 'Klein Tools 11061 Self-Adjusting Stripper',
+    fullTitle:
+      'Klein Tools 11061 8-Inch Self-Adjusting Wire Stripper/Cutter | Heavy-Duty Stripper/Cutter for 10-20 AWG Solid, 12-22 AWG Stranded, and 12/2 and 14/3 Romex Wire',
+    brand: 'Klein Tools',
+    category: 'accessory',
+    award: 'Best for Thick Power Leads',
+    rank: 106,
+    ourScore: 8.2,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'One-squeeze stripping for the heavy end: 10–20 AWG solid.',
+    excerpt:
+      'A self-adjusting stripper for 10–20 AWG solid and 12–22 AWG stranded wire. Per the listing it has a tension dial, a strip-length stopper and a cutter for up to 8 AWG solid wire.',
+    bestFor: 'Battery leads, power supply wiring and bench jobs with heavy wire.',
+    pros: [
+      'One-handed, one-squeeze stripping',
+      'Tension dial for different wire sizes',
+      'Strip-length stopper',
+      'Cutter rated to 8 AWG solid',
+    ],
+    cons: [
+      '22 AWG stranded is its thinnest size',
+      'Title and bullets differ on one house-cable size',
+      'Heavy for small electronics work',
+    ],
+    features: [
+      '10–20 AWG solid, 12–22 AWG stranded',
+      'Tension adjustment dial',
+      'Adjustable length stopper',
+      'Built-in cutter to 8 AWG solid',
+    ],
+    verdict:
+      'This is the stripper for the thick wire around an electronics project: battery leads, power supply cables, motor wiring. It grips and strips in one squeeze, a dial sets how hard it bites, and a stopper keeps the bare length the same on every end. Its thinnest stated size is 22 AWG stranded, so it does not replace a fine-wire stripper. One small flaw in the listing: the title names 14/3 house cable and the bullets name 14/2. That does not touch the single-wire range you would use it for.',
+    roundupNote:
+      'Self-adjusting, for 10–20 AWG solid and 12–22 AWG stranded, with a tension dial and a length stopper. The pick for battery and power leads. Too coarse for jumper wire.',
+    inTheBox: ['Self-adjusting wire stripper/cutter'],
+    firstSteps:
+      'Set the stopper for your strip length and try a scrap. If the insulation tears or strands break, lower the tension with the dial. Use the built-in cutter for heavy wire.',
+    alternatives: [
+      {
+        slug: 'irwin-vise-grip-self-adjusting-wire-stripper',
+        why: 'Self-adjusting too, and reaches thinner wire: down to 24 AWG.',
+      },
+      {
+        slug: 'klein-11046-wire-stripper',
+        why: 'A compact notched stripper for 16–26 AWG stranded.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What wire does the Klein 11061 strip?',
+        answer:
+          'Per the listing, 10–20 AWG solid wire and 12–22 AWG stranded wire, plus non-metallic sheathed house cable.',
+      },
+      {
+        question: 'What is the tension dial for?',
+        answer:
+          'It changes how firmly the jaws bite. Lower it for thin or soft insulation and raise it for thick insulation.',
+      },
+      {
+        question: 'Can the Klein 11061 strip 24 or 26 AWG wire?',
+        answer: 'It is not listed for it. The thinnest stated size is 22 AWG stranded.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31Y7hIOkaoL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-11',
+  },
+  {
+    asin: 'B07D25N45F',
+    slug: 'dowell-22-30-awg-wire-stripper',
+    title: 'DOWELL 22–30 AWG Wire Stripper',
+    fullTitle:
+      'DOWELL Wire Stripper, 22-30 AWG Wire Cutter, Stripping Tool | Strips 22-30 AWG wires, cuts copper/fine iron, safety lock, stainless steel, ergonomic TPE handle',
+    brand: 'DOWELL',
+    category: 'accessory',
+    award: 'Best Budget Fine-Wire Stripper',
+    rank: 107,
+    ourScore: 8.0,
+    priceTier: '$',
+    featured: false,
+    tagline: 'A low-cost stripper for 22–30 AWG.',
+    excerpt:
+      'A 7-inch stripper and cutter for 22–30 AWG wire with a safety lock. Stainless steel with a TPE handle, per the listing.',
+    bestFor: 'A first kit or a second stripper for thin wire.',
+    pros: [
+      'Covers 22–30 AWG, the electronics range',
+      'Safety lock keeps it closed in a drawer',
+      'Cuts copper and fine iron wire, per the listing',
+      'Low cost',
+    ],
+    cons: [
+      'Listing does not separate solid and stranded sizes',
+      'No warranty stated',
+      'Materials described only in general terms',
+    ],
+    features: [
+      '22–30 AWG stripping',
+      'Wire cutter',
+      'Safety lock',
+      'Stainless steel, TPE handle, 7 in',
+    ],
+    verdict:
+      'If the only wire you strip is thin, this covers it for little money: 22 to 30 AWG, a cutter and a lock. That range is exactly what a general 10–22 AWG stripper leaves out, so the two make a sensible pair. The listing is thinner than the Klein and ENGINEER ones. It gives one range without saying whether it means solid or stranded wire, and it states no warranty. Test each hole on a scrap of your own wire before trusting it.',
+    roundupNote:
+      'The budget way into fine wire: 22–30 AWG with a cutter and a safety lock. The listing gives one range without separating solid and stranded, and states no warranty.',
+    inTheBox: ['Wire stripper/cutter'],
+    firstSteps:
+      'Strip a scrap of each wire you use and note which hole gives a clean pull with no lost strands. Mark that hole with a paint pen if the printed numbers are hard to read.',
+    alternatives: [
+      {
+        slug: 'klein-11057-fine-wire-stripper',
+        why: 'A similar range with separate solid and stranded scales.',
+      },
+      {
+        slug: 'wgge-wg-015-wire-stripper',
+        why: 'The low-cost partner for thicker wire, 10–22 AWG, with a crimper.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What sizes does the DOWELL stripper cover?',
+        answer: '22 to 30 AWG, per the listing. It does not say whether that range is for solid or stranded wire.',
+      },
+      {
+        question: 'Does it lock closed?',
+        answer: 'Yes. The listing describes a safety lock for when it is not in use.',
+      },
+      {
+        question: 'Can it cut wire?',
+        answer: 'Yes. The listing says it cuts copper wire and fine iron wire.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41tgz4scEbL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-11',
+  },
+  {
+    asin: 'B000GTMZHG',
+    slug: 'klein-d275-5-flush-cutter',
+    title: 'Klein Tools D275-5 Flush Cutter',
+    fullTitle:
+      'Klein Tools D275-5 Diagonal Flush Cutting Pliers, 5-Inch | Made in USA, Diagonal Flush Cutters for Micro Wire and Compact Zip Tie Cutting Ultra-Slim Precision, Work in Confined Areas',
+    brand: 'Klein Tools',
+    category: 'accessory',
+    award: 'Best Flush Cutter for Kits',
+    rank: 108,
+    ourScore: 8.8,
+    priceTier: '$',
+    featured: false,
+    tagline: 'A slim 5-inch cutter that trims leads flat to the joint.',
+    excerpt:
+      'A 5-inch diagonal flush cutter for wire up to 16 AWG. Per the listing it makes a flat, flush cut, pinches the offcut to reduce fly-off, and has a slim profile for tight spots.',
+    bestFor: 'Trimming component leads after soldering a through-hole kit.',
+    pros: [
+      'Flat, flush cut, per the listing',
+      'Pinch-cut design reduces flying offcuts',
+      'Slim head reaches between parts',
+      'Made in USA, per the listing',
+    ],
+    cons: [
+      'Rated to 16 AWG; not for thick or hard wire',
+      'Listing does not state the steel or its hardness',
+      'Single cutter, no spare',
+    ],
+    features: [
+      'Flush cutting, up to 16 AWG',
+      '5 in, slim profile',
+      'Pinch cutting to limit fly-off',
+      'Also cuts zip ties flush',
+    ],
+    verdict:
+      'After you solder a through-hole part, the legs stick out of the board and have to come off. A flush cutter does it level with the joint, where ordinary side cutters leave a sharp stub. The D275-5 is the simple, well-described version of that tool: 5 inches, slim enough to get between parts, rated to 16 AWG. The pinch-cut detail matters more than it sounds, because clipped leads otherwise fly across the room. Keep it for copper leads and thin wire; hard steel pins will dent the edge.',
+    roundupNote:
+      'A slim 5-inch flush cutter rated to 16 AWG. Cuts leads flat and pinches the offcut so it does not fly, per the listing. The straightforward pick for kit building.',
+    inTheBox: ['Flush cutter'],
+    firstSteps:
+      'Put the flat side of the jaws against the board and cut just above the solder joint, not into it. Cup your other hand over the lead or point it at the bench. Wear safety glasses.',
+    alternatives: [
+      {
+        slug: 'knipex-78-61-125-super-knips',
+        why: 'Harder edges and a finer build, for daily use.',
+      },
+      {
+        slug: 'kata-micro-flush-cutters-2-pack',
+        why: 'Two low-cost cutters with safety caps.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What can the Klein D275-5 cut?',
+        answer:
+          'Small wire up to 16 AWG, zip ties and other fine material, per the listing. It is not made for hard steel wire.',
+      },
+      {
+        question: 'What is a flush cutter?',
+        answer:
+          'A cutter with one flat face, so the cut end is level instead of pointed. On a circuit board that means no sharp stub above the joint.',
+      },
+      {
+        question: 'Does the D275-5 stop leads flying off?',
+        answer: 'The listing says the pinch-cutting design minimises fly-off. Wear eye protection anyway.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31isYtaDdML.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-11',
+  },
+  {
+    asin: 'B0048F601Q',
+    slug: 'knipex-78-61-125-super-knips',
+    title: 'KNIPEX Electronics Super Knips 78 61 125',
+    fullTitle:
+      'KNIPEX Tools 78 61 125 5-Inch Electronics Super Knips Comfort Grip | Electronic Super Knips Precision Flush Cut Pliers, German Engineering',
+    brand: 'KNIPEX',
+    category: 'accessory',
+    award: 'Best Premium Flush Cutter',
+    rank: 109,
+    ourScore: 8.7,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Hardened, bevel-free edges for people who cut all day.',
+    excerpt:
+      'A 5-inch precision flush cutter. Per the listing the edges are induction hardened to about 64 HRC and ground without a bevel, with an opening spring and a restricted opening.',
+    bestFor: 'Regular bench work where a cutter gets used every session.',
+    pros: [
+      'Edge hardness stated: about 64 HRC',
+      'Ground without bevel for a true flush cut',
+      'Opening spring with restricted opening',
+      'Listed as suitable for fibre optic cable',
+    ],
+    cons: [
+      'Listing gives no maximum wire size',
+      'Costs several times a basic flush cutter',
+      'Fine edges: keep it away from hard steel',
+    ],
+    features: [
+      'Flush cut, no bevel',
+      'Edges about 64 HRC',
+      'Opening spring, restricted opening',
+      '5 in, comfort grips',
+    ],
+    verdict:
+      'A cheap flush cutter works well until the edge rolls, and then it starts to crush leads instead of cutting them. The Super Knips is what you buy to stop replacing cutters. The listing gives a hardness figure, about 64 HRC, and describes edges ground without a bevel, which is what produces a truly flat cut. The spring opens the jaws only as far as needed, so small hands and small parts stay in control. The listing never states a maximum wire size, so treat it as a lead and fine-wire cutter.',
+    roundupNote:
+      'The long-term cutter: edges hardened to about 64 HRC and ground without a bevel, with a restricted-opening spring. The listing gives no maximum wire size, so keep it for leads and fine wire.',
+    inTheBox: ['Flush cutter'],
+    firstSteps:
+      'Use it only on copper leads and fine wire. Cut with the middle of the blades, not the very tip. Keep a cheap cutter for zip ties, steel pins and anything you are unsure about.',
+    alternatives: [
+      {
+        slug: 'klein-d275-5-flush-cutter',
+        why: 'A stated 16 AWG rating at a much lower cost.',
+      },
+      {
+        slug: 'hakko-chp-170-micro-cutter-2-pack',
+        why: 'Two cutters with stated hardness and cutting capacity.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How hard are the KNIPEX Super Knips edges?',
+        answer: 'About 64 HRC, induction hardened, per the listing.',
+      },
+      {
+        question: 'What does "without bevel" mean?',
+        answer:
+          'The cutting edges are ground flat on one side, so the cut end is level. A bevelled cutter leaves a small point.',
+      },
+      {
+        question: 'What is the largest wire the Super Knips can cut?',
+        answer:
+          'The listing does not say. It is built for electronics leads and fine wire; do not use it on hard steel.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31ZXNpw0cRL.jpg',
+    imageWidth: 500,
+    imageHeight: 261,
+    updatedAt: '2026-12-11',
+  },
+  {
+    asin: 'B079K874CQ',
+    slug: 'ifixit-precision-tweezers-set',
+    title: 'iFixit Precision Tweezers Set',
+    fullTitle:
+      'iFixit Precision Tweezers Set - Extra Fine, Angled, Blunt Tips | Precision repair set with 3 antistatic tweezers to repair electronic devices compatible with smartphone, tablet, PS4, PC',
+    brand: 'iFixit',
+    category: 'accessory',
+    award: 'Best Tweezers Set for Electronics',
+    rank: 110,
+    ourScore: 8.6,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Three shapes that cover nearly every small part.',
+    excerpt:
+      'Three anti-static tweezers: extra fine, angled and flat. They come in a fabric storage bag and are covered by iFixit\'s lifetime warranty, per the listing.',
+    bestFor: 'Placing surface-mount parts and handling small hardware.',
+    pros: [
+      'Three useful shapes: extra fine, angled, flat',
+      'Anti-static coating, per the listing',
+      'Lifetime warranty stated',
+      'Storage bag included',
+    ],
+    cons: [
+      'Listing gives no lengths or tip sizes',
+      'No resistance figure for the coating',
+      'Three pieces only',
+    ],
+    features: [
+      'Extra fine, angled and flat tweezers',
+      'Anti-static coating',
+      'Fabric storage bag',
+      'Lifetime warranty',
+    ],
+    verdict:
+      'You need tweezers the day you place your first surface-mount part, and three shapes do nearly all of it. The extra-fine pair picks up chip resistors, the angled pair reaches in without your hand blocking the view, and the flat pair holds wire and larger parts. This set is exactly those three, with a coating the listing calls anti-static and a lifetime warranty. What the listing leaves out is measurement: no lengths, no tip widths and no resistance value for the coating.',
+    roundupNote:
+      'Three anti-static tweezers in the shapes that matter: extra fine, angled, flat. Storage bag and lifetime warranty, per the listing. No lengths or coating resistance are given.',
+    inTheBox: ['Extra-fine tweezers', 'Angled tweezers', 'Flat tweezers', 'Fabric storage bag'],
+    firstSteps:
+      'Keep the tip guards on when the tweezers are stored: a bent tip will not hold a small part. Hold parts by their sides, not their ends, so the pads stay clear for the iron.',
+    alternatives: [
+      {
+        slug: 'kaverme-precision-tweezers-3-pack',
+        why: 'Three tweezers in similar shapes at a lower cost.',
+      },
+      {
+        slug: 'xool-esd-tweezers-set-10-piece',
+        why: 'Ten pieces, if you want more tip shapes.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which tweezers are in the iFixit set?',
+        answer: 'Extra fine, angled and flat, per the listing, with a fabric storage bag.',
+      },
+      {
+        question: 'Are the iFixit tweezers ESD safe?',
+        answer:
+          'The listing describes an anti-static protective coating. It does not give a resistance figure.',
+      },
+      {
+        question: 'Which tweezers are best for SMD parts?',
+        answer:
+          'An extra-fine straight pair for small chip parts and an angled pair for reaching between components.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31pN2G7QBLL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-11',
+  },
+  {
+    asin: 'B081S8V6MM',
+    slug: 'hakko-chp-170-micro-cutter-2-pack',
+    title: 'Hakko CHP-170 Micro Cutter (2-Pack)',
+    fullTitle: 'Hakko CHP-170-2PK#2 - Micro Soft Wire Cutter, Pack of 2',
+    brand: 'Hakko',
+    category: 'accessory',
+    award: 'Best Value Brand-Name Cutter',
+    rank: 111,
+    ourScore: 8.5,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Two Hakko micro cutters with the numbers written down.',
+    excerpt:
+      'A pack of two CHP-170 micro cutters for soft wire. The listing states a 16 AWG maximum cutting diameter, a Rockwell hardness of 56 and a cutting force of 5 kg.',
+    bestFor: 'A cutter for the bench and a spare for the toolbox.',
+    pros: [
+      'Two cutters in the pack',
+      'Cutting capacity stated: 16 AWG',
+      'Hardness stated: 56 Rockwell',
+      'From a soldering-station maker',
+    ],
+    cons: [
+      'Listing is five short lines, with no word on grips or spring',
+      'For soft wire only',
+      'Sold by a marketplace seller',
+    ],
+    features: [
+      'Pack of 2 micro cutters',
+      '16 AWG maximum cutting diameter',
+      'Rockwell hardness 56',
+      'Cutting force 5 kg',
+    ],
+    verdict:
+      'The CHP-170 is a small cutter for soft wire, and this pack holds two. The listing is short and specific, which is the useful kind of short: 16 AWG at most, hardness 56, 5 kg of cutting force. That hardness is lower than the KNIPEX figure, so on paper the edge is softer. Having two makes up for it. Keep one for component leads only and let the other take the zip ties and the abuse.',
+    roundupNote:
+      'Two Hakko micro cutters with stated limits: 16 AWG, hardness 56, 5 kg cutting force. One for leads, one for everything else. The listing says nothing about grips or a spring.',
+    inTheBox: ['2 micro cutters'],
+    firstSteps:
+      'Mark one cutter for copper leads only. Cut with the flat face toward the board. Never cut steel wire, guitar strings or hardened pins with either one.',
+    alternatives: [
+      {
+        slug: 'klein-d275-5-flush-cutter',
+        why: 'A single cutter with the same 16 AWG rating.',
+      },
+      {
+        slug: 'knipex-78-61-125-super-knips',
+        why: 'One premium cutter with harder edges, about 64 HRC.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the largest wire the Hakko CHP-170 can cut?',
+        answer: '16 AWG soft wire, per the listing.',
+      },
+      {
+        question: 'How many cutters are in this pack?',
+        answer: 'Two.',
+      },
+      {
+        question: 'How hard is the CHP-170 blade?',
+        answer: 'The listing gives a Rockwell hardness of 56.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/21PrpUjyD1L.jpg',
+    imageWidth: 500,
+    imageHeight: 375,
+    updatedAt: '2026-12-11',
+  },
+  {
+    asin: 'B0BNNGC3Q2',
+    slug: 'kaverme-precision-tweezers-3-pack',
+    title: 'Kaverme Precision Tweezers (3)',
+    fullTitle:
+      'kaverme 3PCS Precision Tweezers Set, Upgraded Anti-Static Stainless Steel | Tweezers for Electronics, Soldering, Laboratory Work, Jewelry-Making, Model, Craft',
+    brand: 'Kaverme',
+    category: 'accessory',
+    award: 'Best Budget Tweezers',
+    rank: 112,
+    ourScore: 8.4,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Straight, curved and flat, for very little.',
+    excerpt:
+      'Three stainless steel tweezers with an anti-static coating: one straight, one curved, one flat. Each tip has a plastic cover and the set comes in a storage bag, per the listing.',
+    bestFor: 'A first set of tweezers for kit building.',
+    pros: [
+      'Straight, curved and flat tips',
+      'Stainless steel with anti-static coating, per the listing',
+      'Tip covers on every pair',
+      'Low cost',
+    ],
+    cons: [
+      'No resistance figure for the coating',
+      'Listing gives no tip sizes',
+      'No warranty stated',
+    ],
+    features: [
+      '3 tweezers: straight, curved, flat',
+      'Stainless steel, anti-static coating',
+      'Plastic tip covers',
+      'Storage bag',
+    ],
+    verdict:
+      'Tweezers do not need to cost much to be useful on a kit. This set gives the three basic shapes, each with a cover over the tip, in a bag. The listing calls the black coating anti-static and non-magnetic and stops there, with no resistance value, so do not treat these as certified ESD tools. For holding a resistor while you solder one leg, or fishing a dropped screw out of a case, they are all a beginner needs.',
+    roundupNote:
+      'Three low-cost tweezers, straight, curved and flat, with tip covers and a bag. The coating is described as anti-static with no figure given. Plenty for kit building.',
+    inTheBox: ['Straight tweezers', 'Curved tweezers', 'Flat tweezers', 'Storage bag'],
+    firstSteps:
+      'Check that the tips of each pair meet evenly. Put the covers back on after use. Do not use tweezers to pry: the tips bend and then drop small parts.',
+    alternatives: [
+      {
+        slug: 'ifixit-precision-tweezers-set',
+        why: 'Three tweezers with a lifetime warranty.',
+      },
+      {
+        slug: 'xool-esd-tweezers-set-10-piece',
+        why: 'Ten pieces in a canvas pouch.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is in the Kaverme tweezers set?',
+        answer: 'One straight, one curved and one flat tweezer, with tip covers and a storage bag, per the listing.',
+      },
+      {
+        question: 'Are these tweezers ESD safe?',
+        answer:
+          'The listing describes an anti-static coating and gives no resistance figure, so the claim cannot be checked from the listing.',
+      },
+      {
+        question: 'Are the tweezers magnetic?',
+        answer: 'The listing describes the coating as non-magnetic.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31+9Q6cv3dL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-11',
+  },
+  {
+    asin: 'B0BBML9M2V',
+    slug: 'kata-micro-flush-cutters-2-pack',
+    title: 'KATA Micro Flush Cutters (2-Pack)',
+    fullTitle:
+      'KATA Micro Wire Cutters, 5-Inch Precision Flush Cutter Tool for Electronics | 2-Pack Mini Snips Pliers for Crafting, Jewelry Making, Model Kit, 3D Printing, DIY Crafts, Zip Ties, and Soft Wire Trimming',
+    brand: 'KATA',
+    category: 'accessory',
+    award: 'Best Budget Flush Cutters',
+    rank: 113,
+    ourScore: 8.3,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Two spring-loaded cutters with safety caps.',
+    excerpt:
+      'Two 5-inch flush cutters for soft wire up to 16 AWG. Per the listing the blades are 2.5 mm manganese steel with a 10 mm angled jaw, spring loaded, and each has a plastic safety cap.',
+    bestFor: 'Kit builders who want a spare, or a cutter per workspace.',
+    pros: [
+      'Two cutters in the pack',
+      'Blade steel, thickness and jaw length stated',
+      'Spring loaded',
+      'Safety cap for each cutter',
+    ],
+    cons: [
+      'Soft wire only; listing warns against steel',
+      'No hardness figure',
+      'No warranty stated',
+    ],
+    features: [
+      '2 flush cutters, 5 in',
+      'Up to 16 AWG (1.3 mm) soft wire',
+      '2.5 mm manganese steel, 10 mm angled jaw',
+      'Spring loaded, TPR grips, safety caps',
+    ],
+    verdict:
+      'Low-cost flush cutters are close to a consumable, and this pack treats them that way: two of them, capped, for very little. The listing is more specific than most at this level. It names the steel, the blade thickness, the jaw length and the 16 AWG limit, and it warns you off steel and stainless wire. What it does not give is a hardness number, so there is no way to compare edge life with the Hakko or the KNIPEX from the listing.',
+    roundupNote:
+      'Two capped, spring-loaded flush cutters for soft wire up to 16 AWG. Steel type and jaw size are stated; hardness is not. A cheap way to have a spare.',
+    inTheBox: ['2 flush cutters', '2 safety caps'],
+    firstSteps:
+      'Leave the caps on in the toolbox. Use one cutter for component leads and the other for zip ties and plastic. Do not cut steel or stainless wire, as the listing warns.',
+    alternatives: [
+      {
+        slug: 'hakko-chp-170-micro-cutter-2-pack',
+        why: 'Another two-pack, with a stated hardness of 56.',
+      },
+      {
+        slug: 'klein-d275-5-flush-cutter',
+        why: 'One slim cutter with a pinch-cut design.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What can the KATA micro cutters cut?',
+        answer:
+          'Soft wire up to 16 AWG (1.3 mm), component pins, zip ties and plastic, per the listing. Not steel or stainless wire.',
+      },
+      {
+        question: 'How many cutters are included?',
+        answer: 'Two, each with a plastic safety cap.',
+      },
+      {
+        question: 'Are the KATA cutters spring loaded?',
+        answer: 'Yes, per the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/416V3nSIAlL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-11',
+  },
+  {
+    asin: 'B07F2L5F3H',
+    slug: 'xool-esd-tweezers-set-10-piece',
+    title: 'XOOL ESD Tweezers Set (10)',
+    fullTitle:
+      'XOOL 10 PCS ESD Precision Tweezers Set, Anti-Static Stainless Steel Tweezers Kit for Electronics, Soldering, Craft, Jewelry, Model Building, Beauty',
+    brand: 'XOOL',
+    category: 'accessory',
+    award: 'Best Large Tweezers Set',
+    rank: 114,
+    ourScore: 8.1,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Ten tweezers in a canvas pouch.',
+    excerpt:
+      'Ten stainless steel tweezers with a resistive ESD coating, tip covers and a canvas storage pouch. Two of the ten are curved tweezers the listing describes as suited to beauty use.',
+    bestFor: 'A shared bench, or anyone who wants every tip shape on hand.',
+    pros: [
+      'Ten pieces',
+      'Resistive ESD coating, per the listing',
+      'Tip cover on each pair',
+      'Canvas pouch keeps them together',
+    ],
+    cons: [
+      'Listing does not name the ten shapes',
+      'Two are described as beauty tweezers',
+      'No resistance figure for the coating',
+    ],
+    features: [
+      '10 stainless steel tweezers',
+      'Resistive ESD coating',
+      'Protective tip covers',
+      'Canvas storage pouch',
+    ],
+    verdict:
+      'Most people use two or three tweezers and ignore the rest of a big set. The case for ten is a bench that several people share, or a habit of bending tips. The listing describes a resistive ESD coating, hardened stainless steel and a cover for every tip. It does not list the ten shapes, and it says two of them are aimed at beauty use, so you are buying eight electronics tweezers and two extras. Check the photos for the shapes.',
+    roundupNote:
+      'Ten coated stainless tweezers with tip covers in a canvas pouch. More than one person needs, useful on a shared bench. The listing does not name the shapes, and two are beauty tweezers.',
+    inTheBox: ['10 tweezers with tip covers', 'Canvas storage pouch'],
+    firstSteps:
+      'Pick out the fine straight pair and the fine angled pair and keep those two on the bench. Leave the rest in the pouch as spares.',
+    alternatives: [
+      {
+        slug: 'ifixit-precision-tweezers-set',
+        why: 'Three named shapes with a lifetime warranty.',
+      },
+      {
+        slug: 'kaverme-precision-tweezers-3-pack',
+        why: 'The three basic shapes for less.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How many tweezers are in the XOOL set?',
+        answer: 'Ten, in a canvas storage pouch, per the listing.',
+      },
+      {
+        question: 'Which shapes are included?',
+        answer:
+          'The listing does not name them. It says two of the ten are curved tweezers suited to beauty use. Check the product photos.',
+      },
+      {
+        question: 'Are the XOOL tweezers anti-static?',
+        answer: 'The listing describes a resistive ESD coating on each tweezer and gives no resistance value.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/411Q77qalLL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-11',
+  },
 
   // ---- Complete kits (iron + consumables in one box) ----
   {

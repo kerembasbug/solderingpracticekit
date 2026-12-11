@@ -51,7 +51,7 @@ These aren't mandatory on day one, but each makes life easier:
 
 - **Helping hands / a third-hand tool or PCB vise** — holds work steady so both your hands are free.
 - **Flux** (paste or pen) — helps solder flow, essential for surface-mount and tricky joints.
-- **Flush cutters** — for trimming component leads.
+- **Flush cutters** — for trimming component leads. See our [flush cutters and tweezers list](/best-flush-cutters-and-tweezers).
 - **Solder sucker or desoldering braid** — for fixing mistakes (see [how to desolder](/guides/how-to-desolder)).
 - **Fume extractor or a small fan** — to pull flux smoke away from your face.
 - **A magnifier or USB microscope** — invaluable once you move to [surface-mount work](/guides/through-hole-vs-surface-mount-soldering); the [microscope and magnifier list](/best-soldering-microscopes-and-magnifiers) sorts them by part size.
