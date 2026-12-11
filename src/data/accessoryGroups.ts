@@ -32,7 +32,7 @@ export const ACCESSORY_GROUPS = [
     href: '/best-desoldering-tools',
     slugs: [
       'engineer-ss-03-solder-sucker',
-      'hakko-fr301-desoldering-tool',
+      'yihua-948d-i-desoldering-station',
       'viralloy-solder-sucker',
       'chemtronics-soder-wick-80-3-5',
       'towot-solder-wick-flux-kit',

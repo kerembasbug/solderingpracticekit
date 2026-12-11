@@ -6,7 +6,7 @@ import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
 import { getProducts } from '@/lib/products';
 import { breadcrumbSchema, itemListSchema, jsonLdGraph } from '@/lib/seo';
 
-const all = await getProducts();
+const all = (await getProducts()).filter((p) => !p.unlisted);
 const groups = [
   { key: 'practice', label: 'Practice & Skill Boards', href: '/best-soldering-practice-kits' },
   { key: 'project', label: 'Project Kits', href: '/best-soldering-project-kits' },

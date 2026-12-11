@@ -29,6 +29,8 @@ export interface Product {
   fullTitle: string;
   brand: string;
   category: ProductCategory;
+  /** Out of stock on Amazon: the review page stays, but the product is left out of category lists and quick picks. */
+  unlisted?: boolean;
 
   /** Editorial award badge, e.g. "Best Overall". */
   award?: string;

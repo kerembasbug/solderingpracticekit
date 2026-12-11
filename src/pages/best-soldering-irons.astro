@@ -25,7 +25,7 @@ const QUICK_PICKS: { slug: string; label: string }[] = [
   { slug: 'hakko-fx888dx-digital-soldering-station', label: 'Best pro-grade station' },
   { slug: 'fnirsi-hs-02a-soldering-iron', label: 'Best compact corded iron' },
   { slug: 'fnirsi-hs-03-cordless-soldering-iron', label: 'Best cordless iron' },
-  { slug: 'plusivo-60w-digital-soldering-iron-kit', label: 'Best budget starter kit' },
+  { slug: 'meakest-60w-soldering-iron-premium-kit', label: 'Best budget starter kit' },
 ];
 const quickPicks = QUICK_PICKS.map((q) => ({ ...q, product: tools.find((t) => t.slug === q.slug) })).filter(
   (q): q is typeof q & { product: NonNullable<typeof q.product> } => Boolean(q.product),

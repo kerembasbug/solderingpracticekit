@@ -65,17 +65,17 @@ export function sortByScore(list: Product[]): Product[] {
 }
 
 export async function getByCategory(category: ProductCategory): Promise<Product[]> {
-  return sortByScore((await getProducts()).filter((p) => p.category === category));
+  return sortByScore((await getProducts()).filter((p) => p.category === category && !p.unlisted));
 }
 
 export async function getFeatured(): Promise<Product[]> {
-  return (await getProducts()).filter((p) => p.featured);
+  return (await getProducts()).filter((p) => p.featured && !p.unlisted);
 }
 
 /** Featured kits (practice + project) for the practice-kit landing pages. */
 export async function getTopPicks(limit = 5): Promise<Product[]> {
   const kits = (await getProducts()).filter(
-    (p) => p.featured && (p.category === 'practice' || p.category === 'project'),
+    (p) => p.featured && !p.unlisted && (p.category === 'practice' || p.category === 'project'),
   );
   return sortByScore(kits).slice(0, limit);
 }

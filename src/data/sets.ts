@@ -15,7 +15,7 @@ export const SETS: ProductSet[] = [
     body: [
       'The most common beginner mistake is spending the whole budget on the iron and then having nothing to solder with. A station that bundles tips and helping hands solves half of that, but you still need thin rosin-core solder, flux for the stubborn joints, a way to undo mistakes, and glasses before the first spit of flux reaches your eye.',
       'We chose the YIHUA 926 III as the iron because it regulates temperature properly and arrives with most of the small accessories a beginner would otherwise forget. Pair it with the amomii Testudo practice kit so the first joints go onto a board that is designed to be forgiving — and that ends as three working gadgets rather than a bare test board.',
-      'If the budget is tighter, swap the station for the Plusivo 60W digital iron kit from our best soldering irons roundup and keep everything else; the consumables and safety gear are the same whatever iron you learn on.',
+      'If the budget is tighter, swap the station for the MEAKEST 60W kit, the budget pick in our best soldering irons roundup and keep everything else; the consumables and safety gear are the same whatever iron you learn on.',
     ],
     items: [
       { ref: 'yihua-926-iii-soldering-station', role: 'Iron', why: 'Regulated 60W station that bundles six tips, helping hands, a stand and tweezers, so the first shopping trip is also the last.' },
@@ -35,7 +35,7 @@ export const SETS: ProductSet[] = [
       },
       {
         question: 'Can I swap the station for a cheaper iron?',
-        answer: 'Yes. Any temperature-controlled iron works; the Plusivo 60W kit is the budget choice in our rankings. Avoid unregulated fixed-temperature irons, which overheat small joints and burn flux before it can do its job.',
+        answer: 'Yes. Any temperature-controlled iron works; the MEAKEST 60W kit is the budget choice in our rankings. Avoid unregulated fixed-temperature irons, which overheat small joints and burn flux before it can do its job.',
       },
       {
         question: 'Is 60/40 leaded solder safe for a beginner?',
@@ -53,12 +53,12 @@ export const SETS: ProductSet[] = [
       'Built for a supervised first session with a younger child: a project with only a handful of joints that works at the end, an iron that will not run hotter than it needs to, and the three things that make parents comfortable — glasses, a heat-proof mat and a fume extractor.',
     body: [
       'With children the goal of the first session is a working result inside half an hour. The Jitterbug has very few joints and ends as a vibrating bug they can play with immediately, which is far more motivating than a bare practice board. Our Jitterbug vs robot car comparison explains why we pick it over longer builds for a first go.',
-      'The iron matters more here than for adults. A temperature-controlled iron with a proper stand keeps the tip at a sensible heat and gives the hot end somewhere safe to live between joints. The Plusivo 60W kit is inexpensive, digital and includes a stand and spare tips.',
+      'The iron matters more here than for adults. A temperature-controlled iron with a proper stand keeps the tip at a sensible heat and gives the hot end somewhere safe to live between joints. The YIHUA 926 III station sets its temperature on a digital display and keeps the hot iron in a proper holder between joints.',
       'Fume extraction is optional for an adult in a ventilated room; for a child leaning close over the board it is worth having. The KOTTO extractor is small and quiet enough to sit right beside the work.',
     ],
     items: [
       { ref: 'learn-to-solder-jitterbug-kit', role: 'First project', why: 'A handful of large joints and a wiggling bug at the end — finishable in one short sitting.' },
-      { ref: 'plusivo-60w-digital-soldering-iron-kit', role: 'Iron', why: 'Temperature-controlled with a readable display, a stable stand and spare tips, at a price that suits a first try.' },
+      { ref: 'yihua-926-iii-soldering-station', role: 'Iron', why: 'Temperature-controlled with a digital display, a holder for the hot iron and spare tips, at a price that suits a first try.' },
       { ref: 'hgmzzq-60-40-rosin-core-solder', role: 'Solder', why: 'Thin wire that flows easily so small hands do not have to hold the iron on for long. Wash hands afterwards.' },
       { ref: 'nocry-anti-fog-safety-glasses', role: 'Safety glasses', why: 'Adjustable temples let them fit a smaller face; the anti-fog coating means they stay on.' },
       { ref: 'pafowo-silicone-soldering-mat', role: 'Work mat', why: 'A heat-proof surface the hot iron can touch without damage, with trays for the tiny parts.' },
@@ -132,7 +132,7 @@ export const SETS: ProductSet[] = [
       { ref: 'stickvise-pcb-vise', role: 'Board holder', why: 'Holds the board flat and still so both hands are free for tweezers and iron.' },
       { ref: 'towot-solder-wick-flux-kit', role: 'Wick', why: 'The only sensible way to clear a bridge between fine-pitch legs.' },
       { ref: 'gikfun-smd-smt-welding-practice-board-ek7028', role: 'Practice board', why: 'Graded footprints from easy to tiny — learn where your limit is before it matters.' },
-      { ref: 'mg-chemicals-824-isopropyl-alcohol', role: 'Cleaner', why: 'Electronics-grade IPA that removes flux residue without leaving a film.' },
+      { ref: 'maxtite-99-isopropyl-alcohol', role: 'Cleaner', why: 'Electronics-grade IPA that removes flux residue without leaving a film.' },
       { ref: 'kaisiking-helping-hands-magnifier', role: 'Magnifier', why: 'Lit magnification for inspecting joints that are hard to judge with the naked eye.' },
     ],
     faqs: [
@@ -199,7 +199,7 @@ export const SETS: ProductSet[] = [
       { ref: 'xool-esd-precision-tweezers-set', role: 'Tweezers', why: 'Anti-static tips so the tool holding the part cannot deliver a charge to it.' },
       { ref: 'astroai-am33d-digital-multimeter', role: 'Multimeter', why: 'Verifies the strap actually reaches ground — about 1 MΩ through the safety resistor.' },
       { ref: 'kester-951-no-clean-flux-pen', role: 'Flux', why: 'No-clean flux for the fine-pitch joints repair work involves.' },
-      { ref: 'mg-chemicals-824-isopropyl-alcohol', role: 'Cleaner', why: 'Removes flux residue from a repaired board so it does not attract dirt.' },
+      { ref: 'maxtite-99-isopropyl-alcohol', role: 'Cleaner', why: 'Removes flux residue from a repaired board so it does not attract dirt.' },
     ],
     faqs: [
       {
@@ -298,7 +298,7 @@ export const SETS: ProductSet[] = [
       { ref: 'towot-solder-wick-flux-kit', role: 'Wick + flux', why: 'Lifts the last film of solder so the lead comes free without prying at the pad.' },
       { ref: 'kester-951-no-clean-flux-pen', role: 'Flux', why: 'Revives old, flux-starved solder so it flows again.' },
       { ref: 'hakko-599b-brass-tip-cleaner', role: 'Tip cleaner', why: 'A clean tip transfers heat; a dirty one makes every removal slow.' },
-      { ref: 'mg-chemicals-824-isopropyl-alcohol', role: 'Cleaner', why: 'Removes the sticky residue wick and flux leave behind.' },
+      { ref: 'maxtite-99-isopropyl-alcohol', role: 'Cleaner', why: 'Removes the sticky residue wick and flux leave behind.' },
       { ref: 'kaisiking-helping-hands-magnifier', role: 'Third hand', why: 'Holds the board while one hand works the iron and the other the sucker.' },
     ],
     faqs: [

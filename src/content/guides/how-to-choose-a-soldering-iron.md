@@ -76,7 +76,7 @@ Changing to a bigger tip usually fixes a slow joint better than raising the temp
 
 | Budget | What you get | Examples we rank |
 | --- | --- | --- |
-| **$ — starter** | Adjustable or digital pen iron with basic accessories | [Plusivo 60W kit](/reviews/plusivo-60w-digital-soldering-iron-kit), [Q-MING 60W kit](/reviews/q-ming-60w-soldering-iron-kit) |
+| **$ — starter** | Adjustable or digital pen iron with basic accessories | [MEAKEST 60W kit](/reviews/meakest-60w-soldering-iron-premium-kit), [Q-MING 60W kit](/reviews/q-ming-60w-soldering-iron-kit) |
 | **$ — value station** | Digital station with helping hands and consumables | [Crtsweker 100W](/reviews/crtsweker-100w-digital-soldering-station-kit) |
 | **$$ — best for most** | Regulated station or smart pen, good tips | [YIHUA 926 III](/reviews/yihua-926-iii-soldering-station), [FNIRSI HS-02A](/reviews/fnirsi-hs-02a-soldering-iron) |
 | **$$ — portable** | Cordless or USB-C iron | [FNIRSI HS-03](/reviews/fnirsi-hs-03-cordless-soldering-iron), [Pinecil](/reviews/pinecil-smart-mini-portable-soldering-iron) |

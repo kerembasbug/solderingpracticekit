@@ -907,8 +907,8 @@ export const PRODUCTS: Product[] = [
         why: 'Similar price with solder, flux paste and a pump included, so there is less left to buy.',
       },
       {
-        slug: 'plusivo-60w-digital-soldering-iron-kit',
-        why: 'A digital display for a little more, which makes temperature something you set rather than estimate.',
+        slug: 'yihua-926-iii-soldering-station',
+        why: 'A station with a digital display and a proper stand for a little more, so temperature is something you set rather than estimate.',
       },
     ],
     faqs: [
@@ -3285,8 +3285,8 @@ export const PRODUCTS: Product[] = [
       'Let it heat for the full 3–5 minutes. Charge the pump, place the nozzle over the lead so it sits flat on the pad, wait for the solder to melt, wiggle the lead gently, then release the pump. Push the cleaning pin through the nozzle every few joints, and empty the collection tube once the tool has cooled.',
     alternatives: [
       {
-        slug: 'hakko-fr301-desoldering-tool',
-        why: 'Adjustable temperature and a powered vacuum, for regular repair work.',
+        slug: 'yihua-948d-i-desoldering-station',
+        why: 'Adjustable temperature, three presets and a vacuum pump in the base, for regular repair work.',
       },
       {
         slug: 'engineer-ss-03-solder-sucker',
@@ -3322,6 +3322,7 @@ export const PRODUCTS: Product[] = [
     fullTitle: 'Hakko FR301-03/P Portable Desoldering Tool with Precise Temperature Control °F /°C',
     brand: 'Hakko',
     category: 'accessory',
+    unlisted: true,
     award: 'Best Desoldering Gun',
     rank: 69,
     ourScore: 8.9,
@@ -3356,6 +3357,10 @@ export const PRODUCTS: Product[] = [
       'Choose a nozzle a little wider than the lead, set the temperature, and let the tool reach it. Seat the nozzle over the lead, wait until you can move the lead freely, then pull the trigger while circling the nozzle slightly. Empty the chamber and clear the nozzle regularly; a clogged nozzle is the usual reason suction drops.',
     alternatives: [
       {
+        slug: 'yihua-948d-i-desoldering-station',
+        why: 'The same heat-and-vacuum idea as a station with a pump in the base, if this gun is hard to find.',
+      },
+      {
         slug: 'yihua-929d-v-desoldering-iron',
         why: 'A heated hand-pumped tool at a fraction of the cost, for occasional many-pin parts.',
       },
@@ -3385,6 +3390,90 @@ export const PRODUCTS: Product[] = [
     imageWidth: 500,
     imageHeight: 375,
     updatedAt: '2026-12-08',
+  },
+  {
+    asin: 'B0F8Q49WPJ',
+    slug: 'yihua-948d-i-desoldering-station',
+    title: 'YIHUA 948D-I Desoldering Station',
+    fullTitle:
+      'YIHUA 948D-I Desoldering Station 110W High Performance ESD-Safe with Temperature Control 716-896°F Adjustable, 3 Pre-set Channels, °C/°F Conversion, Auto Stand-by, Sleep Mode',
+    brand: 'YIHUA',
+    category: 'accessory',
+    award: 'Best Desoldering Station',
+    rank: 115,
+    ourScore: 8.7,
+    priceTier: '$$$',
+    featured: false,
+    tagline: 'A vacuum desoldering gun on its own base, for people who desolder every week.',
+    excerpt:
+      'A 110W desoldering station: a heated gun with a vacuum pump in the base. Seat the nozzle over a lead, pull the trigger, and the molten solder is drawn into a chamber in the gun.',
+    bestFor: 'Frequent through-hole repair: recapping, keyboard switches, headers and connectors.',
+    pros: [
+      'One-handed: heat and suction in the same gun',
+      'Adjustable 380–480°C (716–896°F) with 3 preset channels',
+      'Four nozzle sizes, 0.8 to 2.0 mm',
+      'Sleep and auto standby when the gun is idle',
+      'Listed as ESD-safe',
+    ],
+    cons: [
+      'Costs many times what a hand pump does',
+      'Through-hole only; not for surface-mount parts',
+      'Filters and the solder chamber need regular cleaning',
+    ],
+    features: [
+      '110 W, 110–127 V US plug',
+      'PID temperature control, °C/°F',
+      '3 preset channels, tiltable display',
+      'Solder chamber with replaceable filters',
+    ],
+    verdict:
+      'A desoldering station turns many-pin removals from a two-handed job into point, wait, pull the trigger. The 948D-I puts the vacuum pump in the base and the heater in the gun, holds its temperature under PID control, and ships with four nozzle sizes plus spare filters. If you recap boards, swap keyboard switches or salvage parts most weeks, it earns its price. For an occasional wrong joint, a hand pump and braid are still the better buy.',
+    roundupNote:
+      'For regular through-hole repair. Heat and vacuum in one gun, a pump in the base, and three temperature presets. Overkill for the odd mistake, a relief for recapping.',
+    inTheBox: [
+      'Desoldering station with gun (1.0 mm nozzle fitted)',
+      'Three extra nozzles: 0.8, 1.2 and 2.0 mm',
+      'Spare filters, filter springs and cleaning pins',
+      'Solder chamber, gun holder and heat-resistant pad',
+    ],
+    firstSteps:
+      'Choose a nozzle a little wider than the lead and set a preset near the low end of the range. Seat the nozzle over the lead, wait until the solder is fully molten and the lead moves freely, then pull the trigger while circling the nozzle slightly. Empty the chamber and check the filters before they clog.',
+    alternatives: [
+      {
+        slug: 'yihua-929d-v-desoldering-iron',
+        why: 'A heated hand-pumped tool at a fraction of the cost, for occasional many-pin parts.',
+      },
+      {
+        slug: 'engineer-ss-03-solder-sucker',
+        why: 'A hand pump, if you desolder a few joints a month.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Is a desoldering station worth it for a hobbyist?',
+        answer:
+          'Only if you desolder a lot: recapping old equipment, swapping keyboard switches or connectors, salvaging parts. For fixing the occasional wrong joint, a hand pump and braid are enough.',
+      },
+      {
+        question: 'What temperature does the YIHUA 948D-I reach?',
+        answer:
+          'The listing gives an adjustable range of 716–896°F (380–480°C), with three channels you can save your usual settings to.',
+      },
+      {
+        question: 'Which nozzle size should I use?',
+        answer:
+          'One slightly wider than the lead. The 1.0 mm nozzle fitted at the factory suits ordinary resistor and IC legs; the 1.2 and 2.0 mm nozzles are for thicker header, connector and switch pins.',
+      },
+      {
+        question: 'Can it remove surface-mount parts?',
+        answer:
+          'No. It is made for through-hole joints. Surface-mount parts are removed with hot air, or with braid and an iron for small ones.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51neGZq9kBL._SL500_.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-11',
   },
   {
     asin: 'B0B4CB151F',
@@ -6705,6 +6794,7 @@ export const PRODUCTS: Product[] = [
       'Soldering Iron Kit, 60W LED Display Digital Solder Pen, 5 Replaceable Tips, 21-in-1 Fast Heating with Solder Wire, Stand, Desoldering Pump, for Electronics Repair Hobby DIY 120V US Plug from Plusivo',
     brand: 'Plusivo',
     category: 'tool',
+    unlisted: true,
     award: 'Best Complete Starter Kit',
     rank: 33,
     ourScore: 8.7,
@@ -6821,8 +6911,8 @@ export const PRODUCTS: Product[] = [
       'Set the magnifier and arms up before your first joint and adjust them to your seated eye level — a magnifier at the wrong height gets ignored. Run the iron at a moderate temperature and let the 100W element handle recovery. Keep the board clamped rather than held; the whole point of the included arms is to free both hands.',
     alternatives: [
       {
-        slug: 'plusivo-60w-digital-soldering-iron-kit',
-        why: 'A tidier consumables bundle if you already own a magnifier or helping hands.',
+        slug: 'meakest-60w-soldering-iron-premium-kit',
+        why: 'A smaller bundle with solder, flux paste and a pump, if you already own a magnifier or helping hands.',
       },
       {
         slug: 'crtsweker-100w-digital-soldering-station-kit',
@@ -6898,8 +6988,8 @@ export const PRODUCTS: Product[] = [
       'Dial control means no readout, so calibrate by result rather than number: find the setting where solder flows in two or three seconds and mark it. Use the included flux sparingly on stubborn joints, and clean the tip often — budget irons oxidise faster, and a black tip is the most common reason a cheap iron feels dead.',
     alternatives: [
       {
-        slug: 'plusivo-60w-digital-soldering-iron-kit',
-        why: 'A digital readout instead of a dial, which makes temperature repeatable rather than guesswork.',
+        slug: 'q-ming-60w-soldering-iron-kit',
+        why: 'A similar adjustable iron with five interchangeable tips, if you already have solder and flux.',
       },
       {
         slug: 'yihua-926-iii-soldering-station',
@@ -7364,8 +7454,8 @@ export const PRODUCTS: Product[] = [
         why: 'A better-known brand with a similar bundle, if you would rather buy the established name.',
       },
       {
-        slug: 'plusivo-60w-digital-soldering-iron-kit',
-        why: 'Cheaper still and pen-style rather than a station, for a smaller desk or a tighter budget.',
+        slug: 'meakest-60w-soldering-iron-premium-kit',
+        why: 'Cheaper still and pen-style rather than a station, with solder and flux paste in the box.',
       },
     ],
     faqs: [
