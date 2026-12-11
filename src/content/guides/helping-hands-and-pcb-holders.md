@@ -8,14 +8,15 @@ takeaways:
   - 'Sleeve metal clips with heat-shrink or silicone so they do not mark boards.'
   - 'A low-profile vise that holds a board flat is the right tool for SMD parts.'
 pubDate: 2026-06-23
-updatedDate: 2026-10-20
+updatedDate: 2026-12-11
 category: 'Buying Guide'
 heroImage: '/images/guides/helping-hands-and-pcb-holders.jpg'
-set: 'smd-rework-bench'
+relatedList: 'holders'
+boxTitle: 'Holders from this guide'
 relatedProducts:
   - kaisiking-helping-hands-magnifier
-  - banria-color-recognition-soldering-kit
-  - fnirsi-hs-02a-soldering-iron
+  - noah-rotating-pcb-holder
+  - stickvise-pcb-vise
 faqs:
   - question: 'What is a helping hands tool?'
     answer: 'A helping hands (or "third hand") is a weighted base with flexible, clipped arms that hold a circuit board, wires or components steady while you solder. Many include a magnifying glass. It frees both your hands for the iron and the solder.'

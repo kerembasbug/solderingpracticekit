@@ -9,12 +9,14 @@ takeaways:
   - 'Tin the tip before switching off — a bare tip oxidizes while it cools.'
   - 'Run the lowest temperature that makes solder flow in 2–3 seconds; heat is what kills tips.'
 pubDate: 2026-03-18
-updatedDate: 2026-10-20
+updatedDate: 2026-12-11
 category: 'Maintenance'
+relatedList: 'tip-care'
+boxTitle: 'Tip care tools from this guide'
 relatedProducts:
-  - yihua-926-iii-soldering-station
-  - hakko-fx888dx-digital-soldering-station
-  - fnirsi-hs-02a-soldering-iron
+  - hakko-599b-02-tip-cleaner
+  - thermaltronics-tmt-tc-2-tip-tinner
+  - yihua-d-2-soldering-iron-holder
 faqs:
   - question: 'Why is my soldering iron tip black and not melting solder?'
     answer: 'A black, dull tip is oxidized — the oxide layer blocks heat transfer so solder will not melt or stick. Clean it on brass wool, and if that fails use a tip tinner/activator or a gentle re-tinning routine to restore a shiny, solderable surface.'

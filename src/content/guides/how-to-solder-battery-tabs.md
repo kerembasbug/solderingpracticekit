@@ -12,6 +12,7 @@ updatedDate: 2026-10-20
 category: 'Technique'
 heroImage: '/images/guides/how-to-solder-battery-tabs.svg'
 set: 'battery-pack-tabbing-kit'
+relatedList: 'flux'
 relatedProducts:
   - fnirsi-hs-02a-soldering-iron
   - hgmzzq-60-40-rosin-core-solder

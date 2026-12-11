@@ -8,13 +8,15 @@ takeaways:
   - 'Flux core type matters more than brand: rosin or no-clean for boards.'
   - 'A 100 g spool lasts a hobbyist a long time; store it dry and wash hands after leaded solder.'
 pubDate: 2026-06-23
-updatedDate: 2026-10-20
+updatedDate: 2026-12-11
 category: 'Materials'
 heroImage: '/images/guides/solder-wire-types-and-gauge.svg'
+relatedList: 'solder-wire'
+boxTitle: 'Solder wire from this guide'
 relatedProducts:
-  - hgmzzq-60-40-rosin-core-solder
-  - towot-solder-wick-flux-kit
-  - amomii-testudo-soldering-practice-kit
+  - maiyum-63-37-rosin-core-solder-wire
+  - towot-63-37-fine-solder-wire-0-3mm
+  - mg-chemicals-4900-sac305-solder-wire
 faqs:
   - question: 'What diameter solder should a beginner use?'
     answer: 'For general through-hole electronics, 0.8 mm (0.031") is the most versatile choice. Drop to 0.5–0.6 mm for fine or surface-mount work, and step up to 1.0 mm or more only for large joints like speaker terminals or thick wires.'

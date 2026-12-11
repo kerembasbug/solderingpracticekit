@@ -9,9 +9,10 @@ takeaways:
   - 'Get a practice kit with the iron so you have something to learn on from day one.'
   - 'Skip hot air, soldering guns and big accessory bundles until you need them.'
 pubDate: 2026-03-24
-updatedDate: 2026-10-20
+updatedDate: 2026-12-11
 category: 'Getting Started'
 set: 'beginner-soldering-bench'
+relatedList: 'essentials'
 relatedProducts:
   - yihua-926-iii-soldering-station
   - amomii-testudo-soldering-practice-kit
@@ -39,8 +40,8 @@ You don't need a professional bench to start soldering, but a few key tools make
 These you genuinely need:
 
 - **A temperature-controlled soldering iron or station.** This is the most important purchase. Stable, adjustable heat makes clean joints far easier. The [YIHUA 926 III station](/reviews/yihua-926-iii-soldering-station) is our top pick because it bundles tips and accessories; for portability, a cordless iron like the [Fanttik T1 Max](/reviews/fanttik-t1-max-cordless-soldering-iron) is excellent. Want the iron, solder and basic tools in one purchase? See our [complete soldering kits for beginners](/best-complete-soldering-kits).
-- **Thin rosin-core solder** (0.6–0.8 mm). Rosin-core means flux is built in. See our [lead-free vs leaded guide](/guides/lead-free-vs-leaded-solder) to choose.
-- **A soldering iron stand.** Never rest a hot iron on the bench. Most stations include one.
+- **Thin rosin-core solder** (0.6–0.8 mm). Rosin-core means flux is built in. Our [solder wire list](/best-solder-wire-for-electronics) sorts spools by job. See our [lead-free vs leaded guide](/guides/lead-free-vs-leaded-solder) to choose.
+- **A soldering iron stand.** Never rest a hot iron on the bench. Most stations include one; standalone stands are in our [tips, stands and tip cleaners list](/best-soldering-iron-tips-and-tip-cleaners).
 - **Brass-wool tip cleaner.** Better than a wet sponge — see [tip care](/guides/how-to-clean-and-tin-a-soldering-iron-tip).
 - **Safety glasses.** Solder and flux can spit.
 - **Something to practice on.** A [practice kit](/best-soldering-practice-kits) gives you a safe, rewarding first build instead of risking a real board.
@@ -49,11 +50,11 @@ These you genuinely need:
 
 These aren't mandatory on day one, but each makes life easier:
 
-- **Helping hands / a third-hand tool or PCB vise** — holds work steady so both your hands are free.
+- **Helping hands / a third-hand tool or PCB vise** — holds work steady so both your hands are free. See the [helping hands list](/best-helping-hands-for-soldering).
 - **Flux** (paste or pen) — helps solder flow, essential for surface-mount and tricky joints.
 - **Flush cutters** — for trimming component leads. See our [flush cutters and tweezers list](/best-flush-cutters-and-tweezers).
-- **Solder sucker or desoldering braid** — for fixing mistakes (see [how to desolder](/guides/how-to-desolder)).
-- **Fume extractor or a small fan** — to pull flux smoke away from your face.
+- **Solder sucker or desoldering braid** — for fixing mistakes (see [how to desolder](/guides/how-to-desolder) and the [desoldering tools list](/best-desoldering-tools)).
+- **Fume extractor or a small fan** — to pull flux smoke away from your face. Compare them in the [fume extractor list](/best-solder-fume-extractors).
 - **A magnifier or USB microscope** — invaluable once you move to [surface-mount work](/guides/through-hole-vs-surface-mount-soldering); the [microscope and magnifier list](/best-soldering-microscopes-and-magnifiers) sorts them by part size.
 - **Isopropyl alcohol + brush** — to clean flux residue off finished boards.
 

@@ -19,6 +19,10 @@ const guides = defineCollection({
       .array(z.object({ question: z.string(), answer: z.string() }))
       .default([]),
     heroImage: z.string().optional(),
+    /** Optional buying-list key (src/data/guideLists.ts) linked under the product box. */
+    relatedList: z.string().optional(),
+    /** Heading of the product box when the default ("Tools from this guide") does not fit. */
+    boxTitle: z.string().optional(),
     /** Optional shopping set id (src/data/sets.ts) rendered after the article. */
     set: z.string().optional(),
     /** 2–3 sentence direct answer shown above the article and emitted as the Article abstract. */

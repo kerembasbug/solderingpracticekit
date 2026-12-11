@@ -9,6 +9,7 @@ takeaways:
   - 'Use one power port at a time. Never the barrel jack and USB-C together.'
 pubDate: 2026-12-04
 category: 'Tools'
+relatedList: 'tip-care'
 relatedProducts:
   - pinecil-smart-mini-portable-soldering-iron
   - hgmzzq-60-40-rosin-core-solder

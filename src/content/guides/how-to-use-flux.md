@@ -8,14 +8,15 @@ takeaways:
   - 'Pens are tidiest for boards, paste or gel for SMD and larger joints.'
   - 'If solder balls up or will not flow, the answer is almost always flux.'
 pubDate: 2026-06-23
-updatedDate: 2026-10-20
+updatedDate: 2026-12-11
 category: 'Materials'
 heroImage: '/images/guides/how-to-use-flux.jpg'
-set: 'desoldering-kit'
+relatedList: 'flux'
+boxTitle: 'Flux in the three forms covered here'
 relatedProducts:
-  - towot-solder-wick-flux-kit
-  - hgmzzq-60-40-rosin-core-solder
-  - fnirsi-hs-02a-soldering-iron
+  - sra-135-rosin-paste-flux
+  - mg-chemicals-835-rosin-flux-pen
+  - quimtech-rma-liquid-flux
 faqs:
   - question: 'Do I need flux if my solder already has a rosin core?'
     answer: 'For fresh, clean joints the flux in rosin-core solder is usually enough. You add extra flux when boards or component legs are oxidised, when you are reworking or desoldering, and for surface-mount work where you need more flux than the wire carries.'

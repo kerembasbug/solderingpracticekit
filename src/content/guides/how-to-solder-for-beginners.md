@@ -9,10 +9,11 @@ takeaways:
   - 'A good joint is shiny, concave and wets both pad and lead; a dull blob is cold.'
   - 'Practise on a kit designed for it before touching a real board.'
 pubDate: 2026-02-01
-updatedDate: 2026-10-20
+updatedDate: 2026-12-11
 category: 'Beginner Guide'
 featured: true
 set: 'beginner-soldering-bench'
+relatedList: 'solder-wire'
 relatedProducts:
   - amomii-testudo-soldering-practice-kit
   - elenco-practical-soldering-project-kit
@@ -50,7 +51,7 @@ Starting with nothing? A [complete kit with the iron included](/best-complete-so
 
 ## Step 1: Set up and stay safe
 
-Work in a ventilated space on a heat-resistant surface, ideally with a small [fume extractor](/guides/soldering-fume-safety) or an open window — the smoke is flux vapour and should not be breathed. Put the iron in its stand, never on the bench. Tie back long hair, wear safety glasses, and assume the tip is always hot: it runs above 300°C. With leaded solder, wash your hands afterwards and do not eat at the bench.
+Work in a ventilated space on a heat-resistant surface, ideally with a small [fume extractor](/guides/soldering-fume-safety) or an open window — the smoke is flux vapour and should not be breathed. Put the iron in its [stand](/best-soldering-iron-tips-and-tip-cleaners), never on the bench. Tie back long hair, wear safety glasses, and assume the tip is always hot: it runs above 300°C. With leaded solder, wash your hands afterwards and do not eat at the bench.
 
 ## Step 2: Tin the tip
 
@@ -80,7 +81,7 @@ A good joint is shiny and shaped like a small cone with concave sides, hugging t
 
 ## Step 5: Trim, inspect and test
 
-Snip the excess leg length just above the joint with flush cutters, pointing the offcut away from your face. Inspect under good light or a magnifier. Before powering a finished kit, a [multimeter](/best-multimeters-for-electronics) on continuity is the quickest way to find a joint that looks fine but does not connect, or a bridge between two pins.
+Snip the excess leg length just above the joint with [flush cutters](/best-flush-cutters-and-tweezers), pointing the offcut away from your face. Inspect under good light or a magnifier. Before powering a finished kit, a [multimeter](/best-multimeters-for-electronics) on continuity is the quickest way to find a joint that looks fine but does not connect, or a bridge between two pins.
 
 ## Soldering wires
 

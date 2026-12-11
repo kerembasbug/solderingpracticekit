@@ -11,6 +11,7 @@ pubDate: 2026-06-23
 updatedDate: 2026-10-20
 category: 'Getting Started'
 heroImage: '/images/guides/how-to-read-a-schematic.jpg'
+boxTitle: 'Kits to practice on'
 relatedProducts:
   - amomii-testudo-soldering-practice-kit
   - banria-color-recognition-soldering-kit

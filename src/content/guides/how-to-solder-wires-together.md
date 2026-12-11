@@ -12,6 +12,7 @@ updatedDate: 2026-10-20
 category: 'Technique'
 heroImage: '/images/guides/how-to-solder-wires-together.svg'
 set: 'wire-splicing-kit'
+relatedList: 'wire-strippers'
 relatedProducts:
   - kaisiking-helping-hands-magnifier
   - hgmzzq-60-40-rosin-core-solder

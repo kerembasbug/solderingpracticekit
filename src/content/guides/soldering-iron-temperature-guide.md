@@ -9,13 +9,14 @@ takeaways:
   - 'Use the lowest temperature that makes solder flow in 2–3 seconds.'
   - 'Basic 25–60W irons without control run hot — over 400°C — which is why joints suffer.'
 pubDate: 2026-03-30
-updatedDate: 2026-10-20
+updatedDate: 2026-12-11
 category: 'Technique'
+relatedList: 'stations'
+boxTitle: 'Irons with temperature control'
 relatedProducts:
-  - plusivo-60w-digital-soldering-iron-kit
   - yihua-926-iii-soldering-station
   - hakko-fx888dx-digital-soldering-station
-  - gikfun-smd-smt-welding-practice-board-ek7028
+  - weller-we1010na-soldering-station
 faqs:
   - question: 'What temperature should I set my soldering iron to?'
     answer: 'For most electronics with leaded solder, 315–340°C (600–650°F) is ideal. For lead-free, set 350–370°C (660–700°F). Use the lowest temperature that lets you complete a joint in 2–3 seconds.'
@@ -114,7 +115,7 @@ A dull, grainy joint can also be a cold joint caused by movement while it cooled
 Two joints can need different settings:
 
 - **Bigger thermal mass** (thick wire, ground planes, large pads) pulls heat away, so it needs more — raise the temperature or use a broader tip.
-- **Tip size and shape matter.** A larger chisel tip delivers far more heat than a fine conical tip at the same setting, so switching tips often beats turning up the dial.
+- **Tip size and shape matter.** A larger chisel tip delivers far more heat than a fine conical tip at the same setting, so switching tips often beats turning up the dial. Replacement tips are sold by series; our [tips list](/best-soldering-iron-tips-and-tip-cleaners) shows which series fits which iron.
 - **A clean, tinned tip** transfers heat far better than a dirty one, so tip condition matters as much as the dial.
 - **Fresh flux** lets solder flow at a lower temperature; adding a little makes almost every stubborn joint easier.
 

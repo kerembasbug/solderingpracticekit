@@ -8,10 +8,11 @@ takeaways:
   - 'Cause: too little heat, a dirty tip, moving the joint while it cools, or no flux.'
   - 'Cracked joints on old boards are usually cold flow (creep) from thermal cycling, not a bad original joint.'
 pubDate: 2026-06-23
-updatedDate: 2026-10-20
+updatedDate: 2026-12-11
 category: 'Troubleshooting'
 heroImage: '/images/guides/how-to-fix-a-cold-solder-joint.jpg'
 set: 'desoldering-kit'
+relatedList: 'flux'
 relatedProducts:
   - viralloy-solder-sucker
   - towot-solder-wick-flux-kit
@@ -63,7 +64,7 @@ Most cold joints reflow in seconds:
 3. **Wait for the solder to melt and flow** into a smooth, shiny fillet. Add a touch of fresh solder if there is not enough.
 4. **Remove the iron and hold still** until the joint solidifies — no blowing on it, no moving the board.
 
-If there is **too much solder**, or it is badly oxidised, remove the old solder first with [a solder sucker](/reviews/viralloy-solder-sucker) or [desoldering wick](/reviews/towot-solder-wick-flux-kit), then make a fresh joint.
+If there is **too much solder**, or it is badly oxidised, remove the old solder first with [a solder sucker](/reviews/viralloy-solder-sucker) or [desoldering wick](/reviews/towot-solder-wick-flux-kit), then make a fresh joint. More options for both are in our [desoldering tools list](/best-desoldering-tools).
 
 ## Cold joint vs good joint at a glance
 

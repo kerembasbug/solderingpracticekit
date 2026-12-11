@@ -8,10 +8,11 @@ takeaways:
   - 'Keep the nozzle moving and lift the part straight up only when all the solder is molten.'
   - 'A combined iron + hot air station is the space-saving choice for a hobby bench.'
 pubDate: 2026-06-23
-updatedDate: 2026-10-20
+updatedDate: 2026-12-11
 category: 'Technique'
 heroImage: '/images/guides/smd-rework-hot-air-and-reflow.jpg'
 set: 'smd-rework-bench'
+relatedList: 'magnifiers'
 relatedProducts:
   - towot-solder-wick-flux-kit
   - banria-color-recognition-soldering-kit
@@ -46,7 +47,7 @@ The technique that makes SMD click for most people:
 
 1. **Add flux** to the pads — surface-mount work needs far more flux than solder wire carries.
 2. **Tin one pad** with a little solder.
-3. **Tack one corner** — hold the part in place with tweezers and reflow that one tinned pad to anchor it.
+3. **Tack one corner** — hold the part in place with [tweezers](/best-flush-cutters-and-tweezers) and reflow that one tinned pad to anchor it.
 4. **Solder the remaining pins.** Drag-soldering or one pin at a time both work; flux keeps it flowing.
 5. **Wick away any bridges.** If two pins join, lay desoldering braid over them and lift the excess.
 

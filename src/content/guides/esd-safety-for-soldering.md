@@ -12,6 +12,7 @@ updatedDate: 2026-10-20
 category: 'Safety'
 heroImage: '/images/guides/esd-safety-for-soldering.jpg'
 set: 'esd-safe-electronics-bench'
+relatedList: 'mats-esd'
 relatedProducts:
   - banria-color-recognition-soldering-kit
   - fnirsi-hs-03-cordless-soldering-iron

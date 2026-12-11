@@ -8,11 +8,14 @@ takeaways:
   - 'Lift braid and iron together, or the braid solders itself to the pad.'
   - 'A used section will not absorb more solder. Cut it off.'
 pubDate: 2026-12-04
+updatedDate: 2026-12-11
 category: 'Technique'
+relatedList: 'desoldering'
+boxTitle: 'Desoldering tools from this guide'
 relatedProducts:
+  - chemtronics-soder-wick-80-3-5
   - towot-solder-wick-flux-kit
-  - viralloy-solder-sucker
-  - yihua-926-iii-soldering-station
+  - engineer-ss-03-solder-sucker
 faqs:
   - question: 'What is solder wick used for?'
     answer: 'Removing unwanted solder. The common jobs are clearing a solder bridge between two pins, taking excess solder off a joint, cleaning pads flat after a component has been removed, and lifting the last film of solder that a solder sucker leaves behind.'

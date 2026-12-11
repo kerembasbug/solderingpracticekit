@@ -8,10 +8,11 @@ takeaways:
   - 'Pre-tin both sides; the final joint should take 2–3 seconds.'
   - 'First power-up through a smoke stopper or current-limited supply, never straight from a full LiPo.'
 pubDate: 2026-06-23
-updatedDate: 2026-10-20
+updatedDate: 2026-12-11
 category: 'Technique'
 heroImage: '/images/guides/soldering-for-rc-and-drones.jpg'
 set: 'rc-drone-soldering-kit'
+relatedList: 'wire-strippers'
 relatedProducts:
   - fnirsi-hs-02a-soldering-iron
   - towot-solder-wick-flux-kit
@@ -41,7 +42,7 @@ Three things set RC apart from general electronics:
 
 ## The right iron for the job
 
-This is one area where a budget iron will hold you back. You want a **60–100W iron or station** with good thermal recovery and a **chisel/bevel tip** that delivers heat to big joints. A capable iron like the [FNIRSI HS-02A](/reviews/fnirsi-hs-02a-soldering-iron) makes XT60s and battery leads easy; a low-power pencil iron turns them into a frustrating, cold-joint-prone fight. Add [flux](/reviews/towot-solder-wick-flux-kit) and [helping hands](/reviews/kaisiking-helping-hands-magnifier) and you are set.
+This is one area where a budget iron will hold you back. You want a **60–100W iron or station** with good thermal recovery and a **chisel/bevel tip** that delivers heat to big joints. A capable iron like the [FNIRSI HS-02A](/reviews/fnirsi-hs-02a-soldering-iron) makes XT60s and battery leads easy; a low-power pencil iron turns them into a frustrating, cold-joint-prone fight. Add [flux](/reviews/towot-solder-wick-flux-kit) and [helping hands](/reviews/kaisiking-helping-hands-magnifier) and you are set. Thick silicone battery leads also need a stripper that opens to 10–12 AWG; the [wire stripper list](/best-wire-strippers-for-electronics) gives each tool's range.
 
 ## Tinning is everything
 

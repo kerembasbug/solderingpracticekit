@@ -8,13 +8,15 @@ takeaways:
   - 'A carbon-filter desk extractor is enough for hobby use; a window fan works too.'
   - 'Children and classrooms: extractor, lead-free solder and hand washing every session.'
 pubDate: 2026-06-23
-updatedDate: 2026-10-20
+updatedDate: 2026-12-11
 category: 'Safety'
 heroImage: '/images/guides/soldering-fume-safety.jpg'
+relatedList: 'fume-extractors'
+boxTitle: 'Fume extractors from this guide'
 relatedProducts:
   - kotto-solder-fume-extractor
-  - hgmzzq-60-40-rosin-core-solder
-  - yihua-926-iii-soldering-station
+  - hakko-fa400-smoke-absorber
+  - yihua-948dq-i-fume-extractor
 faqs:
   - question: 'Is the smoke from soldering dangerous?'
     answer: 'The visible smoke is vaporised flux (rosin), not lead. Breathing rosin flux fumes regularly can cause respiratory irritation and, with heavy exposure, occupational asthma. It is not acutely dangerous in small amounts, but it should not be inhaled routinely — ventilate and use a fume extractor.'

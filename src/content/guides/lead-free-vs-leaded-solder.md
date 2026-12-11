@@ -9,12 +9,14 @@ takeaways:
   - 'Lead-free joints look slightly duller even when good — judge by shape, not shine.'
   - 'Do not mix the two on one joint; the alloy becomes brittle.'
 pubDate: 2026-03-12
-updatedDate: 2026-10-20
+updatedDate: 2026-12-11
 category: 'Materials'
+relatedList: 'solder-wire'
+boxTitle: 'Leaded and lead-free solder wire'
 relatedProducts:
-  - yihua-926-iii-soldering-station
-  - hgmzzq-60-40-rosin-core-solder
-  - towot-solder-wick-flux-kit
+  - maiyum-63-37-rosin-core-solder-wire
+  - mg-chemicals-4900-sac305-solder-wire
+  - zshx-lead-free-solder-wire
 faqs:
   - question: 'Is leaded or lead-free solder better for beginners?'
     answer: 'Leaded solder (60/40 or 63/37 tin-lead) is easier to learn with: it melts lower, flows more readily and produces shinier joints that are easier to judge. Lead-free is required for commercial products in many regions and is the sensible choice around children, but it is less forgiving. Many hobbyists learn on leaded, then switch once their technique is solid.'

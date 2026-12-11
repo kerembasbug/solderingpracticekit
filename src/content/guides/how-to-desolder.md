@@ -12,6 +12,7 @@ pubDate: 2026-04-05
 updatedDate: 2026-12-04
 category: 'Technique'
 set: 'desoldering-kit'
+relatedList: 'desoldering'
 relatedProducts:
   - viralloy-solder-sucker
   - towot-solder-wick-flux-kit

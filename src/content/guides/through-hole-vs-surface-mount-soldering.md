@@ -9,9 +9,10 @@ takeaways:
   - 'SMD needs flux, magnification and a steady board holder more than it needs a special iron.'
   - 'Package sizes 1206 and 0805 are hand-solderable; 0402 and below is where hot air and skill matter.'
 pubDate: 2026-02-10
-updatedDate: 2026-10-20
+updatedDate: 2026-12-11
 category: 'Technique'
 set: 'smd-rework-bench'
+relatedList: 'cutters-tweezers'
 relatedProducts:
   - gikfun-smd-smt-welding-practice-board-ek7028
   - dzrcoxi-smd-smt-practice-kit-3-pack
@@ -51,9 +52,9 @@ Surface-mount devices (SMD), assembled using surface-mount technology (SMT), sit
 **What's different for the solderer:**
 
 - Parts are small — sometimes the size of a grain of rice or less
-- You hold the part with tweezers while you tack one pad, then solder the rest
+- You hold the part with [tweezers](/best-flush-cutters-and-tweezers) while you tack one pad, then solder the rest
 - Flux matters much more
-- A fine tip and a magnifier or microscope help enormously
+- A fine tip and a [magnifier or microscope](/best-soldering-microscopes-and-magnifiers) help enormously
 
 It's a real step up, which is why dedicated [SMD/SMT practice boards](/reviews/gikfun-smd-smt-welding-practice-board-ek7028) exist. They give you rows of footprints to practice on cheaply.
 

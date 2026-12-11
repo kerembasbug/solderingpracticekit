@@ -11,6 +11,7 @@ pubDate: 2026-06-23
 updatedDate: 2026-10-20
 category: 'Materials'
 heroImage: '/images/guides/soldering-vs-welding-vs-brazing.jpg'
+boxTitle: 'A simple way to start soldering'
 relatedProducts:
   - amomii-testudo-soldering-practice-kit
   - hgmzzq-60-40-rosin-core-solder

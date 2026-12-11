@@ -10,6 +10,7 @@ import FAQ from '@/components/FAQ.astro';
 import ProductSet from '@/components/ProductSet.astro';
 import { getSetById } from '@/lib/sets';
 import { getProducts } from '@/lib/products';
+import { guideList } from '@/data/guideLists';
 import { articleSchema, breadcrumbSchema, faqSchema, jsonLdGraph } from '@/lib/seo';
 
 export const getStaticPaths = (async () => {
@@ -29,6 +30,9 @@ const readingTime = Math.max(1, Math.round(words / 200));
 
 const set = data.set ? await getSetById(data.set) : undefined;
 if (data.set && !set) throw new Error(`Guide ${entry.id} references unknown set "${data.set}"`);
+
+const list = data.relatedList ? guideList(data.relatedList) : undefined;
+if (data.relatedList && !list) throw new Error(`Guide ${entry.id} references unknown list "${data.relatedList}"`);
 
 const allProducts = await getProducts();
 const related = data.relatedProducts
@@ -145,11 +149,27 @@ const dateFmt = (d: Date) =>
     {
       !set && related.length > 0 && (
         <section class="mx-auto mt-14 max-w-3xl rounded-3xl border border-ink-200 bg-white p-6 lg:p-8">
-          <h2 class="text-xl font-extrabold tracking-tight text-ink-900">Recommended kits from this guide</h2>
+          <h2 class="text-xl font-extrabold tracking-tight text-ink-900">{data.boxTitle ?? 'Tools from this guide'}</h2>
           <div class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {related.map((p) => <ProductCard product={p} />)}
           </div>
         </section>
+      )
+    }
+
+    {
+      list && (
+        <p class="mx-auto mt-6 flex max-w-3xl flex-wrap items-center justify-between gap-x-6 gap-y-2 rounded-2xl border border-ink-200 bg-ink-50 px-6 py-4 text-sm leading-relaxed text-ink-700">
+          <span>Comparing options? Our {list.noun} list compares {list.count} picks side by side.</span>
+          <a
+            href={list.href}
+            data-cta-label={`See All ${list.count} →`}
+            data-cta-position="inline"
+            class="inline-flex min-h-11 items-center font-semibold text-brand-600 hover:text-brand-700"
+          >
+            See All {list.count} →
+          </a>
+        </p>
       )
     }
 

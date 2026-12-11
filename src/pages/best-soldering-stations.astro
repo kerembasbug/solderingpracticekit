@@ -8,6 +8,7 @@ import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
 import RankedReview from '@/components/RankedReview.astro';
 import FAQ from '@/components/FAQ.astro';
 import { getProducts, sortByScore } from '@/lib/products';
+import { STATION_SLUGS } from '@/data/guideLists';
 import {
   itemListSchema,
   faqSchema,
@@ -17,17 +18,9 @@ import {
 } from '@/lib/seo';
 
 // Bench stations with a separate control unit (including one 2-in-1 hot air station).
-const STATION_SLUGS = [
-  'hakko-fx888dx-digital-soldering-station',
-  'weller-we1010na-soldering-station',
-  'yihua-926-iii-soldering-station',
-  'yihua-939d-plus-digital-soldering-station',
-  'wep-882d-hot-air-rework-soldering-station',
-  'crtsweker-100w-digital-soldering-station-kit',
-];
 
 const all = await getProducts();
-const stations = sortByScore(all.filter((p) => STATION_SLUGS.includes(p.slug)));
+const stations = sortByScore(all.filter((p) => (STATION_SLUGS as readonly string[]).includes(p.slug)));
 
 const crumbs = [
   { name: 'Home', url: '/' },
