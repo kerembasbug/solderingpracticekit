@@ -65,7 +65,7 @@ A shiny, silver tip transfers heat well; a dull, blackened one does not. Re-tin 
 
 ## Step 3: Place the component
 
-Push the component legs through the correct holes — check any orientation marking on the board first, such as the flat side of an LED or the stripe on a diode. Bend the legs slightly outwards on the underside so the part stays put when you turn the board over. Solder the lowest-profile parts, like resistors, first.
+Push the component legs through the correct holes — check any orientation marking on the board first, such as the flat side of an LED or the stripe on a diode. Bend the legs slightly outwards on the underside so the part stays put when you turn the board over. Solder the lowest-profile parts, like resistors, first. For a whole kit, [how to solder a circuit board](/guides/how-to-solder-a-circuit-board) gives the full assembly order and the checks before power-up.
 
 ## Step 4: Make the joint
 

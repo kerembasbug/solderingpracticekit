@@ -1,7 +1,7 @@
 ---
-title: 'How to Use Soldering Flux (and Which Type to Buy)'
-seoTitle: 'How to Use Flux When Soldering (Paste, Pen & Liquid)'
-description: 'How flux works in soldering, the types and forms (paste, pen, liquid, gel), how to apply it for through-hole, SMD and wires, and how to clean the residue.'
+title: 'What Is Flux? How to Use Soldering Flux (and Which Type to Buy)'
+seoTitle: 'What Is Flux? How to Use Soldering Flux (Paste, Pen, Liquid)'
+description: 'What flux is and how it works in soldering, the types and forms (paste, pen, liquid), how to apply it for through-hole, SMD and wires, and how to clean it off.'
 quickAnswer: 'Flux is a chemical cleaner that strips oxide from metal as it heats so solder can bond to it; rosin-core solder carries some, but a separate flux pen, paste or gel makes stubborn joints, surface-mount parts and desoldering far easier. Apply a small amount to the pad or lead before heating, and clean the residue with isopropyl alcohol unless it is a no-clean type.'
 takeaways:
   - 'Use no-clean flux for general electronics; rosin for easy cleaning; never acid flux on boards.'
@@ -18,6 +18,8 @@ relatedProducts:
   - mg-chemicals-835-rosin-flux-pen
   - quimtech-rma-liquid-flux
 faqs:
+  - question: 'What is flux made of?'
+    answer: 'Rosin flux is made from pine resin, with mild activators added in the RMA and RA grades. No-clean fluxes use synthetic resins or a small amount of weak organic acid, so little residue is left. Water-soluble fluxes use stronger organic acids. Plumbing fluxes often contain zinc chloride or other acids and are not for electronics.'
   - question: 'Do I need flux if my solder already has a rosin core?'
     answer: 'For fresh, clean joints the flux in rosin-core solder is usually enough. You add extra flux when boards or component legs are oxidised, when you are reworking or desoldering, and for surface-mount work where you need more flux than the wire carries.'
   - question: 'What is the difference between no-clean and rosin flux?'
@@ -34,7 +36,9 @@ faqs:
 
 Ask an experienced solderer for their single best tip and a surprising number will say the same word: **flux**. It is the difference between solder that beads up and refuses to stick and solder that flows into a joint like water finding its level. Here is what flux actually does and how to use it.
 
-## What flux does
+## What is flux?
+
+**Flux is a chemical cleaner that removes oxide from metal while it is being soldered, so the solder can bond.** Without it, solder sits on the surface in a ball. With it, solder spreads into the joint and grips.
 
 When metal heats up in air it forms a thin layer of oxide, and solder will not bond to oxide. Flux is a mild chemical cleaner that, when heated, strips that oxide away and stops it reforming for the few seconds you need. It also lowers the surface tension of molten solder so it *wets* the joint — spreading into a smooth, shiny fillet instead of sitting in a dull ball.
 
@@ -87,6 +91,8 @@ A clean tip and the right temperature matter too — work at around 315–340°C
 - **Fixing a bad joint:** a dab of flux and a reflow cures most [cold joints](/guides/how-to-fix-a-cold-solder-joint) in seconds.
 
 ## Cleaning flux residue
+
+The full method, including brushes, solvents and what not to clean with, is in [how to clean a circuit board](/guides/how-to-clean-a-circuit-board). In short:
 
 - **No-clean flux:** safe to leave; clean with isopropyl alcohol only if you want a tidy finish.
 - **Rosin (R/RMA):** non-corrosive but sticky; scrub with isopropyl alcohol (90% or stronger) and a stiff brush, then wipe.

@@ -36,7 +36,7 @@ A clean, well-tinned tip is the difference between soldering that feels effortle
 
 ## What a soldering tip is made of
 
-A modern tip is a **copper core** — excellent at moving heat — covered in a thin **iron plating** that stops solder from dissolving the copper. The shank behind the working end is often **chrome-plated** so solder does not creep up it. Only the plated working end should ever be tinned.
+A modern tip is a **copper core** — excellent at moving heat — covered in a thin **iron plating** that stops solder from dissolving the copper. The shank behind the working end is often **chrome-plated** so solder does not creep up it. Only the plated working end should ever be tinned. The shape of that working end varies; [soldering iron tip types](/guides/soldering-iron-tip-types) explains conical, chisel, bevel and knife tips.
 
 That iron plating is the part you are protecting. Once it wears through, solder eats into the copper, the tip pits and deforms, and it needs replacing.
 

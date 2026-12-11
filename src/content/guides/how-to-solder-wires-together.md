@@ -97,7 +97,7 @@ Bare solder joints must be insulated. The neat way is heat-shrink tubing:
 
 **Choosing the right size:** the tubing's expanded diameter must slide over the joint, and its shrunk diameter must be smaller than the wire's insulation so it grips. Tubing is sold by shrink ratio — **2:1** halves in diameter and suits most jobs; **3:1** shrinks further, which helps over bulky joints. For outdoor, marine or automotive wiring, **adhesive-lined** (dual-wall) heat-shrink seals out moisture.
 
-Cut the tubing long enough to overlap the insulation by about 5–10 mm on each side. Forgetting to thread it on first is the classic mistake — there is no way to add it once the joint is made, short of cutting and redoing it.
+Cut the tubing long enough to overlap the insulation by about 5–10 mm on each side. Our [heat-shrink guide](/guides/how-to-use-heat-shrink-tubing) covers sizing, heating and the adhesive-lined types in more detail. Forgetting to thread it on first is the classic mistake — there is no way to add it once the joint is made, short of cutting and redoing it.
 
 ## Soldering vs crimping
 
