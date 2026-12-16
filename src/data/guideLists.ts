@@ -29,6 +29,8 @@ const NOUNS: Record<string, string> = {
   'tip-care': 'tip, stand and tip cleaner',
   'wire-strippers': 'wire stripper',
   'cutters-tweezers': 'flush cutter and tweezers',
+  'hot-air': 'hot air rework station',
+  'paste-plates': 'solder paste and hot plate',
   essentials: 'soldering accessory',
   multimeters: 'multimeter',
   oscilloscopes: 'oscilloscope',

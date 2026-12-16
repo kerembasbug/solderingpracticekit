@@ -53,6 +53,8 @@ ${SITE.name} is an independent review and buying-guide site for soldering practi
 - [Best Soldering Iron Tips, Stands and Tip Cleaners](${origin}/best-soldering-iron-tips-and-tip-cleaners): Brass wool, tip tinner, stands, and replacement tips matched to the iron series they fit.
 - [Best Wire Strippers for Electronics](${origin}/best-wire-strippers-for-electronics): Wire strippers sorted by gauge range, from 30 AWG jumper wire to 10 AWG power leads.
 - [Best Flush Cutters and Tweezers](${origin}/best-flush-cutters-and-tweezers): Flush cutters for trimming leads and tweezers for placing small parts, with the limits each listing states.
+- [Best Hot Air Rework Stations](${origin}/best-hot-air-rework-stations): Hot-air-only and 2-in-1 iron + hot air stations for surface-mount rework, by how much rework you do.
+- [Best Solder Paste and Hot Plates](${origin}/best-solder-paste-and-hot-plates): Low-temperature, tin-lead and SAC305 solder paste, and PCB hot plates sized to the board.
 - [Best Soldering Kits for Kids & Teens](${origin}/best-soldering-kits-for-kids): Safe, fun STEM builds ranked for younger makers.
 - [Best Soldering Kits for Teens](${origin}/best-soldering-kits-for-teens): Harder builds for 13–17-year-olds — game consoles, speakers, radios and surface-mount practice.
 - [Best Electronics Kits for Adults](${origin}/best-electronics-kits-for-adults): Ten soldering builds for adults that are worth finishing.

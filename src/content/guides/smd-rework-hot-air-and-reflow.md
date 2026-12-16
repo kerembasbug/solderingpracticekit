@@ -8,15 +8,15 @@ takeaways:
   - 'Keep the nozzle moving and lift the part straight up only when all the solder is molten.'
   - 'A combined iron + hot air station is the space-saving choice for a hobby bench.'
 pubDate: 2026-06-23
-updatedDate: 2026-12-11
+updatedDate: 2026-12-16
 category: 'Technique'
 heroImage: '/images/guides/smd-rework-hot-air-and-reflow.jpg'
 set: 'smd-rework-bench'
-relatedList: 'magnifiers'
+relatedList: 'hot-air'
 relatedProducts:
-  - towot-solder-wick-flux-kit
-  - banria-color-recognition-soldering-kit
-  - gikfun-smd-smt-welding-practice-board-ek7028
+  - yihua-959d-hot-air-rework-station
+  - wep-882d-hot-air-rework-soldering-station
+  - chip-quik-smdltlfpt4-low-temp-solder-paste
 faqs:
   - question: 'Do I need a hot air station for SMD work?'
     answer: 'For hand-soldering individual surface-mount parts with legs, a fine-tipped iron, flux and wick are often enough. A hot air rework station becomes essential for removing or fitting leadless parts (QFN, BGA) and multi-pin chips where you need to heat all the joints at once.'
@@ -71,9 +71,7 @@ You do not need an industrial oven to try reflow. Hobbyists use:
 - **A hot plate** to heat a whole small board from below until the paste melts.
 - **Dedicated mini reflow ovens** for repeatable, whole-board runs.
 
-All rely on the same idea: solder paste plus even heat equals every joint forming at once.
-
-## Where to start
+All rely on the same idea: solder paste plus even heat equals every joint forming at once. Low-temperature paste that melts at 138°C is the easiest place to start; our [solder paste and hot plate list](/best-solder-paste-and-hot-plates) compares the alloys and plate sizes.
 
 ## Hot air starting settings
 
@@ -95,7 +93,7 @@ These are starting points, not rules — nozzle size, distance and the board its
 
 ## Choosing a rework setup
 
-A **2-in-1 station** with an iron and hot air in one unit, such as the [WEP 882D](/reviews/wep-882d-hot-air-rework-soldering-station), is the space-saving choice for a hobby bench. A separate hot air station makes sense once you already own a good iron. For practice, a graded [SMD practice board](/reviews/qlouni-100w-smd-soldering-practice-kit-with-iron) gives you parts to remove and refit without risking a real device. The [best soldering stations](/best-soldering-stations) ranking compares the options.
+A **2-in-1 station** with an iron and hot air in one unit, such as the [WEP 882D](/reviews/wep-882d-hot-air-rework-soldering-station), is the space-saving choice for a hobby bench. A separate hot air station makes sense once you already own a good iron. Our [hot air rework station list](/best-hot-air-rework-stations) ranks both kinds. For practice, a graded [SMD practice board](/reviews/qlouni-100w-smd-soldering-practice-kit-with-iron) gives you parts to remove and refit without risking a real device. The [best soldering stations](/best-soldering-stations) ranking compares the options.
 
 
 Do not buy a hot air station on day one. Learn clean through-hole joints first, then practise [hand-soldering larger SMD parts](/guides/through-hole-vs-surface-mount-soldering) with flux and wick on a cheap board. Add hot air when your projects genuinely call for leadless parts. By then the fundamentals — flux, heat control, patience — will already be second nature.

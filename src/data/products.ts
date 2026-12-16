@@ -8560,4 +8560,933 @@ export const PRODUCTS: Product[] = [
     imageHeight: 500,
     updatedAt: '2026-09-28',
   },
+  // ---- Wave 4 (16 Dec 2026): hot air rework stations ----
+  {
+    asin: 'B08BK3M6YW',
+    slug: 'yihua-959d-hot-air-rework-station',
+    title: 'YIHUA 959D Hot Air Rework Station',
+    fullTitle:
+      'YIHUA 959D-Digital Hot Air Rework Station, High Power with 3 Memories, Airflow Efficiency, °F /°C Display, Accurate Temp.(212°F~932°F), Brushed Aluminum Panel & Safety Features',
+    brand: 'YIHUA',
+    category: 'accessory',
+    award: 'Best Hot Air Station',
+    rank: 115,
+    ourScore: 8.8,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'A hot-air-only station with three presets, for a bench that already has an iron.',
+    excerpt:
+      'A standalone hot air rework station: 212–932°F, up to 120 L/min of air and three preset channels, per the listing. It cools itself in the holder and cuts the heater if the air stops.',
+    bestFor: 'Adding surface-mount rework to a bench that already has a good soldering iron.',
+    pros: [
+      'Three preset channels for common jobs',
+      'Up to 120 L/min of air, per the listing',
+      'Cools down automatically in the holder',
+      'Heater cut-off if the airflow fails',
+    ],
+    cons: [
+      'Hot air only: no soldering iron',
+      'The listing does not say how many nozzles come with it',
+      '110–127V US plug only',
+    ],
+    features: [
+      '212–932°F (100–500°C)',
+      'Up to 120 L/min airflow',
+      '3 preset channels',
+      'In-holder standby and hot air fail-safe',
+    ],
+    verdict:
+      'If you already own a soldering iron you like, a 2-in-1 station makes you buy a second iron to get hot air. The 959D is the other route: hot air only, in a separate box you can set next to the iron you have. The three preset buttons are the useful part day to day. Small passives, a QFN chip and heat-shrink all want different temperatures and airflow, and one press beats turning two knobs every time. The standby in the holder and the cut-off when the air stops are the two safety features a hot air station should have, and this one lists both.',
+    roundupNote:
+      'Hot air only, with three presets and up to 120 L/min. The pick when your iron is already sorted and you want rework without a second iron.',
+    firstSteps:
+      'Start low: about 600–650°F with medium airflow and the largest nozzle that covers the part. Practise on a scrap board, keep the nozzle moving in small circles, and use flux under every part. Save that setting to a preset once it works for you.',
+    alternatives: [
+      {
+        slug: 'wep-858d-hot-air-rework-station',
+        why: 'The classic budget 858D layout, without presets, for occasional rework.',
+      },
+      {
+        slug: 'yihua-862bd-plus-2-in-1-rework-station',
+        why: 'Adds a 75W soldering iron in the same box if you do not own one yet.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What temperature range does the YIHUA 959D cover?',
+        answer: 'Per the listing, 212–932°F (100–500°C), with up to 120 L/min of air.',
+      },
+      {
+        question: 'Does the YIHUA 959D include a soldering iron?',
+        answer: 'No. It is a hot-air-only station. YIHUA sells 2-in-1 stations such as the 862BD+ and 8786D-I if you need both.',
+      },
+      {
+        question: 'Does the 959D work on 230V?',
+        answer: 'No. The listing states it is designed for 110–127V with a US plug.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51G2lmFV4rL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B09HRN6J29',
+    slug: 'atten-st-862d-hot-air-rework-station',
+    title: 'ATTEN ST-862D 1000W Hot Air Station',
+    fullTitle:
+      'ATTEN ST-862D Lead-free Hot Air Gun Soldering Station Intelligent Digital Display 1000W ST862D Rework Station For PCB Chip Soldering Repair',
+    brand: 'ATTEN',
+    category: 'accessory',
+    award: 'Best for Heavy Rework',
+    rank: 116,
+    ourScore: 8.7,
+    priceTier: '$$$',
+    featured: false,
+    tagline: 'A 1000W station for boards with big ground planes and stubborn chips.',
+    excerpt:
+      'A 1000W hot air station rated 100–480°C with up to 120 L/min, ±1°C stability and three quick-access presets, per the listing. Comes with five nozzles and a silicone cable.',
+    bestFor: 'Phone, laptop and console repair where large chips and thick boards soak up heat.',
+    pros: [
+      '1000W heater for boards that sink heat',
+      '±1°C stability, per the listing',
+      'Three preset keys for temperature and air',
+      'Silicone cable stays flexible',
+    ],
+    cons: [
+      'Far more than a hobby bench needs',
+      'Hot air only, no iron',
+      'Listed under the reseller brand DIYPHONE',
+    ],
+    features: [
+      '1000W, 110V',
+      '100–480°C, up to 120 L/min',
+      '±1°C temperature stability',
+      '3 preset keys, menu operation',
+    ],
+    verdict:
+      'Most hobby hot air stations sit between 500 and 700 watts, and for small parts that is plenty. The difference shows on boards with large copper areas: a motherboard or a power board pulls heat away faster than a small heater can add it, so you end up turning the temperature up and cooking the parts around the one you want. A 1000W heater holds its set temperature under that load, which means you can work lower and shorter. That is what the ST-862D is for. On a kit-building bench it is too much tool; on a repair bench it is the one people grow into.',
+    roundupNote:
+      'The heavy-duty pick: 1000W, ±1°C and three presets. Worth it for repair work on large boards; overkill for kits and practice boards.',
+    inTheBox: ['ST-862D station', 'Hot air gun', 'Gun holder', '5 nozzles', 'Ground wire', 'Manual (English)'],
+    firstSteps:
+      'Connect the ground wire before first use. Pick a preset, start at around 330–350°C with low airflow on small parts, and raise airflow before temperature when a part will not come free. Let the gun cool on its holder rather than switching off the mains while it is hot.',
+    alternatives: [
+      {
+        slug: 'yihua-959d-hot-air-rework-station',
+        why: 'Presets and 120 L/min in a smaller hobby station for occasional rework.',
+      },
+      {
+        slug: 'yihua-995d-plus-2-in-1-rework-station',
+        why: 'A 2-in-1 with presets if you also need a soldering iron.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How powerful is the ATTEN ST-862D?',
+        answer: 'Per the listing, 1000W at 110V, with a range of 100–480°C and up to 120 L/min of air.',
+      },
+      {
+        question: 'Is 1000W too much for a beginner?',
+        answer:
+          'Power is not the same as heat: the station still holds the temperature you set. The extra watts help on large boards. For small kits and practice boards, a cheaper 700W station does the job.',
+      },
+      {
+        question: 'How many nozzles come with the ST-862D?',
+        answer: 'Five, according to the package list in the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/416+fKViCvL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B07RY5XWVG',
+    slug: 'yihua-862bd-plus-2-in-1-rework-station',
+    title: 'YIHUA 862BD+ 2-in-1 Rework Station',
+    fullTitle: 'YIHUA 862BD+ SMD ESD Safe 2 in 1 Soldering Iron Hot Air Rework Station °F /°C with Multiple Functions',
+    brand: 'YIHUA',
+    category: 'accessory',
+    award: 'Best 2-in-1 Upgrade',
+    rank: 117,
+    ourScore: 8.6,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'A 75W iron and a hot air gun with three displays and a full accessory kit.',
+    excerpt:
+      'An ETL-certified 2-in-1 station: 75W iron (392–896°F) with adjustable sleep, a hot air gun and three digital displays, per the listing. Ships with tips, nozzles, tweezers, a pump and solder.',
+    bestFor: 'A first bench that will do both through-hole kits and surface-mount rework.',
+    pros: [
+      'Separate readouts for iron, air temperature and airflow',
+      '75W iron with 0–99 minute sleep',
+      'ETL certified, per the listing',
+      'Iron and gun can be replaced separately',
+    ],
+    cons: [
+      'Bigger footprint than a single-tool station',
+      'Hot air range not given in the listing',
+      '110–127V only',
+    ],
+    features: [
+      '75W iron, 392–896°F',
+      'Hot air gun with simulated airflow readout',
+      'PID temperature control',
+      '0–99 minute iron sleep',
+    ],
+    verdict:
+      'A 2-in-1 station makes sense when you are buying your first serious bench tool and expect to move into surface-mount parts. The 862BD+ is a step up from the cheapest combo units in two ways that matter: three separate displays, so you can see iron temperature, air temperature and airflow at once, and an iron and gun that unplug and can be replaced without replacing the station. The box also covers most of the first purchases a new bench needs. The listing leaves out the hot air temperature range, which is the one figure we would like to see.',
+    roundupNote:
+      'A 75W iron plus hot air, three displays and a box of accessories. The step up from budget combos for a bench that does both kinds of work.',
+    inTheBox: [
+      '862BD+ station with iron and hot air gun',
+      '35 g lead-free solder',
+      '5 soldering tips',
+      '4 hot air nozzles',
+      'ESD-safe tweezers',
+      'Desoldering pump',
+      'Metal iron holder, brass wool and sponge',
+      'IC popper',
+    ],
+    firstSteps:
+      'Set the iron to about 650°F for lead-free solder and switch the sleep timer on. For hot air, start with the largest nozzle and medium airflow, and raise temperature in small steps. Keep the gun in its cradle between parts so it can cool.',
+    alternatives: [
+      {
+        slug: 'wep-882d-hot-air-rework-soldering-station',
+        why: 'A cheaper 2-in-1 with a similar accessory bundle.',
+      },
+      {
+        slug: 'yihua-995d-plus-2-in-1-rework-station',
+        why: 'Adds three memory presets and a single large LCD.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is included with the YIHUA 862BD+?',
+        answer:
+          'Per the listing: lead-free solder, 5 tips, 4 hot air nozzles, ESD-safe tweezers, a desoldering pump, a metal holder, brass wool, a sponge and an IC popper.',
+      },
+      {
+        question: 'How hot does the 862BD+ iron get?',
+        answer: 'The listing gives 392–896°F for the 75W soldering iron.',
+      },
+      {
+        question: 'Can I use the iron and hot air at the same time?',
+        answer: 'Each tool has its own switch and readout, so both can be on together.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41qWeNdkEQL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B07SCPZJYS',
+    slug: 'yihua-8786d-i-2-in-1-rework-station',
+    title: 'YIHUA 8786D-I 2-in-1 Rework Station',
+    fullTitle:
+      'YIHUA 8786D I 2 in 1 Hot Air Rework and Soldering Iron Station with 10 Solder Iron Tips, 4 Hot Air Nozzles, °F /°C, Cool/Hot Air Conversion and Sleep Function',
+    brand: 'YIHUA',
+    category: 'accessory',
+    award: 'Most Tips in the Box',
+    rank: 118,
+    ourScore: 8.5,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Iron plus hot air, with ten tips so you rarely need to buy another.',
+    excerpt:
+      'A 2-in-1 station with PID control, ESD-safe design and a hot air fail-safe, per the listing. The box holds ten iron tips, four nozzles, an IC extractor, a pump and solder.',
+    bestFor: 'A budget 2-in-1 bench where you want a tip for every job from day one.',
+    pros: [
+      'Ten iron tips and four nozzles in the box',
+      'Air stops: heater cuts out and an alarm sounds',
+      'Cool-air mode for cooling a part quickly',
+      'Complies with UL standard, per the listing',
+    ],
+    cons: [
+      'Neither temperature range is given in the listing',
+      'No memory presets',
+      '110–127V only',
+    ],
+    features: [
+      'Soldering iron + hot air in one unit',
+      'PID temperature control',
+      'Cool/hot air switch',
+      'ESD-safe design',
+    ],
+    verdict:
+      'Tips wear, and a new station rarely comes with the shape you end up needing. The 8786D-I answers that with ten of them, from fine conicals for small pads to chisels for wire and ground planes. The hot air side has the safety feature we look for first: if the gun stops blowing, the station cuts the heater and sounds an alarm. A cool-air setting helps when you want to set a part quickly after reflow. The listing gives no temperature ranges, so buy it for the kit and the layout, not for a spec sheet.',
+    roundupNote:
+      'A budget 2-in-1 with ten tips, four nozzles and a hot air fail-safe. No presets, and the listing gives no temperature ranges.',
+    inTheBox: [
+      '8786D-I station with iron and hot air gun',
+      '10 soldering tips',
+      '4 hot air nozzles',
+      'IC extractor',
+      'Desoldering pump',
+      '0.8 mm lead-free solder (35 g)',
+    ],
+    firstSteps:
+      'Fit a medium chisel tip for your first joints; it carries more heat than the fine tips. Tin it straight away. For the hot air, test on a scrap board at medium air before working near plastic connectors, which melt first.',
+    alternatives: [
+      {
+        slug: 'yihua-862bd-plus-2-in-1-rework-station',
+        why: 'Three separate displays and stated iron range, with fewer tips.',
+      },
+      {
+        slug: 'wep-882d-hot-air-rework-soldering-station',
+        why: 'A similar budget combo with solder and tweezers included.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How many tips come with the YIHUA 8786D-I?',
+        answer: 'Ten soldering tips and four hot air nozzles, per the listing.',
+      },
+      {
+        question: 'What does the hot air fail-safe do?',
+        answer:
+          'If the gun stops blowing air during use, the station sounds an alarm and cuts power to the heating element, per the listing.',
+      },
+      {
+        question: 'Is the 8786D-I ESD safe?',
+        answer: 'The listing describes an anti-static, ESD-safe design.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51KWqnIjiHL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B07RPMR4Y4',
+    slug: 'yihua-995d-plus-2-in-1-rework-station',
+    title: 'YIHUA 995D+ 2-in-1 Rework Station',
+    fullTitle:
+      'YIHUA 995D+ 2 in 1 Hot Air Rework and Soldering Iron Station with 3 Memories, Large LCD Screen Display, Cool/Hot Air Conversion, Sleep Mode, F /C',
+    brand: 'YIHUA',
+    category: 'accessory',
+    award: 'Best Presets on a 2-in-1',
+    rank: 119,
+    ourScore: 8.5,
+    priceTier: '$$$',
+    featured: false,
+    tagline: 'Iron and hot air on one large LCD, with three memory buttons.',
+    excerpt:
+      'A 2-in-1 station with a large LCD, three memory presets, ±50°C temperature calibration, cool/hot air switching and iron sleep, per the listing. Built for a small footprint and low noise.',
+    bestFor: 'Repeat repair work where you switch between the same few settings all day.',
+    pros: [
+      'Three memory presets',
+      'One large LCD for both tools',
+      'Temperature calibration of ±50°C',
+      'Small footprint and low noise, per the listing',
+    ],
+    cons: [
+      'Costs more than the other 2-in-1 stations here',
+      'Listing does not list the box contents',
+      'No temperature ranges in the listing',
+    ],
+    features: [
+      'Soldering iron + hot air',
+      '3 temperature presets',
+      'Cool/hot air switch, manual or automatic gun',
+      '0–99 minute iron sleep',
+    ],
+    verdict:
+      'Presets matter more the more often you work. On a hobby bench you set the iron once and leave it; on a repair bench you go from fine-pitch rework to a connector to heat-shrink in an afternoon. The 995D+ stores three settings and shows both tools on one large screen, which keeps a crowded bench readable. Temperature calibration lets you correct the readout against a tip thermometer if it drifts. The listing is vague on what comes in the box and on temperature ranges, so check those before you buy.',
+    roundupNote:
+      'Three memory presets and one large LCD for iron and hot air. The 2-in-1 for repair benches that switch settings all day.',
+    firstSteps:
+      'Store your three most common settings first: a lead-free iron temperature, a small-part hot air setting and a larger-part setting. Use the calibration only after checking the tip with a thermometer; do not adjust it by feel.',
+    alternatives: [
+      {
+        slug: 'yihua-862bd-plus-2-in-1-rework-station',
+        why: 'Similar tools without presets, with a full accessory kit in the box.',
+      },
+      {
+        slug: 'yihua-959d-hot-air-rework-station',
+        why: 'Presets on hot air alone if you already own an iron.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How many presets does the YIHUA 995D+ have?',
+        answer: 'Three memory buttons, per the listing.',
+      },
+      {
+        question: 'What is temperature compensation on the 995D+?',
+        answer:
+          'A calibration setting of up to ±90°F/±50°C that corrects the displayed temperature to match a measured one.',
+      },
+      {
+        question: 'Can the 995D+ blow cool air?',
+        answer: 'Yes. The listing describes a cool air / hot air switch.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51rlFeAa9WL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B0BXN5JD3T',
+    slug: 'wep-858d-hot-air-rework-station',
+    title: 'WEP 858D Hot Air Rework Station',
+    fullTitle:
+      'WEP 858D Hot Air Rework Soldering Station with Temperature Control, Adjustable Air Volume, Digital Display for SMD Soldering with 4 Extra Hot Air Nozzles',
+    brand: 'WEP',
+    category: 'accessory',
+    award: 'Best Budget Hot Air Station',
+    rank: 120,
+    ourScore: 8.3,
+    priceTier: '$',
+    featured: false,
+    tagline: 'The classic small 858D: hot air for occasional rework, next to your iron.',
+    excerpt:
+      'A compact hot air station: 212–932°F, adjustable airflow, PID control and a ceramic heating element, per the listing. It cools and shuts down in the holder. Four extra nozzles included.',
+    bestFor: 'Occasional SMD rework, heat-shrink and removing a stuck part on a hobby bench.',
+    pros: [
+      'Small footprint',
+      'Cools to 212°F and stops in the holder',
+      'Ceramic heating element',
+      'Four extra nozzles',
+    ],
+    cons: [
+      'No presets',
+      'Hot air only',
+      '110–127V only',
+    ],
+    features: [
+      '212–932°F',
+      'Adjustable air volume',
+      'PID temperature control',
+      'Auto standby in the holder',
+    ],
+    verdict:
+      'The 858D layout has been the starter hot air station for years: a small box, a gun on a cable, two knobs and a display. WEP\'s version lists a ceramic heating element and an auto standby that cools the gun to 212°F in its holder and then switches off the blower and heater. For a hobby bench that needs hot air now and then, to lift a chip, reflow a QFN or shrink tubing, that is enough. What you give up compared with the YIHUA 959D is presets and stated airflow.',
+    roundupNote:
+      'The budget hot-air-only station: 212–932°F, auto standby and four extra nozzles. No presets.',
+    inTheBox: ['858D hot air station', '4 extra hot air nozzles'],
+    firstSteps:
+      'Start around 600°F with medium air and the widest nozzle that fits the part. Hold the nozzle a few millimetres above the board and keep it moving. Return the gun to the holder after each part so the standby can cool it.',
+    alternatives: [
+      {
+        slug: 'yihua-959d-hot-air-rework-station',
+        why: 'Adds three presets and a stated 120 L/min airflow.',
+      },
+      {
+        slug: 'wep-882d-hot-air-rework-soldering-station',
+        why: 'Adds a soldering iron in the same unit.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the temperature range of the WEP 858D?',
+        answer: 'Per the listing, 212–932°F, with adjustable air volume.',
+      },
+      {
+        question: 'What does auto standby do on the 858D?',
+        answer:
+          'When the gun is placed in its holder it cools to 212°F, then the blower and heater stop, per the listing.',
+      },
+      {
+        question: 'Can I use the WEP 858D for heat-shrink tubing?',
+        answer: 'Yes. The listing names heat-shrink tubing alongside SMD rework and coating removal.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51xb-eB0vrL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  // ---- Wave 4 (16 Dec 2026): solder paste and PCB hot plates ----
+  {
+    asin: 'B07B3WV5KN',
+    slug: 'chip-quik-smdltlfpt4-low-temp-solder-paste',
+    title: 'Chip Quik SMDLTLFPT4 Low-Temp Solder Paste',
+    fullTitle: 'Chip Quik SMDLTLFPT4 Solder Paste no Clean Sn42/Bi57.6/Ag0.4 Low Temp 138C in 5cc Syringe 15g (T4)',
+    brand: 'Chip Quik',
+    category: 'accessory',
+    award: 'Best Solder Paste for Beginners',
+    rank: 121,
+    ourScore: 8.8,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Low-temperature, lead-free paste that melts at 138°C.',
+    excerpt:
+      'A 15 g syringe of no-clean, lead-free solder paste: Sn42/Bi57.6/Ag0.4, 138°C melting point, T4 powder, per the listing. Low heat means less risk to parts and boards.',
+    bestFor: 'First reflow projects on a hot plate or with hot air, and rework near heat-sensitive parts.',
+    pros: [
+      'Melts at 138°C, far below standard solders',
+      'Lead-free and RoHS compliant',
+      'T4 powder suits fine-pitch pads',
+      'No-clean flux',
+    ],
+    cons: [
+      'Bismuth alloys make more brittle joints than tin-lead or SAC',
+      'Small 15 g syringe',
+      'Listing gives no storage or shelf-life details',
+    ],
+    features: [
+      'Sn42/Bi57.6/Ag0.4 alloy',
+      '138°C melting point',
+      'T4 particle size',
+      '5 cc syringe, 15 g',
+    ],
+    verdict:
+      'Low-temperature paste is the kindest way to learn reflow. At 138°C it melts well below the temperatures that warp plastic connectors or stress a board, so a small hot plate or a hot air station at a modest setting is enough. The trade-off is the alloy: bismuth-based joints are more brittle than tin-lead or SAC305, so this is a paste for prototypes, repairs and things that do not get dropped or flexed, not for a product that has to survive vibration. Chip Quik is a long-standing name in rework supplies, and the small syringe is easy to dispense straight onto pads.',
+    roundupNote:
+      'Lead-free paste that melts at 138°C. The easiest paste to learn reflow with; joints are more brittle than standard alloys.',
+    inTheBox: ['5 cc syringe of solder paste (15 g)'],
+    firstSteps:
+      'Let the syringe reach room temperature before use. Press out a small dot per pad, smaller than you think: the paste shrinks as the flux burns off. Place parts with tweezers, then heat until the grey paste turns shiny and pulls onto the pads.',
+    alternatives: [
+      {
+        slug: 'wonderway-sn42-bi58-solder-paste-30g',
+        why: 'The same low-temperature alloy family in a larger, cheaper 30 g syringe.',
+      },
+      {
+        slug: 'chip-quik-nc191ax35-leaded-solder-paste',
+        why: 'Standard 63/37 tin-lead paste for stronger joints at 183°C.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What temperature does Chip Quik SMDLTLFPT4 melt at?',
+        answer: '138°C (280°F), per the listing.',
+      },
+      {
+        question: 'Is low-temperature solder paste strong enough?',
+        answer:
+          'For prototypes, repairs and indoor electronics, usually yes. Bismuth alloys are more brittle than tin-lead or SAC305, so avoid them where a board will be flexed, dropped or vibrated.',
+      },
+      {
+        question: 'Do I need to clean the flux after using this paste?',
+        answer: 'It is a no-clean paste, so cleaning is optional. Isopropyl alcohol removes the residue if you want a clean finish.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41vNaoUpkTL.jpg',
+    imageWidth: 500,
+    imageHeight: 400,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B08KR9R1S6',
+    slug: 'chip-quik-nc191ax35-leaded-solder-paste',
+    title: 'Chip Quik NC191AX35 Leaded Solder Paste',
+    fullTitle: 'Chip Quik NC191AX35 Smooth Flow Leaded Solder Paste Sn63/Pb37 T4 35g Syringe',
+    brand: 'Chip Quik',
+    category: 'accessory',
+    award: 'Best Leaded Solder Paste',
+    rank: 122,
+    ourScore: 8.6,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Classic 63/37 tin-lead paste in a 35 g syringe.',
+    excerpt:
+      'A 35 g syringe of Sn63/Pb37 solder paste with T4 powder and halogen-free flux, per the listing. 63/37 melts at 183°C and makes forgiving, shiny joints.',
+    bestFor: 'Hobby SMD boards and repairs where lead-free is not required.',
+    pros: [
+      'Eutectic 63/37 melts cleanly at 183°C',
+      'T4 powder for fine pads',
+      'Halogen-free flux',
+      'Larger 35 g syringe',
+    ],
+    cons: [
+      'Contains lead: wash hands, keep food away',
+      'Not for products that must be RoHS compliant',
+      'Thin listing: no shelf-life or storage details',
+    ],
+    features: [
+      'Sn63/Pb37 alloy',
+      'T4 particle size',
+      'Halogen-free',
+      '35 g syringe',
+    ],
+    verdict:
+      'Tin-lead 63/37 is the easiest solder alloy to work with, and that is just as true in paste form. It goes from solid to liquid at one temperature, 183°C, with no pasty range in between, so joints form quickly and look shiny when they are right. On a hobby bench where nothing has to meet lead-free rules, it is the paste that hides the most mistakes. Chip Quik\'s NC191 line is a common choice for hand rework, and 35 g lasts a hobby bench a long time.',
+    roundupNote:
+      'Tin-lead 63/37 paste: melts at 183°C, forgiving, shiny joints. The easiest paste for hobby boards that do not need to be lead-free.',
+    inTheBox: ['Syringe of solder paste (35 g)'],
+    firstSteps:
+      'Warm the syringe to room temperature, then press a small dot onto each pad. Reflow at around 220–240°C on a hot plate or with hot air until every joint turns shiny. Wash your hands after handling leaded paste.',
+    alternatives: [
+      {
+        slug: 'chip-quik-smdltlfpt4-low-temp-solder-paste',
+        why: 'Lead-free and melts at 138°C, easier on parts, with more brittle joints.',
+      },
+      {
+        slug: 'mg-chemicals-4900p-sac305-solder-paste',
+        why: 'The standard lead-free alloy if your boards must be RoHS compliant.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What alloy is Chip Quik NC191AX35?',
+        answer: 'Sn63/Pb37 tin-lead with T4 powder, per the listing. That alloy melts at 183°C.',
+      },
+      {
+        question: 'Is leaded solder paste safe for hobby use?',
+        answer:
+          'With basic habits: ventilation, no food or drink at the bench, and washing hands afterwards. Lead is absorbed through ingestion, not through the fumes, which are mostly flux.',
+      },
+      {
+        question: 'What does T4 mean on solder paste?',
+        answer: 'The powder size. T4 is a fine grade that prints and dispenses well on small surface-mount pads.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/416PxgvvzPL.jpg',
+    imageWidth: 500,
+    imageHeight: 400,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B0BLSJQPR6',
+    slug: 'wonderway-sn42-bi58-solder-paste-30g',
+    title: 'Wonderway Sn42/Bi58 Solder Paste (30 g)',
+    fullTitle: 'Wonderway Sn42/Bi58 T4 Lead Free Solder Paste No Clean, 138℃ Melting Point (30g)',
+    brand: 'Wonderway',
+    category: 'accessory',
+    award: 'Best Budget Solder Paste',
+    rank: 123,
+    ourScore: 8.3,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Low-temperature lead-free paste in a large, inexpensive syringe.',
+    excerpt:
+      'A 30 g push syringe of Sn42/Bi58 paste: 138°C melting point, T4 powder, 10.5% flux and no-clean, per the listing. A low-cost way to practise reflow.',
+    bestFor: 'Practising reflow and low-heat repairs without worrying about wasting paste.',
+    pros: [
+      'Melts at 138°C',
+      'Twice the paste of the Chip Quik low-temp syringe',
+      'No-clean flux, 10.5% content',
+      'Push syringe for dispensing',
+    ],
+    cons: [
+      'Bismuth alloy joints are more brittle',
+      'Less established brand than Chip Quik or MG',
+      'No silver in the alloy',
+    ],
+    features: [
+      'Sn42/Bi58 alloy',
+      '138°C melting point',
+      'T4 particle size',
+      '30 g net paste',
+    ],
+    verdict:
+      'The cheapest way to find out whether reflow is for you. The alloy is the same low-temperature family as the Chip Quik paste above, without the small silver addition, and the syringe holds twice as much. That makes it the paste to practise with: ruin a few boards, learn how much paste a pad needs, and keep the better syringe for work that matters. The brittleness caveat that comes with all bismuth pastes applies here too.',
+    roundupNote:
+      'Low-temperature Sn42/Bi58 in a 30 g syringe. The budget paste for practising reflow.',
+    inTheBox: ['Push syringe of solder paste (30 g net)'],
+    firstSteps:
+      'Practise on a spare board first: dispense one dot per pad, place a resistor, and heat until the paste goes shiny. Too much paste causes bridges and balls; halve the dot size if you see them.',
+    alternatives: [
+      {
+        slug: 'chip-quik-smdltlfpt4-low-temp-solder-paste',
+        why: 'A similar low-temp alloy with a little silver, from a long-standing rework brand.',
+      },
+      {
+        slug: 'chip-quik-nc191ax35-leaded-solder-paste',
+        why: 'Tin-lead paste for stronger, shinier joints.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the melting point of Wonderway Sn42/Bi58 paste?',
+        answer: '138°C, per the listing.',
+      },
+      {
+        question: 'How much paste is in the Wonderway syringe?',
+        answer: '30 g of paste (39 g total weight), per the listing.',
+      },
+      {
+        question: 'Is Sn42/Bi58 solder paste lead-free?',
+        answer: 'Yes. The alloy is tin and bismuth only.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41B56cbJu1L.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B00M1RC0IU',
+    slug: 'mg-chemicals-4900p-sac305-solder-paste',
+    title: 'MG Chemicals 4900P SAC305 Solder Paste',
+    fullTitle:
+      'MG Chemicals 4900P SAC305, Solder Paste, No Clean, 25 g (0.9 oz) Pneumatic Dispenser (Complete with Plunger & Dispensing Tip)',
+    brand: 'MG Chemicals',
+    category: 'accessory',
+    award: 'Best Lead-Free Solder Paste',
+    rank: 124,
+    ourScore: 8.4,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'The standard lead-free alloy, in a syringe with plunger and tip.',
+    excerpt:
+      'A 25 g syringe of SAC305 (3% silver) no-clean solder paste with plunger and dispensing tip, per the listing. Residues are non-corrosive and non-conductive.',
+    bestFor: 'Lead-free boards that need full-strength joints.',
+    pros: [
+      'SAC305: the common lead-free production alloy',
+      'Plunger and dispensing tip included',
+      'Non-corrosive, non-conductive residue',
+      'Strong joints compared with bismuth pastes',
+    ],
+    cons: [
+      'Needs more heat: SAC305 melts around 217°C',
+      'Smallest syringe here at 25 g',
+      'Duller joints than tin-lead',
+    ],
+    features: [
+      'SAC305 alloy (3% silver)',
+      'No-clean flux',
+      '25 g pneumatic dispenser',
+      'Plunger and dispensing tip',
+    ],
+    verdict:
+      'SAC305 is the alloy most lead-free electronics are built with, so this is the paste to use when a board has to be lead-free and still hold up to handling. It asks more of your tools: it melts around 217°C, so a hot plate or hot air station has to reach and hold reflow temperatures well above that. Joints look duller than tin-lead even when they are good, which takes some getting used to. MG Chemicals includes the plunger and tip, so it is ready to dispense out of the box.',
+    roundupNote:
+      'Lead-free SAC305 with plunger and tip. The paste for boards that must be lead-free and strong; needs more heat than the others.',
+    inTheBox: ['25 g syringe of solder paste', 'Plunger', 'Dispensing tip'],
+    firstSteps:
+      'Fit the plunger and tip and let the paste reach room temperature. Dispense small dots, place parts, then heat until the paste fully flows; SAC305 needs a peak of roughly 240–250°C. Expect a satin finish rather than a mirror shine.',
+    alternatives: [
+      {
+        slug: 'chip-quik-nc191ax35-leaded-solder-paste',
+        why: 'Tin-lead paste that flows at lower heat, if lead-free is not required.',
+      },
+      {
+        slug: 'chip-quik-smdltlfpt4-low-temp-solder-paste',
+        why: 'Lead-free at 138°C, gentler on parts, with more brittle joints.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is SAC305 solder paste?',
+        answer:
+          'A lead-free alloy of tin with 3% silver and 0.5% copper. It melts at around 217–220°C and is the most common lead-free alloy in electronics.',
+      },
+      {
+        question: 'Does MG Chemicals 4900P come with a dispensing tip?',
+        answer: 'Yes. The listing includes a plunger and dispensing tip with the 25 g syringe.',
+      },
+      {
+        question: 'Do I need to clean 4900P flux residue?',
+        answer: 'It is no-clean; the listing describes the residue as non-corrosive and non-conductive.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/21rvYYNPZVL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B0FDWNMC71',
+    slug: 'wep-946d-iv-pcb-hot-plate',
+    title: 'WEP 946D IV Mini PCB Hot Plate',
+    fullTitle:
+      'WEP 946D IV 100x50mm LED PCB Hot Plate 122°F~752°F | for SMD BGA Smartphone Microcomputer Rework Reflow, 210W Small Soldering Hot Plate, ℃/℉ Digital Temperature Control',
+    brand: 'WEP',
+    category: 'accessory',
+    award: 'Best Small Hot Plate',
+    rank: 125,
+    ourScore: 8.5,
+    priceTier: '$',
+    featured: false,
+    tagline: 'A 100 × 50 mm plate for small boards and LED strips.',
+    excerpt:
+      'A 210W hot plate with a 100 × 50 mm aluminium heating area, PID control and a 122–752°F range, per the listing. Metal guards around the plate.',
+    bestFor: 'Reflowing small boards and preheating from below while you work with hot air.',
+    pros: [
+      'PID temperature control',
+      'Metal guards around the plate',
+      '°C/°F digital readout',
+      'Small enough for a crowded bench',
+    ],
+    cons: [
+      'Only 100 × 50 mm of heating area',
+      '110–127V only',
+      'No timer or reflow profile',
+    ],
+    features: [
+      '100 × 50 mm heating area',
+      '122–752°F (50–400°C)',
+      '210W',
+      'PID control, digital readout',
+    ],
+    verdict:
+      'A hot plate does two jobs on a surface-mount bench. It reflows a small board on its own, and it preheats a board from below so hot air from above needs less heat to lift a part. The 946D IV is sized for the boards most hobby projects use: a sensor breakout, an LED strip, a small controller. PID control keeps the plate where you set it, and the metal guard is a sensible touch on something this hot. For boards wider than 50 mm, look at the larger plate below.',
+    roundupNote:
+      'A compact 210W plate with PID control and a 100 × 50 mm area. Right for small boards and for preheating under hot air.',
+    firstSteps:
+      'Place the board on the plate cold, set the temperature about 20–30°C above your paste\'s melting point, and watch for the paste to turn shiny. Lift the board off with tweezers and let it cool on a heat-proof mat; do not move parts while the solder sets.',
+    alternatives: [
+      {
+        slug: 'soiiw-946c-200mm-hot-plate',
+        why: 'A 200 × 200 mm plate for full-size boards.',
+      },
+      {
+        slug: 'alientek-hp15-usb-c-hot-plate',
+        why: 'A pocket USB-C plate with a reflow mode, for tiny boards.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How big is the WEP 946D IV heating area?',
+        answer: '100 × 50 mm (3.94 × 1.97 in), per the listing.',
+      },
+      {
+        question: 'What temperature can the WEP 946D IV reach?',
+        answer: '122–752°F (50–400°C), per the listing.',
+      },
+      {
+        question: 'Can I use a hot plate with a hot air station?',
+        answer:
+          'Yes, and the listing suggests it: the plate heats the board from below while hot air works from above, which helps remove larger chips.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41wffZxh7VL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B082H12PPT',
+    slug: 'soiiw-946c-200mm-hot-plate',
+    title: 'Soiiw 946C+ 200 mm Hot Plate',
+    fullTitle:
+      '850W Soldering Hot Plate 200x200mm LED Electric Preheat Rework Station | Soiiw 110V LED Microcomputer Electric Welder Hot Plate Rework Heater for PCB Rework Phone Screen Repair Welding Lab Heating',
+    brand: 'Soiiw',
+    category: 'accessory',
+    award: 'Best Large Hot Plate',
+    rank: 126,
+    ourScore: 8.2,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'An 850W, 200 × 200 mm plate for full-size boards.',
+    excerpt:
+      'An 850W hot plate with a 200 × 200 mm aluminium plate, 30–400°C range and microcontroller temperature control, per the listing.',
+    bestFor: 'Reflowing or preheating boards too big for a mini plate.',
+    pros: [
+      '200 × 200 mm heating area',
+      '850W heater',
+      '30–400°C range',
+      'Cooling holes in the housing',
+    ],
+    cons: [
+      'Large and heavy for a hobby bench',
+      'Takes longer to heat and cool than small plates',
+      'Listing is general-purpose, not electronics-specific',
+    ],
+    features: [
+      '200 × 200 mm aluminium plate',
+      '850W',
+      '30–400°C',
+      'Microcontroller temperature control',
+    ],
+    verdict:
+      'Once a board is wider than your hand, a mini plate heats one corner while the rest stays cold. A 200 × 200 mm plate heats the whole board evenly, which is what reflow needs. This Soiiw unit has an 850W heater behind that area and a 30–400°C range, enough for any paste on this page. It is a general lab hot plate as much as an electronics tool, so it is bulky, and a big aluminium plate takes a while to cool down after use. Give it a heat-proof spot of its own.',
+    roundupNote:
+      'An 850W, 200 × 200 mm plate that heats full-size boards evenly. Bulky and slow to cool.',
+    firstSteps:
+      'Set it on a heat-proof surface with space around the vents. Heat to your target before placing the board if your paste data sheet calls for a soak, or place the board cold for a simple ramp. Never leave it on unattended; the plate stays hot long after you switch it off.',
+    alternatives: [
+      {
+        slug: 'wep-946d-iv-pcb-hot-plate',
+        why: 'A 100 × 50 mm plate that heats faster for small boards.',
+      },
+      {
+        slug: 'yihua-959d-hot-air-rework-station',
+        why: 'Hot air for single parts when a whole-board reflow is not needed.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How big is the Soiiw 946C+ plate?',
+        answer: '200 × 200 mm, per the listing.',
+      },
+      {
+        question: 'What is the temperature range of the Soiiw hot plate?',
+        answer: '30–400°C, per the listing.',
+      },
+      {
+        question: 'Can I reflow lead-free paste on this hot plate?',
+        answer: 'Its 400°C maximum is well above the roughly 240–250°C peak that SAC305 paste needs.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/412ga6SyP3L.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B0DWSVZ8N7',
+    slug: 'alientek-hp15-usb-c-hot-plate',
+    title: 'ALIENTEK HP15 USB-C Mini Hot Plate',
+    fullTitle:
+      'ALIENTEK HP15 Soldering Hot Plate,150W Heating Power, PD/QC Protocol,LCD Digital Constant Temperature 176-662°F, Reflow Soldering Station 50 X 50mm Plate',
+    brand: 'ALIENTEK',
+    category: 'accessory',
+    award: 'Best USB-C Hot Plate',
+    rank: 127,
+    ourScore: 8.3,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'A pocket hot plate with a reflow mode, powered over USB-C.',
+    excerpt:
+      'A 50 × 50 mm hot plate with up to 150W, 80–350°C, constant-temperature and reflow modes, and USB-C PD/QC or DC power, per the listing. Colour light shows the plate temperature.',
+    bestFor: 'Tiny boards, LED modules and portable kits where a mains plate is too much.',
+    pros: [
+      'Reflow mode as well as constant temperature',
+      'USB-C PD/QC or DC power',
+      'Colour light changes with temperature',
+      'Tilt detection and over-temperature protection',
+    ],
+    cons: [
+      'Only 50 × 50 mm',
+      'Full power needs a high-wattage USB-C or DC supply',
+      'Listing does not say whether a power supply is included',
+    ],
+    features: [
+      '50 × 50 mm plate',
+      '80–350°C, up to 150W',
+      'Constant and reflow modes',
+      'USB-C PD/QC and DC input',
+    ],
+    verdict:
+      'The HP15 belongs to the same family as the USB-C soldering irons that have made portable benches practical. It is small, 50 by 50 millimetres, but it does something the mains plates here do not: a reflow mode, which runs the heat up and back down instead of just holding one temperature. For small breakout boards and LED modules that is exactly what reflow needs. The colour light that changes with temperature is a good safety cue on something this easy to forget is hot. Check your power supply before you buy; 150W is more than many USB-C chargers deliver.',
+    roundupNote:
+      'A 50 × 50 mm USB-C plate with a reflow mode. Great for tiny boards; needs a strong USB-C or DC supply.',
+    firstSteps:
+      'Power it from the strongest USB-C PD supply you have, or a DC adapter, and check the power setting matches. Use reflow mode for paste on a small board, constant mode for preheating. Lift the board off with tweezers; the plate edge is close to your fingers.',
+    alternatives: [
+      {
+        slug: 'wep-946d-iv-pcb-hot-plate',
+        why: 'Twice the plate area on mains power with PID control.',
+      },
+      {
+        slug: 'soiiw-946c-200mm-hot-plate',
+        why: 'A 200 × 200 mm plate for full-size boards.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How is the ALIENTEK HP15 powered?',
+        answer: 'Per the listing, from a USB-C supply using PD or QC, or from a DC supply.',
+      },
+      {
+        question: 'What is reflow mode on the HP15?',
+        answer:
+          'A mode that runs a heating cycle for solder paste rather than holding one temperature, alongside a constant-temperature mode.',
+      },
+      {
+        question: 'How hot does the HP15 get?',
+        answer: '80–350°C (176–662°F), per the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41vOdJAINEL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
 ];

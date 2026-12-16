@@ -104,6 +104,8 @@ export const FOOTER_LINKS: { heading: string; links: { label: string; href: stri
       { label: 'Best Flush Cutters & Tweezers', href: '/best-flush-cutters-and-tweezers' },
       { label: 'Best Microscopes & Magnifiers', href: '/best-soldering-microscopes-and-magnifiers' },
       { label: 'Best Soldering Mats & ESD', href: '/best-soldering-mats-and-esd-protection' },
+      { label: 'Best Hot Air Stations', href: '/best-hot-air-rework-stations' },
+      { label: 'Best Solder Paste & Hot Plates', href: '/best-solder-paste-and-hot-plates' },
       { label: 'Best Multimeters', href: '/best-multimeters-for-electronics' },
       { label: 'Bench Power Supplies', href: '/best-bench-power-supplies' },
       { label: 'Oscilloscopes', href: '/best-oscilloscopes-for-beginners' },

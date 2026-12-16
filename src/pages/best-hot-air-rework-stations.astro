@@ -1,0 +1,216 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-hot-air-rework-stations';
+const group = accessoryGroup('hot-air');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// Hot air alone (next to an iron you own) or iron + hot air in one box.
+const jobs = [
+  { tool: 'Hot air', job: 'Add to your iron', pick: 'YIHUA 959D', does: 'Air', slug: 'yihua-959d-hot-air-rework-station' },
+  { tool: '1000W', job: 'Big-board repair', pick: 'ATTEN ST-862D', does: 'Air', slug: 'atten-st-862d-hot-air-rework-station' },
+  { tool: '2-in-1', job: 'First full bench', pick: 'YIHUA 862BD+', does: 'Both', slug: 'yihua-862bd-plus-2-in-1-rework-station' },
+  { tool: '2-in-1', job: 'Budget combo', pick: 'WEP 882D', does: 'Both', slug: 'wep-882d-hot-air-rework-soldering-station' },
+  { tool: '10 tips', job: 'Tip for every job', pick: 'YIHUA 8786D-I', does: 'Both', slug: 'yihua-8786d-i-2-in-1-rework-station' },
+  { tool: 'Presets', job: 'Repairs all day', pick: 'YIHUA 995D+', does: 'Both', slug: 'yihua-995d-plus-2-in-1-rework-station' },
+  { tool: 'Budget', job: 'Now and then', pick: 'WEP 858D', does: 'Air', slug: 'wep-858d-hot-air-rework-station' },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Soldering Accessories', url: '/best-soldering-accessories' },
+  { name: 'Best Hot Air Rework Stations', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'Do I need a hot air station to solder surface-mount parts?',
+    answer:
+      'Not to start. Parts with legs, such as SOIC chips and 0805 resistors, can be hand-soldered with a fine tip, flux and wick. Hot air becomes necessary for leadless chips (QFN), for removing parts cleanly, and for reflowing solder paste.',
+  },
+  {
+    question: 'Should I buy a 2-in-1 station or hot air on its own?',
+    answer:
+      'If you already own a soldering iron you like, buy hot air on its own and keep the iron. If you are buying your first station and expect to do surface-mount work, a 2-in-1 saves money and bench space.',
+  },
+  {
+    question: 'What temperature should I use for hot air rework?',
+    answer:
+      'Roughly 300–330°C (570–630°F) with low airflow for small passives, and 330–370°C with medium air for chips. Start low, use flux, and raise airflow before temperature. Our SMD rework guide has a starting-settings table.',
+  },
+  {
+    question: 'Can I use a heat gun from the hardware store instead?',
+    answer:
+      'For heat-shrink, yes. For rework, no: a paint-stripping heat gun moves far more air at less controlled temperatures, so it blows small parts away and overheats the board.',
+  },
+  {
+    question: 'What safety features should a hot air station have?',
+    answer:
+      'Two: an automatic cool-down when the gun is in its holder, and a cut-off that stops the heater if the air stops. The YIHUA 959D lists both, the WEP 858D lists the cool-down, and the YIHUA 8786D-I lists the cut-off. Where a listing is silent, ask the seller before you buy.',
+  },
+  {
+    question: 'Do these stations work outside the US?',
+    answer:
+      'The listings rate them for 110–127V with US plugs. Do not run them on 230V; buy the regional version instead.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Hot Air Rework Stations for Electronics (2026)',
+    description:
+      'Hot-air-only and 2-in-1 iron + hot air stations for surface-mount rework: seven picks with the temperature ranges, presets and box contents each listing states.',
+    url: PATH,
+    datePublished: '2026-12-16',
+    dateModified: '2026-12-16',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Hot Air Rework Stations for Electronics (2026)"
+  description={`${items.length} hot air rework stations for SMD work: hot air alone or 2-in-1 with an iron. Temperature ranges, presets and box contents from the listings.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-16"
+  modifiedTime="2026-12-16"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Hot Air Rework Stations for Electronics
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        A soldering iron heats one joint at a time. A hot air station heats every joint on a part at
+        once, which is how you lift a chip, fit a leadless QFN or reflow solder paste. The first
+        choice is simple: hot air on its own, next to the iron you already have, or a 2-in-1 station
+        with both. For the technique, read our
+        <a href="/guides/smd-rework-hot-air-and-reflow" class="font-semibold text-brand-600 hover:text-brand-700">SMD rework guide</a>.
+      </p>
+      <Byline updated="December 16, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: the station type, the job, and whether it is hot air only or iron + air -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="station-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="station-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">type · job · tools</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.pick}</span>
+                  </span>
+                  <span class="w-16 shrink-0 text-right text-xs leading-tight text-ink-500">
+                    Tools
+                    <span class="block text-sm font-semibold text-ink-800">{j.does}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          "Air" is hot air only. "Both" adds a soldering iron in the same station.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The stations, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose a hot air rework station</h2>
+      <h3>What the listings state</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[620px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Station</th><th scope="col" class="px-4 py-3">Type</th><th scope="col" class="px-4 py-3">Hot air range</th><th scope="col" class="px-4 py-3">Presets</th><th scope="col" class="px-4 py-3">Tips / nozzles</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">YIHUA 959D</th><td class="px-4 py-3">Hot air</td><td class="px-4 py-3">212–932°F</td><td class="px-4 py-3">3</td><td class="px-4 py-3">Not stated</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">ATTEN ST-862D</th><td class="px-4 py-3">Hot air, 1000W</td><td class="px-4 py-3">100–480°C</td><td class="px-4 py-3">3</td><td class="px-4 py-3">5 nozzles</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">YIHUA 862BD+</th><td class="px-4 py-3">2-in-1</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">None</td><td class="px-4 py-3">5 tips, 4 nozzles</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">WEP 882D</th><td class="px-4 py-3">2-in-1</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">None</td><td class="px-4 py-3">5 tips, 3 nozzles</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">YIHUA 8786D-I</th><td class="px-4 py-3">2-in-1</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">None</td><td class="px-4 py-3">10 tips, 4 nozzles</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">YIHUA 995D+</th><td class="px-4 py-3">2-in-1</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">3</td><td class="px-4 py-3">Not stated</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">WEP 858D</th><td class="px-4 py-3">Hot air</td><td class="px-4 py-3">212–932°F</td><td class="px-4 py-3">None</td><td class="px-4 py-3">4 extra nozzles</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Hobby rework rarely needs more than about 400°C, so every range above is enough. What
+        separates the stations is airflow you can control, presets, and what comes in the box. Where
+        a listing leaves a figure out, the table says so rather than guessing.
+      </p>
+      <h3>Hot air alone, or iron and hot air together?</h3>
+      <p>
+        If your iron is good, keep it and add hot air on its own: the
+        <a href="/reviews/yihua-959d-hot-air-rework-station">YIHUA 959D</a> or, for occasional use,
+        the <a href="/reviews/wep-858d-hot-air-rework-station">WEP 858D</a>. If you are buying your
+        first real station and plan to work with surface-mount parts, a 2-in-1 gets you both for less
+        than two separate units. Compare irons on their own in our
+        <a href="/best-soldering-stations">soldering station rankings</a>.
+      </p>
+      <h3>Watts and airflow</h3>
+      <p>
+        More watts do not mean hotter air; the station still holds the temperature you set. They
+        mean the air stays at that temperature when a big board pulls heat away. That is why repair
+        shops buy 1000W stations like the
+        <a href="/reviews/atten-st-862d-hot-air-rework-station">ATTEN ST-862D</a>. For kits and
+        practice boards, the smaller stations here are plenty. Airflow matters as much as heat: too
+        much and small parts blow away, too little and the joint never melts.
+      </p>
+      <h3>What else you will need</h3>
+      <p>
+        Hot air does not work dry. Add <a href="/best-flux-for-soldering">flux</a> under every part,
+        fine <a href="/best-flush-cutters-and-tweezers">tweezers</a> to place and lift parts, and a
+        <a href="/best-soldering-mats-and-esd-protection">heat-proof mat</a>. To reflow a whole board,
+        pair the station with solder paste and a hot plate from our
+        <a href="/best-solder-paste-and-hot-plates">solder paste and hot plate list</a>.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these stations. Temperature ranges, presets, safety features and box
+        contents on this page come from the listings. We picked stations whose listings state real
+        figures or safety features, and covered both hot-air-only and 2-in-1 layouts. Our <a href="/how-we-rank">ranking method</a> explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

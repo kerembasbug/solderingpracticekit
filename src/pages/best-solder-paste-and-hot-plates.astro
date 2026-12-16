@@ -1,0 +1,212 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-solder-paste-and-hot-plates';
+const group = accessoryGroup('paste-plates');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// Reflow needs two things: paste on the pads and even heat under the board.
+const jobs = [
+  { tool: '138°C', job: 'Learning reflow', pick: 'Chip Quik low-temp', does: 'Paste', slug: 'chip-quik-smdltlfpt4-low-temp-solder-paste' },
+  { tool: '63/37', job: 'Easiest joints', pick: 'Chip Quik NC191', does: 'Paste', slug: 'chip-quik-nc191ax35-leaded-solder-paste' },
+  { tool: 'SAC305', job: 'Must be lead-free', pick: 'MG Chemicals 4900P', does: 'Paste', slug: 'mg-chemicals-4900p-sac305-solder-paste' },
+  { tool: '30 g', job: 'Cheap practice', pick: 'Wonderway Sn42/Bi58', does: 'Paste', slug: 'wonderway-sn42-bi58-solder-paste-30g' },
+  { tool: '100×50', job: 'Small boards', pick: 'WEP 946D IV', does: 'Heat', slug: 'wep-946d-iv-pcb-hot-plate' },
+  { tool: 'USB-C', job: 'Tiny boards', pick: 'ALIENTEK HP15', does: 'Heat', slug: 'alientek-hp15-usb-c-hot-plate' },
+  { tool: '200 mm', job: 'Full-size boards', pick: 'Soiiw 946C+', does: 'Heat', slug: 'soiiw-946c-200mm-hot-plate' },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Soldering Accessories', url: '/best-soldering-accessories' },
+  { name: 'Best Solder Paste & Hot Plates', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'What is solder paste used for?',
+    answer:
+      'Surface-mount soldering by reflow. Tiny balls of solder are mixed into flux; you put a dot on each pad, place the parts, and heat the board until the paste melts and every joint forms at once.',
+  },
+  {
+    question: 'Which solder paste is best for beginners?',
+    answer:
+      'A low-temperature paste such as Sn42/Bi58, which melts at 138°C. It is gentle on parts and boards and works with small hot plates. Its joints are more brittle, so switch to tin-lead or SAC305 for boards that get handled hard.',
+  },
+  {
+    question: 'Can I use solder paste with a soldering iron?',
+    answer:
+      'You can, but it is messy: the flux spits and the solder balls up. Paste is made for hot air and hot plates. With an iron, solder wire and a little flux work better.',
+  },
+  {
+    question: 'How do I store solder paste?',
+    answer:
+      'Most makers recommend refrigeration with the cap on, and letting the syringe reach room temperature before opening so moisture does not condense inside. Check the data sheet for your paste; shelf life is usually measured in months.',
+  },
+  {
+    question: 'What hot plate temperature do I need for reflow?',
+    answer:
+      'About 20–40°C above the paste melting point at the peak: around 160–180°C for 138°C paste, 210–230°C for 63/37, and 240–250°C for SAC305. Every plate here reaches those.',
+  },
+  {
+    question: 'Hot plate or hot air for reflow?',
+    answer:
+      'A hot plate reflows a whole small board evenly; hot air is better for one part at a time. Many benches use both: the plate preheats from below while hot air works from above.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Solder Paste and PCB Hot Plates (2026)',
+    description:
+      'Solder paste by alloy (low-temperature, tin-lead, SAC305) and PCB hot plates by board size: seven picks with the melting points and plate sizes each listing states.',
+    url: PATH,
+    datePublished: '2026-12-16',
+    dateModified: '2026-12-16',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Solder Paste & PCB Hot Plates for Reflow (2026)"
+  description={`${items.length} picks for reflow soldering: solder paste by alloy and melting point, and PCB hot plates by board size. Figures from the listings.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-16"
+  modifiedTime="2026-12-16"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Solder Paste and PCB Hot Plates
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        Reflow soldering needs two things: paste on the pads and even heat under the board. Get the
+        paste right and the heat does the rest, every joint at once. This page picks four pastes by
+        alloy and three hot plates by board size. New to surface-mount work? Start with our
+        <a href="/guides/smd-rework-hot-air-and-reflow" class="font-semibold text-brand-600 hover:text-brand-700">hot air and reflow guide</a>.
+      </p>
+      <Byline updated="December 16, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: the alloy or plate size, the job, and whether it is paste or heat -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="paste-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="paste-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">spec · job · role</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.pick}</span>
+                  </span>
+                  <span class="w-16 shrink-0 text-right text-xs leading-tight text-ink-500">
+                    Role
+                    <span class="block text-sm font-semibold text-ink-800">{j.does}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          Pick the paste first. Its melting point decides how hot the plate has to get.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The pastes and plates, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose solder paste and a hot plate</h2>
+      <h3>Solder paste alloys compared</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[620px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Alloy</th><th scope="col" class="px-4 py-3">Melts at</th><th scope="col" class="px-4 py-3">Joint</th><th scope="col" class="px-4 py-3">Lead-free</th><th scope="col" class="px-4 py-3">Pick here</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Sn42/Bi58 (+Ag)</th><td class="px-4 py-3">138°C</td><td class="px-4 py-3">More brittle</td><td class="px-4 py-3">Yes</td><td class="px-4 py-3">Chip Quik low-temp, Wonderway</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Sn63/Pb37</th><td class="px-4 py-3">183°C</td><td class="px-4 py-3">Strong, shiny</td><td class="px-4 py-3">No</td><td class="px-4 py-3">Chip Quik NC191</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">SAC305</th><td class="px-4 py-3">About 217–220°C</td><td class="px-4 py-3">Strong, satin</td><td class="px-4 py-3">Yes</td><td class="px-4 py-3">MG Chemicals 4900P</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Melting points are properties of the alloy. A low melting point protects parts, connectors
+        and the board itself, which is why 138°C paste is the friendliest way to learn. The cost is
+        strength: bismuth joints crack more easily when a board is bent or dropped. For something
+        that will be handled, carried or vibrated, use tin-lead or SAC305.
+      </p>
+      <h3>Powder size: what T4 means</h3>
+      <p>
+        The "T" number is the size of the solder balls in the paste. T3 is common for stencil
+        printing; T4 is finer and dispenses cleanly from a syringe onto small pads. Every paste on
+        this page is T4 or does not say, and T4 is the safe choice for hand dispensing.
+      </p>
+      <h3>Choosing a hot plate by board size</h3>
+      <p>
+        The plate should be larger than the board, or the edges stay cold while the middle
+        overheats. The <a href="/reviews/alientek-hp15-usb-c-hot-plate">ALIENTEK HP15</a> covers
+        50 × 50 mm, the <a href="/reviews/wep-946d-iv-pcb-hot-plate">WEP 946D IV</a> 100 × 50 mm, and
+        the <a href="/reviews/soiiw-946c-200mm-hot-plate">Soiiw 946C+</a> 200 × 200 mm. Small plates
+        heat and cool faster; big ones take patience and space. For lifting one part from a large
+        board, a <a href="/best-hot-air-rework-stations">hot air station</a> is the better tool, and
+        a plate underneath helps it.
+      </p>
+      <h3>A first reflow, step by step</h3>
+      <ol>
+        <li>Clean the board with <a href="/guides/how-to-clean-a-circuit-board">isopropyl alcohol</a>.</li>
+        <li>Dispense a small dot of paste on each pad; less than you think.</li>
+        <li>Place the parts with <a href="/best-flush-cutters-and-tweezers">tweezers</a>.</li>
+        <li>Put the board on the cold plate and heat to about 30°C above the paste's melting point.</li>
+        <li>Watch the paste turn from grey to shiny, wait a few seconds, then switch off.</li>
+        <li>Lift the board off once the solder has set and inspect under a <a href="/best-soldering-microscopes-and-magnifiers">magnifier</a>.</li>
+      </ol>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these products. Alloys, melting points, plate sizes and power figures
+        come from the listings; general alloy properties are standard metallurgy. We picked one paste
+        for each alloy family plus a budget option, and one plate for each board size. Our
+        <a href="/how-we-rank">ranking method</a> explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>
