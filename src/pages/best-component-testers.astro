@@ -1,0 +1,220 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { TEST_GEAR_GROUPS } from '@/data/testGear';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-component-testers';
+const group = TEST_GEAR_GROUPS.find((g) => g.key === 'component-testers')!;
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// What the tester is, the job, and whether parts must come off the board.
+const jobs = [
+  { tool: 'Tester', job: 'Unknown parts', pick: 'FNIRSI LCR-P1', does: 'Off', slug: 'fnirsi-lcr-p1-transistor-tester' },
+  { tool: 'LCR', job: 'Exact L and C', pick: 'FNIRSI LC1020E', does: 'Off', slug: 'fnirsi-lc1020e-lcr-meter' },
+  { tool: 'Tweezer', job: 'Tiny SMD parts', pick: 'FNIRSI LCR-ST1', does: 'On', slug: 'fnirsi-lcr-st1-lcr-tweezers' },
+  { tool: 'ESR', job: 'Repair work', pick: 'Atlas ESR70', does: 'On', slug: 'atlas-esr70-capacitor-esr-meter' },
+  { tool: 'Budget', job: 'First tester', pick: 'diymore LCR-TC1', does: 'Off', slug: 'diymore-lcr-tc1-transistor-tester' },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Electronics Workbench', url: '/electronics-workbench-essentials' },
+  { name: 'Best Component Testers', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'What is the difference between a component tester and an LCR meter?',
+    answer:
+      'A component tester identifies a part, draws its pinout and gives its main values at a fixed test signal. An LCR meter measures inductance, capacitance and resistance at frequencies you choose, with secondary readings such as ESR, Q and D. Testers are faster for sorting; LCR meters are more accurate.',
+  },
+  {
+    question: 'Do I need a component tester if I have a multimeter?',
+    answer:
+      'Not for building kits. It earns its place when you salvage parts, sort a drawer of unmarked components, or need to know which leg of a transistor is which. A multimeter cannot identify a MOSFET or measure an inductor.',
+  },
+  {
+    question: 'Can I test components without removing them from the board?',
+    answer:
+      'Clamp-type testers need the part removed. Tweezers and ESR meters can measure on a powered-off board, but other parts in parallel can change the reading. Lift one end if a value looks wrong.',
+  },
+  {
+    question: 'What is ESR and why does it matter?',
+    answer:
+      'Equivalent series resistance is a capacitor\'s small internal resistance. It rises as electrolytic capacitors age, and a high ESR is one of the most common reasons old power supplies and amplifiers fail, even when the capacitance still reads normal.',
+  },
+  {
+    question: 'Is it safe to test capacitors?',
+    answer:
+      'Discharge them first. Large power-supply capacitors can hold a dangerous charge after the power is off. The FNIRSI LCR-P1 lists automatic discharge on insertion to protect itself, but that does not make a charged capacitor safe to handle.',
+  },
+  {
+    question: 'Which tester should a beginner buy?',
+    answer:
+      'A clamp-type tester such as the FNIRSI LCR-P1 or diymore LCR-TC1. They identify the part for you, which also teaches you what each part is.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Component Testers and LCR Meters (2026)',
+    description:
+      'Transistor testers, an LCR meter, LCR tweezers and a capacitor ESR meter: five picks with the test frequencies, ranges and part types each listing states.',
+    url: PATH,
+    datePublished: '2026-12-16',
+    dateModified: '2026-12-16',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Component Testers and LCR Meters (2026)"
+  description={`${items.length} component testers compared: transistor testers, an LCR meter, SMD tweezers and an ESR meter. Ranges and part types from the listings.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-16"
+  modifiedTime="2026-12-16"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Component Testers and LCR Meters
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        A multimeter checks a circuit. A component tester checks the parts: it names an unmarked
+        transistor, finds which leg is which, measures an inductor and tells you whether a capacitor
+        has dried out. There are four kinds, and the right one depends on the job, from sorting a
+        parts drawer to repairing an old amplifier. If you do not own a meter yet, start with our
+        <a href="/best-multimeters-for-electronics" class="font-semibold text-brand-600 hover:text-brand-700">multimeter list</a>.
+      </p>
+      <Byline updated="December 16, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: tester type, the job, and whether the part can stay on the board -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="tester-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="tester-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">type · job · board</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.pick}</span>
+                  </span>
+                  <span class="w-16 shrink-0 text-right text-xs leading-tight text-ink-500">
+                    Board
+                    <span class="block text-sm font-semibold text-ink-800">{j.does}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          "Off" means the part must come off the board. "On" can measure on a powered-off board, with care.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The testers, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose a component tester</h2>
+      <h3>What the listings state</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[620px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Tester</th><th scope="col" class="px-4 py-3">Type</th><th scope="col" class="px-4 py-3">Identifies transistors</th><th scope="col" class="px-4 py-3">Test frequency</th><th scope="col" class="px-4 py-3">Power</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">FNIRSI LCR-P1</th><td class="px-4 py-3">Clamp tester</td><td class="px-4 py-3">Yes</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">300 mAh, USB-C</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">FNIRSI LC1020E</th><td class="px-4 py-3">LCR meter</td><td class="px-4 py-3">No</td><td class="px-4 py-3">100 Hz–100 kHz (5)</td><td class="px-4 py-3">3000 mAh, USB-C</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">FNIRSI LCR-ST1</th><td class="px-4 py-3">LCR tweezers</td><td class="px-4 py-3">No</td><td class="px-4 py-3">100 Hz, 1 kHz, 10 kHz</td><td class="px-4 py-3">Rechargeable</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Atlas ESR70</th><td class="px-4 py-3">ESR meter</td><td class="px-4 py-3">No</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">Not stated</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">diymore LCR-TC1</th><td class="px-4 py-3">Clamp tester</td><td class="px-4 py-3">Yes</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">Built-in lithium</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Where a listing leaves a figure out, the table says so rather than guessing. The two clamp
+        testers are the ones that tell you what a part is; the other three assume you know and
+        measure it more precisely.
+      </p>
+      <h3>Clamp tester: for parts you cannot identify</h3>
+      <p>
+        Drop a part in the clamp, press one button, and the screen shows what it is, its pinout and
+        its main values. Any leg can go in any slot. This is the tool for salvaged parts, mixed
+        drawers and the three-legged part with the markings worn off. The
+        <a href="/reviews/fnirsi-lcr-p1-transistor-tester">FNIRSI LCR-P1</a> adds an SMD seat and
+        USB-C; the <a href="/reviews/diymore-lcr-tc1-transistor-tester">diymore LCR-TC1</a> does the
+        core job for less.
+      </p>
+      <h3>LCR meter: for exact values</h3>
+      <p>
+        Capacitors and inductors change value with frequency, and the number printed on a part was
+        measured at one specific frequency. An LCR meter lets you test at that frequency and shows a
+        second reading, such as ESR or Q, beside the value. The
+        <a href="/reviews/fnirsi-lc1020e-lcr-meter">FNIRSI LC1020E</a> offers five frequencies and
+        Kelvin jacks for low values.
+      </p>
+      <h3>Tweezers: for surface-mount parts</h3>
+      <p>
+        Chip resistors and capacitors are too small for a clamp or two probes. LCR tweezers are the
+        meter and the probe in one. They pair naturally with
+        <a href="/best-hot-air-rework-stations">hot air rework</a>: lift a suspect part, pinch it,
+        read it.
+      </p>
+      <h3>ESR meter: for repair</h3>
+      <p>
+        Dried-out electrolytic capacitors are the most common failure in old power supplies, amps
+        and monitors. A dedicated meter such as the
+        <a href="/reviews/atlas-esr70-capacitor-esr-meter">Atlas ESR70</a> measures the one figure
+        that gives them away, with fine resolution and audible alerts. Pair it with a good
+        <a href="/best-desoldering-tools">desoldering tool</a> to swap the bad ones.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these testers. Part types, ranges, test frequencies and power details
+        on this page come from the listings. We picked one strong option for each of the four kinds
+        of tester, plus a budget clamp tester, and left out models whose listings give no
+        specifications. Our <a href="/how-we-rank">ranking method</a> explains the scores. For the
+        rest of the bench, see <a href="/electronics-workbench-essentials">electronics workbench essentials</a>.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

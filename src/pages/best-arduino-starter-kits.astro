@@ -1,0 +1,217 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-arduino-starter-kits';
+const group = accessoryGroup('arduino-kits');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+// Who the kit is for, and how the lessons are delivered.
+const jobs = [
+  { tool: 'UNO R3', job: 'Most people', pick: 'ELEGOO Most Complete', does: 'PDF', slug: 'elegoo-uno-r3-most-complete-starter-kit' },
+  { tool: 'Official', job: 'Learn from a book', pick: 'Arduino Starter Kit', does: 'Book', slug: 'arduino-official-starter-kit-k000007' },
+  { tool: 'UNO R4', job: 'Wi-Fi projects', pick: 'ELEGOO R4 WiFi', does: 'Online', slug: 'elegoo-uno-r4-wifi-super-starter-kit' },
+  { tool: 'UNO R3', job: 'Family or club', pick: 'ELEGOO Super', does: 'PDF', slug: 'elegoo-uno-r3-super-starter-kit' },
+  { tool: '3-in-1', job: 'Learn by video', pick: 'SunFounder Ultimate', does: 'Video', slug: 'sunfounder-3-in-1-ultimate-starter-kit' },
+  { tool: 'Robot', job: 'Next project', pick: 'ELEGOO Robot Car V4', does: 'PDF', slug: 'elegoo-smart-robot-car-kit-v4' },
+  { tool: 'Budget', job: 'Just trying it', pick: 'ELEGOO Basic', does: 'PDF', slug: 'elegoo-uno-r3-basic-starter-kit' },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: 'Home', url: '/' },
+  { name: 'Best Arduino Starter Kits', url: PATH },
+];
+
+const faqs = [
+  {
+    question: 'What is the best Arduino starter kit for beginners?',
+    answer:
+      'For most beginners, the ELEGOO UNO R3 Most Complete Starter Kit: 200+ parts, 30+ lessons and the modules people want after the basics. If you want the original board and a printed book, choose the official Arduino Starter Kit.',
+  },
+  {
+    question: 'Is ELEGOO as good as a real Arduino?',
+    answer:
+      'For learning, it works the same way: ELEGOO boards are programmed in the same Arduino IDE and run the same code. The official board costs more, and part of that supports the open-source Arduino project.',
+  },
+  {
+    question: 'Do Arduino starter kits need soldering?',
+    answer:
+      'No. Every kit here uses a solderless breadboard and plug-in modules. Soldering comes in later, when you want a project to last; our beginner soldering guide covers the first joints.',
+  },
+  {
+    question: 'Should I get an UNO R3 or UNO R4 kit?',
+    answer:
+      'R3 matches most tutorials, books and videos online. R4 is faster and the WiFi version adds wireless, which you will want for connected projects. Either is a fine first board.',
+  },
+  {
+    question: 'What age is an Arduino starter kit for?',
+    answer:
+      'Most listings suit teens and adults working alone. Younger children can start with help, or with a kit that supports Scratch blocks, such as the SunFounder 3-in-1. Check each listing\'s age note.',
+  },
+  {
+    question: 'Do I need anything else to start?',
+    answer:
+      'A computer with the free Arduino IDE and a free USB port. A basic multimeter helps when a circuit does not behave, and a soldering iron comes in once you want permanent builds.',
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: 'The Best Arduino Starter Kits for Beginners (2026)',
+    description:
+      'Seven Arduino starter kits, from the official kit to ELEGOO, SunFounder and a robot car, with the parts, lesson counts and board versions each listing states.',
+    url: PATH,
+    datePublished: '2026-12-16',
+    dateModified: '2026-12-16',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Arduino Starter Kits for Beginners (2026)"
+  description={`${items.length} Arduino starter kits compared: official Arduino, ELEGOO, SunFounder and a robot car. Parts, lessons and board versions from the listings.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-16"
+  modifiedTime="2026-12-16"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Arduino Starter Kits for Beginners
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        An Arduino kit teaches the other half of electronics: making a circuit do something because
+        you told it to in code. A good starter kit has a board, a breadboard, enough parts for a few
+        dozen projects and lessons that build on each other. The two choices that matter are the
+        board (classic UNO R3 or the newer R4) and how you like to learn: PDF, printed book or video.
+        No soldering needed to start.
+      </p>
+      <Byline updated="December 16, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <!-- Job card: board, who it is for, and how the lessons are delivered -->
+    <section class="mt-12 max-w-3xl" aria-labelledby="kit-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="kit-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the learner</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">for · lessons</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.pick}</span>
+                  </span>
+                  <span class="w-16 shrink-0 text-right text-xs leading-tight text-ink-500">
+                    Lessons
+                    <span class="block text-sm font-semibold text-ink-800">{j.does}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          "Online" means web tutorials; "Video" adds video courses. ELEGOO and SunFounder boards are Arduino-compatible, not made by Arduino.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The kits, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose an Arduino starter kit</h2>
+      <h3>What the listings state</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[620px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Kit</th><th scope="col" class="px-4 py-3">Board</th><th scope="col" class="px-4 py-3">Projects</th><th scope="col" class="px-4 py-3">Parts</th><th scope="col" class="px-4 py-3">Lessons</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">ELEGOO Most Complete</th><td class="px-4 py-3">ELEGOO UNO R3</td><td class="px-4 py-3">30+</td><td class="px-4 py-3">200+</td><td class="px-4 py-3">PDF</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Arduino Starter Kit</th><td class="px-4 py-3">Original Arduino</td><td class="px-4 py-3">12</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">Printed book</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">ELEGOO R4 WiFi</th><td class="px-4 py-3">ELEGOO UNO R4 WiFi</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">200+</td><td class="px-4 py-3">Online</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">ELEGOO Super</th><td class="px-4 py-3">ELEGOO UNO R3</td><td class="px-4 py-3">22+</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">PDF</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">SunFounder 3-in-1</th><td class="px-4 py-3">Compatible Uno</td><td class="px-4 py-3">87</td><td class="px-4 py-3">192 items</td><td class="px-4 py-3">Online + video</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">ELEGOO Robot Car V4</th><td class="px-4 py-3">ELEGOO UNO R3 + ESP32 camera</td><td class="px-4 py-3">1 car</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">Tutorial</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">ELEGOO Basic</th><td class="px-4 py-3">ELEGOO UNO R3</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">Basic set</td><td class="px-4 py-3">PDF</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Part counts are not the whole story. A kit with 200 parts and no clear lessons teaches less
+        than one with 60 parts and a good path through them. Where a listing leaves a figure out, the
+        table says so rather than guessing.
+      </p>
+      <h3>Official Arduino or a compatible board?</h3>
+      <p>
+        Arduino is open-source, so other makers can build boards that run the same code. ELEGOO and
+        SunFounder do that, and pack more parts for the money. The
+        <a href="/reviews/arduino-official-starter-kit-k000007">official kit</a> costs more and has
+        fewer parts, but its printed book is the best-written introduction here, and buying it
+        supports the project behind the free software you will use either way.
+      </p>
+      <h3>UNO R3 or UNO R4?</h3>
+      <p>
+        The R3 is the classic 8-bit board that nearly every beginner tutorial was written for. The
+        R4 is faster, uses USB-C, and the WiFi version adds wireless and a small LED matrix. If you
+        expect to build things that talk to your phone or the internet, start with the
+        <a href="/reviews/elegoo-uno-r4-wifi-super-starter-kit">ELEGOO R4 WiFi kit</a>. Otherwise R3
+        keeps every tutorial a perfect match.
+      </p>
+      <h3>From breadboard to soldered project</h3>
+      <p>
+        Breadboards are for learning; a soldered board is for keeping. When a project works and you
+        want it to last, move it to perfboard with a soldering iron. Our
+        <a href="/guides/how-to-solder-for-beginners">beginner soldering guide</a> covers the first
+        joints, and the <a href="/best-soldering-project-kits">soldering project kits</a> make good
+        practice before you solder your own design. A
+        <a href="/best-multimeters-for-electronics">multimeter</a> and our guide to
+        <a href="/guides/how-to-read-a-schematic">reading a schematic</a> help when a circuit does
+        not behave.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these kits. Board versions, part counts, lesson formats and box
+        contents on this page come from the listings. We picked kits whose listings state what is in
+        the box and how the lessons work, and covered official, compatible, R4 and robot options.
+        Our <a href="/how-we-rank">ranking method</a> explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

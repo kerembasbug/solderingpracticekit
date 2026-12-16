@@ -164,6 +164,20 @@ export const ACCESSORY_GROUPS = [
     ],
   },
   {
+    key: 'arduino-kits',
+    label: 'Arduino Starter Kits',
+    href: '/best-arduino-starter-kits',
+    slugs: [
+      'elegoo-uno-r3-most-complete-starter-kit',
+      'arduino-official-starter-kit-k000007',
+      'elegoo-uno-r4-wifi-super-starter-kit',
+      'elegoo-uno-r3-super-starter-kit',
+      'sunfounder-3-in-1-ultimate-starter-kit',
+      'elegoo-smart-robot-car-kit-v4',
+      'elegoo-uno-r3-basic-starter-kit',
+    ],
+  },
+  {
     key: 'essentials',
     label: 'Soldering Accessories',
     href: '/best-soldering-accessories',

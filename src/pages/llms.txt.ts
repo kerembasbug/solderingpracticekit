@@ -64,6 +64,8 @@ ${SITE.name} is an independent review and buying-guide site for soldering practi
 - [Electronics Workbench Essentials](${origin}/electronics-workbench-essentials): Which test and bench tools to buy after a soldering iron, and in what order.
 - [Best Multimeters for Electronics](${origin}/best-multimeters-for-electronics): Budget to professional multimeters for soldering and hobby electronics.
 - [Best Bench Power Supplies](${origin}/best-bench-power-supplies): Current-limited adjustable supplies for safely powering new builds.
+- [Best Component Testers and LCR Meters](${origin}/best-component-testers): Transistor testers, an LCR meter, SMD tweezers and a capacitor ESR meter, by the job.
+- [Best Arduino Starter Kits](${origin}/best-arduino-starter-kits): Official Arduino, ELEGOO and SunFounder starter kits and a robot car, by how you like to learn.
 - [Best Oscilloscopes for Beginners](${origin}/best-oscilloscopes-for-beginners): Handheld and benchtop scopes for hobby electronics debugging.
 - [All Reviews](${origin}/reviews): Every individual product review.
 

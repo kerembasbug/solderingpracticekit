@@ -108,6 +108,8 @@ export const FOOTER_LINKS: { heading: string; links: { label: string; href: stri
       { label: 'Best Solder Paste & Hot Plates', href: '/best-solder-paste-and-hot-plates' },
       { label: 'Best Multimeters', href: '/best-multimeters-for-electronics' },
       { label: 'Bench Power Supplies', href: '/best-bench-power-supplies' },
+      { label: 'Best Component Testers', href: '/best-component-testers' },
+      { label: 'Best Arduino Starter Kits', href: '/best-arduino-starter-kits' },
       { label: 'Oscilloscopes', href: '/best-oscilloscopes-for-beginners' },
       { label: 'Guides & How-Tos', href: '/guides' },
       { label: 'Calculators & Charts', href: '/tools' },

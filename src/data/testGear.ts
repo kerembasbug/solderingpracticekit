@@ -33,6 +33,18 @@ export const TEST_GEAR_GROUPS = [
       'wanptek-tps-c3010h-bench-power-supply',
     ],
   },
+  {
+    key: 'component-testers',
+    label: 'Component Testers & LCR Meters',
+    href: '/best-component-testers',
+    slugs: [
+      'fnirsi-lcr-p1-transistor-tester',
+      'fnirsi-lc1020e-lcr-meter',
+      'fnirsi-lcr-st1-lcr-tweezers',
+      'atlas-esr70-capacitor-esr-meter',
+      'diymore-lcr-tc1-transistor-tester',
+    ],
+  },
 ] as const;
 
 export function testGearGroupFor(slug: string) {

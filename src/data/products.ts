@@ -9489,4 +9489,871 @@ export const PRODUCTS: Product[] = [
     imageHeight: 500,
     updatedAt: '2026-12-16',
   },
+  // ---- Wave 5 (16 Dec 2026): Arduino starter kits ----
+  {
+    asin: 'B01CZTLHGE',
+    slug: 'elegoo-uno-r3-most-complete-starter-kit',
+    title: 'ELEGOO UNO R3 Most Complete Starter Kit',
+    fullTitle:
+      'ELEGOO UNO R3 Project Most Complete Starter Kit, Compatible with Arduino | 63 Items, 200+ Components, 30+ Guided Projects, PDF Tutorial, Organized Storage, STEM and DIY Circuit Building',
+    brand: 'ELEGOO',
+    category: 'accessory',
+    award: 'Best Arduino Starter Kit',
+    rank: 128,
+    ourScore: 9.0,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'More than 200 parts and 30+ lessons, in a case that keeps them sorted.',
+    excerpt:
+      'An Arduino-compatible UNO R3 kit with 200+ components across 63 types, 30+ guided projects, a PDF tutorial and a 9V power supply, per the listing. No soldering needed.',
+    bestFor: 'A beginner who wants one kit that covers sensors, displays, motors and RFID.',
+    pros: [
+      '200+ components, 63 types',
+      'RFID, real-time clock, LCD, servo and stepper included',
+      'Storage case with a small-parts box',
+      '9V supply, battery and USB cable in the box',
+    ],
+    cons: [
+      'ELEGOO board, not an original Arduino',
+      'Tutorial is a PDF, not a printed book',
+      'More parts than a first weekend needs',
+    ],
+    features: [
+      'ELEGOO UNO R3 controller',
+      '30+ guided projects',
+      'Solderless breadboard and pre-soldered modules',
+      '9V 1A supply, breadboard power module',
+    ],
+    verdict:
+      'The kit that has become the default answer to "which Arduino kit should I buy?", and the parts list explains why. Beyond the LEDs and buttons every kit has, it carries the modules people want to try next: an RFID reader, a real-time clock, an LCD, a motion sensor, an ultrasonic distance sensor, a servo and a stepper motor. Thirty-plus lessons walk through them. The board is ELEGOO\'s own UNO R3, programmed in the normal Arduino IDE. Everything plugs into a breadboard, so you can learn circuits and code before you ever pick up an iron, and the case keeps 200 small parts from ending up in a drawer.',
+    roundupNote:
+      'The best all-round starter: 200+ parts, 30+ lessons and the modules people want next (RFID, clock, LCD, motors). An ELEGOO board, not an original Arduino.',
+    inTheBox: [
+      'ELEGOO UNO R3 board and USB cable',
+      '200+ components across 63 types',
+      'Breadboard and jumper wires',
+      '9V 1A power supply, breadboard power module, 9V battery',
+      'Storage case and small-parts box',
+    ],
+    firstSteps:
+      'Install the Arduino IDE, download ELEGOO\'s tutorial and code for this kit, select "Arduino Uno" and the right port, and upload the Blink example before wiring anything. Then follow the lessons in order; the early ones teach the breadboard rows that every later project depends on.',
+    alternatives: [
+      {
+        slug: 'elegoo-uno-r3-super-starter-kit',
+        why: 'Fewer parts and 22+ lessons, if you want a smaller first kit.',
+      },
+      {
+        slug: 'arduino-official-starter-kit-k000007',
+        why: 'An original Arduino board and a printed projects book.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the ELEGOO Most Complete kit work with the Arduino IDE?',
+        answer: 'Yes. The listing says the ELEGOO UNO R3 board is programmed with the Arduino IDE using the included tutorial and example code.',
+      },
+      {
+        question: 'Do I need to solder anything?',
+        answer: 'No. The listing describes pre-soldered modules and a solderless breadboard.',
+      },
+      {
+        question: 'How many projects are in the ELEGOO Most Complete Starter Kit?',
+        answer: 'More than 30 guided projects, per the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/61zD-TeluHL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B009UKZV0A',
+    slug: 'arduino-official-starter-kit-k000007',
+    title: 'Official Arduino Starter Kit (K000007)',
+    fullTitle:
+      'Official Arduino Starter Kit [K000007] - 12 DIY Projects with Electronic Components & English Projects Book - Original Kit from Italy',
+    brand: 'Arduino',
+    category: 'accessory',
+    award: 'Best Official Kit',
+    rank: 129,
+    ourScore: 8.9,
+    priceTier: '$$$',
+    featured: false,
+    tagline: 'The original kit, with a printed book that teaches the ideas, not just the wiring.',
+    excerpt:
+      'Arduino\'s own starter kit: an original board, components and a printed English projects book with 12 projects, per the listing.',
+    bestFor: 'Learners and classrooms who want the official board and a printed, step-by-step book.',
+    pros: [
+      'Original Arduino board and parts',
+      'Printed projects book',
+      'Projects explain the concepts as they go',
+      'Sold by Arduino',
+    ],
+    cons: [
+      'Costs more than kits with more parts',
+      'Only 12 projects',
+      'Listing gives a 30-day defect warranty',
+    ],
+    features: [
+      'Original Arduino board',
+      '12 projects',
+      'Printed English projects book',
+      'Component set for all 12 projects',
+    ],
+    verdict:
+      'The official kit costs more than the clones and has fewer parts, so why buy it? Two reasons. The book is the best part: a printed, illustrated guide that explains why each circuit works before it asks you to build it, which suits people who learn better from paper than from a PDF on a second screen. And buying the original supports the people who make the Arduino software you will use either way. For a classroom, a gift or a learner who wants the real thing, it is the kit. For the most parts per dollar, ELEGOO wins.',
+    roundupNote:
+      'The original board and a printed book that explains the ideas. Fewer parts than the clones, for more money; buy it for the book and the board.',
+    inTheBox: ['Original Arduino board', 'Components for 12 projects', 'Printed English projects book'],
+    firstSteps:
+      'Read the book\'s introduction chapters before Project 1; they cover the breadboard, Ohm\'s law and how to read a schematic. Install the Arduino IDE, connect the board and run Blink to check the connection, then work through the projects in order.',
+    alternatives: [
+      {
+        slug: 'elegoo-uno-r3-most-complete-starter-kit',
+        why: 'Far more parts and 30+ lessons, with an ELEGOO board.',
+      },
+      {
+        slug: 'sunfounder-3-in-1-ultimate-starter-kit',
+        why: 'Video courses and a robot car project, if you learn better from video.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How many projects does the official Arduino Starter Kit have?',
+        answer: '12, per the listing, with a printed English projects book.',
+      },
+      {
+        question: 'Is the Arduino Starter Kit good for complete beginners?',
+        answer: 'Yes. The listing describes it for complete beginners, and the book explains each concept before the project that uses it.',
+      },
+      {
+        question: 'What is the difference between Arduino and ELEGOO kits?',
+        answer:
+          'Arduino kits use the original board and are made by the company behind the platform. ELEGOO makes compatible boards that run the same code in the same Arduino IDE, and packs more parts for the money.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51fPv6DsjQL.jpg',
+    imageWidth: 500,
+    imageHeight: 375,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B0GV391HB3',
+    slug: 'elegoo-uno-r4-wifi-super-starter-kit',
+    title: 'ELEGOO UNO R4 WiFi Super Starter Kit',
+    fullTitle:
+      'ELEGOO UNO R4 WiFi Super Starter Kit Compatible with Arduino for Beginners | 48MHz Processor, 200+ Premium Components, STEM, Electronics Coding Kit, Online Tutorials, Students & Makers Friendly',
+    brand: 'ELEGOO',
+    category: 'accessory',
+    award: 'Best for Wi-Fi Projects',
+    rank: 130,
+    ourScore: 8.7,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'The newer R4 board with Wi-Fi, Bluetooth and a built-in LED matrix.',
+    excerpt:
+      'A starter kit built on ELEGOO\'s UNO R4 WiFi board: 32-bit 48 MHz processor, USB-C, a 12 × 8 LED matrix, Wi-Fi and Bluetooth, plus 200+ components, per the listing.',
+    bestFor: 'Beginners who want to reach connected (IoT) projects without changing boards.',
+    pros: [
+      'Wi-Fi and Bluetooth on the board',
+      '32-bit 48 MHz processor, USB-C',
+      'Built-in 12 × 8 LED matrix and Qwiic connector',
+      'Works with UNO R3 shields, per the listing',
+    ],
+    cons: [
+      'Online tutorials only',
+      'Newer board: fewer older tutorials match it exactly',
+      'ELEGOO board, not an original Arduino',
+    ],
+    features: [
+      'ELEGOO UNO R4 WiFi board',
+      '200+ components',
+      'RFID, OLED, PIR, ultrasonic, motors',
+      'Online tutorials with sample code',
+    ],
+    verdict:
+      'The UNO R4 is the current generation of the classic Arduino board: faster, 32-bit, USB-C, and in the WiFi version, wireless on board. That matters the moment a project wants to send a reading to your phone or fetch the time from the internet; with an R3 you would need extra modules. ELEGOO pairs its R4 WiFi board with the same kind of 200-part kit as its R3 sets. The trade is that much of the internet\'s beginner material was written for the R3, so now and then a library or pin note needs checking.',
+    roundupNote:
+      'The R4 generation with Wi-Fi, Bluetooth and an LED matrix on the board, plus 200+ parts. The pick if you want connected projects later.',
+    inTheBox: ['ELEGOO UNO R4 WiFi board', '200+ components and modules', 'Breadboard and jumper wires'],
+    firstSteps:
+      'In the Arduino IDE, install the "Arduino UNO R4 Boards" package from the Boards Manager, then pick "Arduino UNO R4 WiFi". Run the LED matrix example first; it confirms the board and USB-C cable work with nothing else wired up.',
+    alternatives: [
+      {
+        slug: 'elegoo-uno-r3-most-complete-starter-kit',
+        why: 'The classic R3 version, which most online tutorials match.',
+      },
+      {
+        slug: 'sunfounder-3-in-1-ultimate-starter-kit',
+        why: 'IoT and robot car projects with video lessons.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the difference between UNO R3 and UNO R4?',
+        answer:
+          'R4 uses a 32-bit 48 MHz processor and USB-C; the R4 WiFi adds Wi-Fi, Bluetooth and an LED matrix. R3 is the older 8-bit board that most beginner tutorials were written for.',
+      },
+      {
+        question: 'Will my UNO R3 shields work on the ELEGOO R4 WiFi?',
+        answer: 'The listing says the kit is compatible with existing UNO R3 shields and projects.',
+      },
+      {
+        question: 'Does the ELEGOO R4 WiFi kit need soldering?',
+        answer: 'No. Parts plug into the breadboard and modules.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51FU9p81SUL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B01D8KOZF4',
+    slug: 'elegoo-uno-r3-super-starter-kit',
+    title: 'ELEGOO UNO R3 Super Starter Kit',
+    fullTitle:
+      'ELEGOO UNO R3 Project Super Starter Kit with PDF Tutorial for Beginners | Compatible with Arduino, 22+ Hands-on Projects, Upgraded Starter Kits with Power Supply, STEM, DIY Basic Circuit Building',
+    brand: 'ELEGOO',
+    category: 'accessory',
+    award: 'Best Mid-Size Kit',
+    rank: 131,
+    ourScore: 8.7,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Sensors, motors and an LCD, without the parts you will not use yet.',
+    excerpt:
+      'An Arduino-compatible UNO R3 kit with 22+ guided lessons: LCD, ultrasonic and temperature sensors, IR remote, servo, stepper and DC motors, per the listing.',
+    bestFor: 'A first kit for a family, a homeschool unit or a coding club.',
+    pros: [
+      '22+ guided lessons',
+      'Servo, stepper and DC motor included',
+      'Pre-soldered LCD header',
+      'Breadboard power module',
+    ],
+    cons: [
+      'No RFID or real-time clock (the larger kit has both)',
+      'PDF tutorial only',
+      'ELEGOO board, not an original Arduino',
+    ],
+    features: [
+      'ELEGOO UNO R3 controller',
+      'LCD1602 with pre-soldered header',
+      'Ultrasonic, DHT11 and IR receiver',
+      'Servo, stepper, relay and DC motor',
+    ],
+    verdict:
+      'The middle of ELEGOO\'s range, and for many beginners the better buy than the biggest box. It keeps the parts that make projects feel real: a character LCD, distance and temperature sensors, an IR remote, and three kinds of motor. What it drops are the modules most people reach only later, such as RFID and a clock. The listing\'s own setup tips are practical: check the board and port in the IDE, watch polarity and breadboard rows, and keep the power module at 9V or below.',
+    roundupNote:
+      'The mid-size ELEGOO kit: 22+ lessons with an LCD, sensors and three kinds of motor. Drops RFID and the clock to keep the box smaller.',
+    inTheBox: [
+      'ELEGOO UNO R3 board',
+      'LCD1602, ultrasonic sensor, DHT11, IR receiver and remote',
+      'Servo, stepper motor, relay, DC motor and fan blade',
+      'Breadboard, power module, LEDs, buttons, resistors, jumper wires',
+    ],
+    firstSteps:
+      'Download the latest tutorial and code from ELEGOO, select the UNO board and the correct port, and run Blink. Check LED and capacitor polarity before powering each circuit, and keep the breadboard power module input at 9V or below, as the listing advises.',
+    alternatives: [
+      {
+        slug: 'elegoo-uno-r3-most-complete-starter-kit',
+        why: 'Adds RFID, a real-time clock and more modules for 30+ lessons.',
+      },
+      {
+        slug: 'elegoo-uno-r3-basic-starter-kit',
+        why: 'The minimal kit, if you only want to try the basics first.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How many lessons are in the ELEGOO Super Starter Kit?',
+        answer: '22+ guided lessons, per the listing.',
+      },
+      {
+        question: 'Is the ELEGOO Super Starter Kit good for kids?',
+        answer: 'It is used for family and classroom builds; the listing advises younger learners to work with an experienced adult.',
+      },
+      {
+        question: 'Does it include a power supply?',
+        answer: 'It includes a breadboard power module; keep its input at 9V or below, per the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51QHqR9ybyL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B0B778L1DZ',
+    slug: 'sunfounder-3-in-1-ultimate-starter-kit',
+    title: 'SunFounder 3-in-1 Ultimate Starter Kit',
+    fullTitle:
+      'SunFounder Ultimate Starter Kit Compatible with Arduino UNO IDE Scratch, 3 in 1 IoT/Smart Car/Basic Kit with Online Tutorials, Video Courses, 192 Items, 87 Projects, Suitable for Age 8+ Beginners',
+    brand: 'SunFounder',
+    category: 'accessory',
+    award: 'Best Video Lessons',
+    rank: 132,
+    ourScore: 8.6,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Basics, a robot car and IoT projects, taught with video courses.',
+    excerpt:
+      'A 3-in-1 kit (basic, smart car and IoT) with 192 items and 87 projects, online tutorials and video courses made with Circuit Basics, per the listing. Arduino IDE or Scratch.',
+    bestFor: 'Learners who prefer video, and kids from 8 who start with Scratch blocks.',
+    pros: [
+      'Video courses with Circuit Basics',
+      '87 projects including a robot car and IoT',
+      'Arduino IDE or Scratch',
+      'Community forum and technical support',
+    ],
+    cons: [
+      'Online material only',
+      'The listing does not list every component',
+      'Compatible board, not an original Arduino',
+    ],
+    features: [
+      'Arduino-compatible Uno board',
+      '192 items, 87 projects',
+      'Basic, smart car and IoT tracks',
+      'Video courses and online tutorials',
+    ],
+    verdict:
+      'Some people learn from a PDF; many learn faster by watching someone wire the circuit first. SunFounder\'s kit is built around that: video courses made with the Circuit Basics site, plus written tutorials. It also covers three tracks in one box, basic circuits, a small robot car and internet-connected projects, so it keeps going after the LED lessons. Younger learners can start in Scratch, a block-based language, and move to Arduino code later. The listing is light on a full component list, so check SunFounder\'s site if a specific module matters to you.',
+    roundupNote:
+      'Video courses, Scratch or Arduino code, and three tracks (basics, robot car, IoT) in one box. The pick for learners who like to watch first.',
+    firstSteps:
+      'Start with the first video course and follow along on the breadboard, pausing after each step. If a child is learning, begin in Scratch mode and switch to the Arduino IDE once they understand inputs and outputs.',
+    alternatives: [
+      {
+        slug: 'elegoo-uno-r3-most-complete-starter-kit',
+        why: 'More components and a full parts list, with PDF lessons.',
+      },
+      {
+        slug: 'elegoo-smart-robot-car-kit-v4',
+        why: 'A complete camera robot car as a project on its own.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How many projects are in the SunFounder 3-in-1 kit?',
+        answer: '87 projects and 192 items, per the listing.',
+      },
+      {
+        question: 'Can kids use the SunFounder kit with Scratch?',
+        answer: 'Yes. The listing names Scratch alongside the Arduino IDE and says it suits beginners from age 8.',
+      },
+      {
+        question: 'Are there video lessons?',
+        answer: 'Yes. The listing describes video courses and online tutorials made with Circuit Basics.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/611pt4JREIL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B07KPZ8RSZ',
+    slug: 'elegoo-smart-robot-car-kit-v4',
+    title: 'ELEGOO Smart Robot Car Kit V4',
+    fullTitle:
+      'ELEGOO UNO R3 Smart Robot Car Kit V4 with Camera, Compatible with Arduino | FPV Video, Line Tracking, Obstacle Avoidance, Auto Follow, App & IR Control, Class STEM Building & Coding Kit, Gift for 12+',
+    brand: 'ELEGOO',
+    category: 'accessory',
+    award: 'Best Next Project',
+    rank: 133,
+    ourScore: 8.5,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'A camera robot car you build, then reprogram.',
+    excerpt:
+      'A robot car kit with an ELEGOO UNO R3, an ESP32 camera and Wi-Fi module, line-tracking and ultrasonic sensors, and a 2000 mAh rechargeable battery, per the listing. App or IR remote control.',
+    bestFor: 'The project after a starter kit, or a first build for a robotics-minded teen.',
+    pros: [
+      'Live FPV video from an ESP32 camera',
+      'Line tracking, obstacle avoidance, auto follow',
+      'Keyed connectors reduce wiring mistakes',
+      'Rechargeable 2000 mAh battery included',
+    ],
+    cons: [
+      'The listing title says 12+, the bullets say 8+ with adult help',
+      'A single project, not a parts kit',
+      'Half-year warranty, per the listing',
+    ],
+    features: [
+      'ELEGOO UNO R3 controller',
+      'ESP32-WROVER camera and Wi-Fi module',
+      'Line-tracking and ultrasonic sensors',
+      'App and IR remote control',
+    ],
+    verdict:
+      'Starter kits teach parts; a robot car puts them together into something that moves. ELEGOO\'s V4 car is one of the most popular ways to make that step. You assemble the chassis, plug the modules in with keyed connectors that only fit one way, and drive it from the app with a live camera view. Then the real lesson starts: open the example code and change how it follows a line or reacts to an obstacle. The age guidance in the listing contradicts itself (12+ in the title, 8+ with an adult in the bullets); we would go with the adult for anyone under 12.',
+    roundupNote:
+      'The step after a starter kit: a camera robot car you build, drive from an app and then reprogram. One project, not a parts box.',
+    inTheBox: [
+      'ELEGOO UNO R3 board',
+      'ESP32-WROVER camera and Wi-Fi module',
+      'Line-tracking and ultrasonic sensors',
+      'Motors, chassis and IR remote',
+      '2000 mAh rechargeable lithium-ion battery',
+    ],
+    firstSteps:
+      'Charge the battery fully before the build. Follow the illustrated tutorial in order and test each module as the guide suggests rather than at the end. Drive it from the app first, then open the line-tracking example in the Arduino IDE and change one value at a time.',
+    alternatives: [
+      {
+        slug: 'sunfounder-3-in-1-ultimate-starter-kit',
+        why: 'A starter kit that includes a simpler robot car track.',
+      },
+      {
+        slug: 'elegoo-uno-r3-most-complete-starter-kit',
+        why: 'Learn the parts first with 30+ lessons, then build a car later.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What age is the ELEGOO Smart Robot Car V4 for?',
+        answer:
+          'The listing title says 12+, while the bullets recommend 8+ with adult guidance for first-time builders. For under-12s, plan to build it together.',
+      },
+      {
+        question: 'Does the ELEGOO robot car have a camera?',
+        answer: 'Yes. An ESP32-WROVER-based camera and Wi-Fi module streams live FPV video to the app, per the listing.',
+      },
+      {
+        question: 'Can I program the ELEGOO robot car myself?',
+        answer: 'Yes. It is programmed in the Arduino IDE, and the listing encourages modifying the example code.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51HWb2FqOwL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B01DGD2GAO',
+    slug: 'elegoo-uno-r3-basic-starter-kit',
+    title: 'ELEGOO UNO R3 Basic Starter Kit',
+    fullTitle:
+      'ELEGOO UNO R3 Basic Starter Kit with Tutorial Compatible with Arduino IDE | PDF Tutorial, Basic Electronic Components Kit for Arduino Beginner, Learn Coding with Guided Projects',
+    brand: 'ELEGOO',
+    category: 'accessory',
+    award: 'Best Budget Kit',
+    rank: 134,
+    ourScore: 8.4,
+    priceTier: '$',
+    featured: false,
+    tagline: 'The smallest way to find out whether you like Arduino.',
+    excerpt:
+      'A basic Arduino-compatible kit: UNO R3 board, breadboard, LEDs, buttons, resistors, a photoresistor, tilt switch, buzzer and a 74HC595 shift register, with a tutorial, per the listing.',
+    bestFor: 'Trying Arduino for the first time without committing to a big kit.',
+    pros: [
+      'Lowest cost way in',
+      'Teaches digital I/O, analog input and PWM',
+      'Includes a 74HC595 shift register lesson',
+      'Same board as the bigger ELEGOO kits',
+    ],
+    cons: [
+      'No motors, displays or distance sensors',
+      'You will outgrow it quickly',
+      'Six-month warranty, per the listing',
+    ],
+    features: [
+      'ELEGOO UNO R3-compatible board',
+      'Breadboard, LEDs, RGB LED, buttons, resistors',
+      'Photoresistor, tilt switch, active buzzer',
+      '74HC595 shift register',
+    ],
+    verdict:
+      'Not everyone who buys an Arduino kit opens it twice. The Basic kit is the low-risk way to find out: a board, a breadboard and enough parts to learn the core ideas, digital inputs and outputs, reading a light sensor, dimming an LED with PWM and driving more LEDs through a shift register. If it clicks, the board carries over to any bigger kit or module you buy next. If it does not, you have not paid for a box of motors you will never wire.',
+    roundupNote:
+      'The minimal kit: board, breadboard and basic parts for the core lessons. Cheap enough to find out whether Arduino is for you.',
+    inTheBox: [
+      'ELEGOO UNO R3-compatible board and USB cable',
+      'Breadboard and jumper wires',
+      'LEDs, RGB LED, buttons, resistors',
+      'Photoresistor, tilt switch, active buzzer, 74HC595 shift register',
+    ],
+    firstSteps:
+      'Upload Blink, then build the button and LED lesson. When you reach the shift register, follow the wiring diagram pin by pin; it is the lesson where most first mistakes happen.',
+    alternatives: [
+      {
+        slug: 'elegoo-uno-r3-super-starter-kit',
+        why: 'Adds an LCD, sensors and motors for 22+ lessons.',
+      },
+      {
+        slug: 'elegoo-uno-r3-most-complete-starter-kit',
+        why: 'The full kit, if you already know you will keep going.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is in the ELEGOO Basic Starter Kit?',
+        answer:
+          'An UNO R3-compatible board, breadboard, USB cable, LEDs, an RGB LED, buttons, resistors, jumper wires, a photoresistor, a tilt switch, an active buzzer and a 74HC595 shift register, per the listing.',
+      },
+      {
+        question: 'Is the Basic kit enough to learn Arduino?',
+        answer: 'Enough to learn the fundamentals. For motors, displays and sensors, step up to the Super or Most Complete kit.',
+      },
+      {
+        question: 'Does the ELEGOO Basic kit need soldering?',
+        answer: 'No. Everything plugs into the breadboard.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51DR1C7IjeL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  // ---- Wave 5 (16 Dec 2026): component testers and LCR meters ----
+  {
+    asin: 'B0DDBPWYP8',
+    slug: 'fnirsi-lcr-p1-transistor-tester',
+    title: 'FNIRSI LCR-P1 Transistor Tester',
+    fullTitle:
+      'FNIRSI LCR-P1 Transistor Tester, LCR Meter, Capacitor Tester, Auto Test | MOSFET/PNP/NPN, Diode/Zener, R/L/C & ESR Meter, SMD Adapter, NEC IR Remote Decode, Battery Test, USB-C Rechargeable',
+    brand: 'FNIRSI',
+    category: 'test',
+    award: 'Best Component Tester',
+    rank: 135,
+    ourScore: 8.8,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Drop a part in, and it tells you what it is and which leg is which.',
+    excerpt:
+      'An automatic component tester for transistors, MOSFETs, diodes, Zeners, resistors, capacitors (with ESR), inductors and batteries, per the listing. Color screen, USB-C battery, SMD adapter.',
+    bestFor: 'Sorting a parts drawer, checking salvaged parts and identifying unmarked transistors.',
+    pros: [
+      'Identifies the part type and pinout automatically',
+      'Discharges capacitors on insertion, per the listing',
+      'Replaceable SMD test seat',
+      'USB-C rechargeable, firmware updates',
+    ],
+    cons: [
+      'Parts must come off the board to test',
+      'Small 1.44-inch screen',
+      'Not a precision LCR meter',
+    ],
+    features: [
+      'Tests BJT, MOSFET, FET, diode, Zener, R, L, C, ESR',
+      '1.44-inch color screen',
+      '300 mAh battery, USB-C',
+      'NEC infrared remote decode',
+    ],
+    verdict:
+      'A multimeter can tell you a resistor\'s value; it struggles to tell you whether an unmarked three-legged part is an NPN transistor or a MOSFET, and which leg is the gate. This kind of tester does exactly that: put the part in the clamp, press the button, and it names the part, draws its pinout and gives the key values. The LCR-P1 is FNIRSI\'s current version, with a color screen, USB-C charging and a seat that swaps for surface-mount parts. It also discharges a capacitor as you lock it in, which protects the tester. It is the most useful single purchase after a multimeter for anyone with a parts drawer.',
+    roundupNote:
+      'The pick for most benches: names the part, draws the pinout and measures R, L, C and ESR. Parts must be off the board.',
+    firstSteps:
+      'Charge it over USB-C. Put a known resistor in the clamp first to see how a result looks. For transistors, any leg can go in any slot; the tester works out the pinout. Never test a part that is still in a powered circuit.',
+    alternatives: [
+      {
+        slug: 'diymore-lcr-tc1-transistor-tester',
+        why: 'A cheaper tester of the same kind, with an IR decoder.',
+      },
+      {
+        slug: 'fnirsi-lcr-st1-lcr-tweezers',
+        why: 'Tweezers for testing surface-mount parts where they sit.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What can the FNIRSI LCR-P1 test?',
+        answer:
+          'Per the listing: NPN and PNP transistors, MOSFETs and FETs, diodes, Zener diodes, resistors, capacitors (with ESR), inductors and batteries, plus NEC infrared remote codes.',
+      },
+      {
+        question: 'Can the LCR-P1 test components on a circuit board?',
+        answer: 'No. Like other clamp-type testers, it tests parts removed from the board.',
+      },
+      {
+        question: 'Is the FNIRSI LCR-P1 rechargeable?',
+        answer: 'Yes. It has a 300 mAh battery and a USB-C port for charging and firmware updates.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51fPbMaETAL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B0FL7QG7MX',
+    slug: 'fnirsi-lc1020e-lcr-meter',
+    title: 'FNIRSI LC1020E 100 kHz LCR Meter',
+    fullTitle:
+      'FNIRSI LC1020E 100kHz LCR Meter, 19,999 Counts Resistor Inductor Capacitor Tester, Auto Component Detect, Measures ESR/Q/D/θ/X, 2.8” Color TFT, Dual Parameter Display, Sorting & Open/Short Calibration',
+    brand: 'FNIRSI',
+    category: 'test',
+    award: 'Best LCR Meter',
+    rank: 136,
+    ourScore: 8.7,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'A real LCR meter: five test frequencies, Kelvin jacks and sorting.',
+    excerpt:
+      'A handheld LCR meter with test frequencies from 100 Hz to 100 kHz, 19,999 counts, ESR/Q/D/θ/X readings, open/short calibration and a tolerance sorting mode, per the listing.',
+    bestFor: 'Measuring inductors and capacitors properly, and sorting parts to a tolerance.',
+    pros: [
+      'Five test frequencies up to 100 kHz',
+      'Main and secondary readings shown together',
+      'Four-terminal (Kelvin) jacks',
+      'Sorting mode with pass/fail alerts',
+    ],
+    cons: [
+      'Does not identify transistors',
+      'More to learn than a one-button tester',
+      'Calibrate before each session',
+    ],
+    features: [
+      '100 Hz, 120 Hz, 1 kHz, 10 kHz, 100 kHz',
+      '19,999 counts',
+      'C 1 pF–100 mF, R 10 mΩ–10 MΩ, L 1 µH–100 H',
+      '2.8-inch TFT, 3000 mAh battery',
+    ],
+    verdict:
+      'Component testers guess a part\'s value at one low frequency. A proper LCR meter lets you choose the frequency, and that matters: a capacitor or inductor behaves differently at 100 Hz than at 100 kHz, and the value printed on the part was measured at one specific frequency. The LC1020E offers five, shows a secondary reading such as ESR or Q next to the main value, and has Kelvin jacks for accurate low-value measurements. The sorting mode, which checks parts against a nominal value and tolerance, is handy for matching parts for audio or filter builds.',
+    roundupNote:
+      'A proper LCR meter: choose the test frequency (to 100 kHz), see ESR or Q alongside, sort parts to a tolerance. Does not identify transistors.',
+    firstSteps:
+      'Run the open and short calibration with your test leads before measuring, as the listing instructs. Discharge capacitors fully first. Measure at the frequency the part\'s data sheet uses; electrolytics are usually rated at 120 Hz, small ceramics and inductors at 1 kHz or higher.',
+    alternatives: [
+      {
+        slug: 'fnirsi-lcr-st1-lcr-tweezers',
+        why: 'Tweezers with three test frequencies, for parts on a board.',
+      },
+      {
+        slug: 'fnirsi-lcr-p1-transistor-tester',
+        why: 'Identifies transistors and pinouts, if that is what you mostly need.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What test frequencies does the FNIRSI LC1020E use?',
+        answer: '100 Hz, 120 Hz, 1 kHz, 10 kHz and 100 kHz, per the listing.',
+      },
+      {
+        question: 'What is the difference between an LCR meter and a component tester?',
+        answer:
+          'A component tester identifies a part and its pinout at a fixed test signal. An LCR meter measures inductance, capacitance and resistance at frequencies you choose, with secondary readings such as ESR, Q and D.',
+      },
+      {
+        question: 'Can the LC1020E measure parts on a powered board?',
+        answer: 'No. The listing warns not to measure live circuits; power the board off and discharge capacitors first.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51oCgdFMujL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B0DBQ4SQGK',
+    slug: 'fnirsi-lcr-st1-lcr-tweezers',
+    title: 'FNIRSI LCR-ST1 LCR Tweezers',
+    fullTitle:
+      'FNIRSI LCR-ST1 10kHz LCR Meter Tweezers, Smart SMD Component Tester | Auto Recognition, D/Z/Q/R ESR, Data Export, for Capacitance Resistance Inductance Diode Continuity Electronics Circuit Board',
+    brand: 'FNIRSI',
+    category: 'test',
+    award: 'Best SMD Tweezers',
+    rank: 137,
+    ourScore: 8.6,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Pinch a tiny surface-mount part and read its value.',
+    excerpt:
+      'LCR tweezers with 100 Hz, 1 kHz and 10 kHz test frequencies, auto recognition, D/Z/Q/ESR readings, data export and two tip shapes, per the listing.',
+    bestFor: 'Checking chip resistors and capacitors, and sorting parts salvaged from boards.',
+    pros: [
+      'Three test frequencies',
+      'Pointed and hook tips',
+      'Saves readings and exports to a PC',
+      'Rechargeable over a data cable',
+    ],
+    cons: [
+      'Screen does not flip for left-hand use, per the listing',
+      'No transistor identification',
+      'Readings on a board can be affected by nearby parts',
+    ],
+    features: [
+      '100 Hz, 1 kHz, 10 kHz; 0.3 or 0.6 Vrms',
+      'R 10 mΩ–10 MΩ, C 1 pF–22 mF, L 1 µH–10 H',
+      'D, Z, Q, R, ESR readings',
+      '1.14-inch color display',
+    ],
+    verdict:
+      'Surface-mount parts do not fit in a component tester clamp, and holding two multimeter probes on a part smaller than a grain of rice is a lost cause. LCR tweezers solve that: the meter is the tweezers. Pinch the part and the screen shows what it is and its value. The LCR-ST1 offers three test frequencies, which most cheap tweezers do not, and stores readings you can export as a spreadsheet. The listing notes the screen is fixed, so left-handed users read it upside down.',
+    roundupNote:
+      'Tweezers that measure: pinch an SMD part, read its value at one of three frequencies. Fixed screen; no transistor tests.',
+    inTheBox: ['LCR-ST1 tweezers', 'Pointed and hook tweezer heads', 'Data/charging cable', 'Storage bag'],
+    firstSteps:
+      'Charge it, fit the pointed tips for chip parts, and short the tips together to check a near-zero reading. Test loose parts first; on a board, other parts in parallel can change the reading, so lift one end if a value looks wrong.',
+    alternatives: [
+      {
+        slug: 'fnirsi-lc1020e-lcr-meter',
+        why: 'A full LCR meter with five frequencies and Kelvin jacks.',
+      },
+      {
+        slug: 'fnirsi-lcr-p1-transistor-tester',
+        why: 'Identifies transistors and diodes as well as passives.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What frequencies does the FNIRSI LCR-ST1 test at?',
+        answer: '100 Hz, 1 kHz and 10 kHz, with a 0.3 or 0.6 Vrms test voltage, per the listing.',
+      },
+      {
+        question: 'Can LCR tweezers measure parts on a circuit board?',
+        answer:
+          'Yes, on a powered-off board, but other parts connected in parallel can affect the reading. For an exact value, lift one end or test the part loose.',
+      },
+      {
+        question: 'Can the LCR-ST1 export readings?',
+        answer: 'Yes. It saves test records and transfers them to a PC as an Excel file, per the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41DO52+8PPL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B005NIBEYU',
+    slug: 'atlas-esr70-capacitor-esr-meter',
+    title: 'Atlas ESR70 Capacitor & ESR Meter',
+    fullTitle: 'Velleman Atlas ESR70 Capacitance and ESR Meter',
+    brand: 'Velleman',
+    category: 'test',
+    award: 'Best Capacitor ESR Meter',
+    rank: 138,
+    ourScore: 8.4,
+    priceTier: '$$$',
+    featured: false,
+    tagline: 'A dedicated meter for the parts that fail most: electrolytic capacitors.',
+    excerpt:
+      'A capacitance and ESR meter for capacitors from 1 µF to 22,000 µF, with an ESR range of 0.00–40.0 Ω, 0.01 Ω resolution and audible alerts, per the listing.',
+    bestFor: 'Repairing power supplies, amplifiers and old electronics where tired capacitors are the usual fault.',
+    pros: [
+      'Made for capacitors of any dielectric from 1 µF up',
+      'ESR resolution down to 0.01 Ω',
+      'Audible alerts for ESR levels',
+      'From an established test gear maker',
+    ],
+    cons: [
+      'Capacitors only',
+      'Costs more than general testers',
+      'Nothing below 1 µF',
+    ],
+    features: [
+      '1 µF–22,000 µF capacitance',
+      'ESR 0.00–40.0 Ω',
+      '0.01 Ω ESR resolution',
+      'Audible ESR alerts',
+    ],
+    verdict:
+      'When an old power supply, amplifier or monitor stops working, the cause is very often an electrolytic capacitor that has dried out. Its capacitance may still read close to normal while its internal resistance, the ESR, has climbed. A dedicated ESR meter measures exactly that, with fine resolution at the low values that matter, and beeps so you can keep your eyes on the probes. The ESR70 does one job; if you repair electronics regularly, it is the job you will do most.',
+    roundupNote:
+      'A dedicated capacitor and ESR meter for repair work: 1 µF to 22,000 µF, ESR to 0.01 Ω, audible alerts. Capacitors only.',
+    firstSteps:
+      'Discharge every capacitor before testing; large power-supply capacitors can hold a dangerous charge. Compare readings with a known good capacitor of the same value, and replace any part whose ESR is clearly higher than its neighbours or its data sheet.',
+    alternatives: [
+      {
+        slug: 'fnirsi-lcr-p1-transistor-tester',
+        why: 'Measures ESR too, alongside transistors and other parts, for far less.',
+      },
+      {
+        slug: 'fnirsi-lc1020e-lcr-meter',
+        why: 'Measures ESR at several frequencies, plus inductors and resistors.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is ESR on a capacitor?',
+        answer:
+          'Equivalent series resistance: the small internal resistance of a capacitor. It rises as electrolytic capacitors age, which makes them run hot and stop filtering even when capacitance still reads normal.',
+      },
+      {
+        question: 'What capacitors can the Atlas ESR70 test?',
+        answer: 'Any type between 1 µF and 22,000 µF, including electrolytics, motor and smoothing capacitors, per the listing.',
+      },
+      {
+        question: 'What ESR range does the ESR70 measure?',
+        answer: '0.00 to 40.0 Ω with resolution down to 0.01 Ω, per the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41IbZxsXYzL.jpg',
+    imageWidth: 500,
+    imageHeight: 375,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B0CGRRN7SW',
+    slug: 'diymore-lcr-tc1-transistor-tester',
+    title: 'diymore LCR-TC1 Transistor Tester',
+    fullTitle:
+      'diymore LCR Meter Transistor Tester,Transistor Meter,LCR-TC1 Multi-Function Transistor Capacitor Tester ESR Tester Full Color Display Automatic Checker Detector for Diode Triode LCR ESR NPN PNP',
+    brand: 'diymore',
+    category: 'test',
+    award: 'Best Budget Component Tester',
+    rank: 139,
+    ourScore: 8.2,
+    priceTier: '$',
+    featured: false,
+    tagline: 'The classic color-screen transistor tester for very little money.',
+    excerpt:
+      'An automatic tester for NPN/PNP transistors, MOSFETs, diodes, thyristors, resistors and capacitors with ESR, plus an infrared remote decoder, per the listing. Built-in rechargeable battery.',
+    bestFor: 'A first component tester, or a spare for a shared bench.',
+    pros: [
+      'Identifies transistors, MOSFETs and thyristors',
+      'IR remote decoder',
+      'Rechargeable battery with charge light',
+      'Auto and manual shut-off',
+    ],
+    cons: [
+      'Charging input must stay at 4.5 V, per the listing',
+      'Thin documentation; manual by email request',
+      'No SMD adapter mentioned',
+    ],
+    features: [
+      'NPN/PNP, N/P-channel MOSFET, diode, thyristor',
+      'Resistor, capacitor and ESR',
+      'Full color display',
+      'Built-in lithium battery',
+    ],
+    verdict:
+      'The LCR-TC1 is the common open-design transistor tester in a case with a color screen, and it does the core job well: clamp in an unknown part and it tells you what it is, which pin does what, and the main values. It costs less than the FNIRSI LCR-P1 and adds an infrared remote decoder. What you give up is polish: the listing warns that the charging input must stay at 4.5 V, and the manual is something you ask for by email. Read that charging note before you plug it in.',
+    roundupNote:
+      'The cheapest good tester: identifies transistors and pinouts, measures ESR, decodes IR remotes. Mind the 4.5 V charging note.',
+    firstSteps:
+      'Check the charging input requirement in the listing before connecting a charger; it states 4.5 V. Test a known resistor and a known transistor first so you recognise a normal result.',
+    alternatives: [
+      {
+        slug: 'fnirsi-lcr-p1-transistor-tester',
+        why: 'USB-C charging, an SMD seat and capacitor discharge protection.',
+      },
+      {
+        slug: 'fnirsi-lcr-st1-lcr-tweezers',
+        why: 'Tweezers for surface-mount passives.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What does the diymore LCR-TC1 test?',
+        answer:
+          'Per the listing: NPN and PNP transistors, N- and P-channel MOSFETs, diodes (including double diodes), thyristors, resistors and capacitors with ESR, plus infrared remote codes.',
+      },
+      {
+        question: 'How is the LCR-TC1 charged?',
+        answer: 'Through its built-in lithium battery charging input. The listing warns the input voltage is 4.5 V and higher voltage will damage the tester.',
+      },
+      {
+        question: 'Does the LCR-TC1 show transistor pinouts?',
+        answer: 'Yes. It detects the part automatically and shows its pin assignment and values.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/4135lINfQxL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
 ];

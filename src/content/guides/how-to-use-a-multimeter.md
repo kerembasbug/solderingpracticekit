@@ -133,6 +133,6 @@ Step 5 matters. In current mode the meter is close to a plain piece of wire. If 
 
 ## Choosing a first meter
 
-For kits and repairs you need DC voltage, continuity with a beeper, resistance and a diode test. Almost every meter has them. Things worth paying for later are auto-ranging, a faster continuity beep, a safety rating that matches the work you do and a backlit display. Our [multimeter list](/best-multimeters-for-electronics) compares four meters at different levels, from a first meter for kit building upwards.
+For kits and repairs you need DC voltage, continuity with a beeper, resistance and a diode test. Almost every meter has them. Things worth paying for later are auto-ranging, a faster continuity beep, a safety rating that matches the work you do and a backlit display. Our [multimeter list](/best-multimeters-for-electronics) compares four meters at different levels, from a first meter for kit building upwards. To identify unmarked transistors or measure inductors, which a multimeter cannot do, see our [component testers and LCR meters](/best-component-testers).
 
 A meter earns its place the first time a finished kit does nothing. Check the supply voltage, then check continuity joint by joint, and the fault usually turns up within minutes. If you are still building up your bench, the [tools checklist](/guides/soldering-tools-checklist-for-beginners) shows where a meter sits among the other first purchases.
