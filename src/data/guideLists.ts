@@ -32,11 +32,13 @@ const NOUNS: Record<string, string> = {
   'hot-air': 'hot air rework station',
   'paste-plates': 'solder paste and hot plate',
   'arduino-kits': 'Arduino starter kit',
+  'parts-boards': 'component kit and perfboard',
   essentials: 'soldering accessory',
   multimeters: 'multimeter',
   oscilloscopes: 'oscilloscope',
   'power-supplies': 'bench power supply',
   'component-testers': 'component tester and LCR meter',
+  'logic-analyzers': 'logic analyzer',
   stations: 'soldering station',
 };
 

@@ -45,6 +45,18 @@ export const TEST_GEAR_GROUPS = [
       'diymore-lcr-tc1-transistor-tester',
     ],
   },
+  {
+    key: 'logic-analyzers',
+    label: 'Logic Analyzers',
+    href: '/best-logic-analyzers',
+    slugs: [
+      'innomaker-la1010-logic-analyzer',
+      'saleae-logic-8-logic-analyzer',
+      'alientek-dl16-plus-logic-analyzer',
+      'lonely-binary-8-channel-logic-analyzer-kit',
+      'keeyees-24mhz-8-channel-logic-analyzer',
+    ],
+  },
 ] as const;
 
 export function testGearGroupFor(slug: string) {

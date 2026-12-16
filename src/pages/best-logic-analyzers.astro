@@ -1,0 +1,213 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { TEST_GEAR_GROUPS } from '@/data/testGear';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-logic-analyzers';
+const group = TEST_GEAR_GROUPS.find((g) => g.key === 'logic-analyzers')!;
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+const jobs = [
+  { tool: "16 ch", job: "More channels", pick: "innomaker LA1010", does: "100MHz", slug: "innomaker-la1010-logic-analyzer" },
+  { tool: "Pro", job: "Daily debugging", pick: "Saleae Logic 8", does: "100MS/s", slug: "saleae-logic-8-logic-analyzer" },
+  { tool: "Fast", job: "FPGA, fast SPI", pick: "ALIENTEK DL16+", does: "500MHz", slug: "alientek-dl16-plus-logic-analyzer" },
+  { tool: "Kit", job: "First analyzer", pick: "LONELY BINARY", does: "24MHz", slug: "lonely-binary-8-channel-logic-analyzer-kit" },
+  { tool: "Budget", job: "Lowest cost", pick: "KeeYees 8-channel", does: "24MHz", slug: "keeyees-24mhz-8-channel-logic-analyzer" },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: "Home", url: "/" },
+  { name: "Electronics Workbench", url: "/electronics-workbench-essentials" },
+  { name: "Best Logic Analyzers", url: PATH },
+];
+
+const faqs = [
+  {
+    question: "What does a logic analyzer do?",
+    answer:
+      "It records many digital signals at once and decodes them into readable data, such as the bytes sent over I2C, SPI or a serial port. It is the tool for finding out why a sensor, display or chip is not responding.",
+  },
+  {
+    question: "Logic analyzer or oscilloscope: which do I need?",
+    answer:
+      "An oscilloscope shows the exact shape of one or two signals, including voltage and noise. A logic analyzer shows many lines as highs and lows and decodes protocols. For microcontroller communication problems, an analyzer is often the faster answer; for analog and power problems, a scope.",
+  },
+  {
+    question: "Is a cheap 24 MHz logic analyzer good enough?",
+    answer:
+      "For Arduino and ESP32 work with I2C, UART and moderate SPI, yes. Sample at least four times faster than the signal; 24 MHz handles buses up to about 4–6 MHz.",
+  },
+  {
+    question: "What software do I need?",
+    answer:
+      "The free open-source PulseView (sigrok) works with many low-cost analyzers. Saleae, innomaker (KingstVIS) and ALIENTEK supply their own software.",
+  },
+  {
+    question: "How many channels do I need?",
+    answer:
+      "Eight is enough for one or two buses. Sixteen helps with parallel displays, several buses at once, or wiring every pin of a chip.",
+  },
+  {
+    question: "Can a logic analyzer damage my circuit?",
+    answer:
+      "Rarely, but connect ground first and keep inputs within the voltage the analyzer is rated for. Most hobby analyzers are meant for 3.3V and 5V logic.",
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: "The Best Logic Analyzers for Electronics (2026)",
+    description:
+      "Five USB logic analyzers from 24 MHz starter boards to 16-channel and professional models, with the channels, sample rates and decoders each listing states.",
+    url: PATH,
+    datePublished: '2026-12-16',
+    dateModified: '2026-12-16',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Logic Analyzers for Electronics (2026)"
+  description={`${items.length} USB logic analyzers compared: 24 MHz starters, 16-channel models and Saleae. Channels, sample rates and decoders from the listings.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-16"
+  modifiedTime="2026-12-16"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Logic Analyzers for Electronics
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        When a sensor will not answer or a display stays blank, a logic analyzer shows you what the
+        wires are actually saying. It records several digital lines at once and decodes them into
+        readable data: the I2C address, the SPI bytes, the serial text. The choice comes down to speed,
+        channel count and software. For analog signals and power problems, an
+        <a href="/best-oscilloscopes-for-beginners" class="font-semibold text-brand-600 hover:text-brand-700">oscilloscope</a>
+        is the better tool.
+      </p>
+      <Byline updated="December 16, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <section class="mt-12 max-w-3xl" aria-labelledby="analyzer-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="analyzer-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">type · job · speed</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.pick}</span>
+                  </span>
+                  <span class="w-16 shrink-0 text-right text-xs leading-tight text-ink-500">
+                    Speed
+                    <span class="block text-sm font-semibold text-ink-800">{j.does}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          Speed is the maximum sample rate the listing states. Sample at least four times faster than the bus you are probing.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The analyzers, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose a logic analyzer</h2>
+      <h3>What the listings state</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[620px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Analyzer</th><th scope="col" class="px-4 py-3">Channels</th><th scope="col" class="px-4 py-3">Max sample rate</th><th scope="col" class="px-4 py-3">Decoders</th><th scope="col" class="px-4 py-3">Software</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">innomaker LA1010</th><td class="px-4 py-3">16</td><td class="px-4 py-3">100 MHz</td><td class="px-4 py-3">30+</td><td class="px-4 py-3">KingstVIS</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Saleae Logic 8</th><td class="px-4 py-3">8 (digital or analog)</td><td class="px-4 py-3">100 MS/s digital, 10 MS/s analog</td><td class="px-4 py-3">25+</td><td class="px-4 py-3">Saleae Logic</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">ALIENTEK DL16 Plus</th><td class="px-4 py-3">16</td><td class="px-4 py-3">500 MHz</td><td class="px-4 py-3">120+</td><td class="px-4 py-3">ALIENTEK</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">LONELY BINARY kit</th><td class="px-4 py-3">8</td><td class="px-4 py-3">24 MHz</td><td class="px-4 py-3">Not stated</td><td class="px-4 py-3">Not stated</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">KeeYees 8-channel</th><td class="px-4 py-3">8</td><td class="px-4 py-3">24 MHz</td><td class="px-4 py-3">Via sigrok</td><td class="px-4 py-3">sigrok</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Where a listing leaves a figure out, the table says so rather than guessing.
+      </p>
+      <h3>Sample rate: four times the bus speed</h3>
+      <p>
+        To see a signal reliably, sample it at least four times faster than it changes. Standard I2C
+        runs at 100–400 kHz and serial ports slower still, so a 24 MHz analyzer is plenty for most
+        Arduino projects. Fast SPI, parallel displays and FPGA work need the 100 MHz and faster models.
+      </p>
+      <h3>Streaming or onboard memory</h3>
+      <p>
+        Low-cost analyzers stream every sample to your computer over USB, which caps their speed.
+        Models with onboard memory, such as the
+        <a href="/reviews/alientek-dl16-plus-logic-analyzer">ALIENTEK DL16 Plus</a>, capture short
+        bursts much faster, then send them across. For long, slow captures, streaming is fine.
+      </p>
+      <h3>Software matters as much as hardware</h3>
+      <p>
+        Decoding is the reason to own an analyzer, so the software is half the product.
+        <a href="/reviews/saleae-logic-8-logic-analyzer">Saleae</a>'s is the most polished. The free
+        PulseView (sigrok) works with the <a href="/reviews/keeyees-24mhz-8-channel-logic-analyzer">24 MHz boards</a>
+        and decodes dozens of protocols. The <a href="/reviews/innomaker-la1010-logic-analyzer">LA1010</a>
+        comes with KingstVIS, which is easy to learn.
+      </p>
+      <h3>Where it fits on the bench</h3>
+      <p>
+        A <a href="/best-multimeters-for-electronics">multimeter</a> checks power and continuity, a
+        <a href="/best-oscilloscopes-for-beginners">scope</a> shows signal shape, and a logic analyzer
+        reads the conversation. Most people buy it once they start writing code for their circuits,
+        often after an <a href="/best-arduino-starter-kits">Arduino starter kit</a>. See the whole bench
+        in <a href="/electronics-workbench-essentials">electronics workbench essentials</a>.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these analyzers. Channels, sample rates, decoders and box contents on
+        this page come from the listings. We covered a starter kit, a budget board, a 16-channel
+        step-up, a fast model and a professional one. Our <a href="/how-we-rank">ranking method</a>
+        explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

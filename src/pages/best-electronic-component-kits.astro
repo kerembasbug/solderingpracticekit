@@ -1,0 +1,214 @@
+---
+import StickyCta from '@/components/StickyCta.astro';
+import Byline from '@/components/Byline.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import ComparisonTable from '@/components/ComparisonTable.astro';
+import AffiliateDisclosure from '@/components/AffiliateDisclosure.astro';
+import RankedReview from '@/components/RankedReview.astro';
+import FAQ from '@/components/FAQ.astro';
+import { getProducts, sortByScore } from '@/lib/products';
+import { accessoryGroup } from '@/data/accessoryGroups';
+import { itemListSchema, faqSchema, breadcrumbSchema, articleSchema, jsonLdGraph } from '@/lib/seo';
+
+const PATH = '/best-electronic-component-kits';
+const group = accessoryGroup('parts-boards');
+const all = await getProducts();
+const items = sortByScore(all.filter((p) => (group.slugs as readonly string[]).includes(p.slug)));
+const bySlug = (slug: string) => items.find((p) => p.slug === slug)!;
+
+const jobs = [
+  { tool: "Resistor", job: "Resistors first", pick: "BOJACK 630 1%", does: "Parts", slug: "bojack-630-pcs-1-percent-resistor-kit" },
+  { tool: "Board", job: "Copy a breadboard", pick: "ElectroCookie", does: "Board", slug: "electrocookie-solderable-breadboard-pcb" },
+  { tool: "Mixed", job: "Stock a drawer", pick: "MOGAOPI 1,390", does: "Parts", slug: "mogaopi-1390-pcs-electronic-component-kit" },
+  { tool: "Cap", job: "Power and audio", pick: "BOJACK electrolytic", does: "Parts", slug: "bojack-630-pcs-electrolytic-capacitor-kit" },
+  { tool: "Perf", job: "Your own layout", pick: "ELEGOO 32 boards", does: "Board", slug: "elegoo-32-pcs-pcb-prototype-board-kit" },
+  { tool: "Cap", job: "Chip decoupling", pick: "BOJACK ceramic", does: "Parts", slug: "bojack-600-pcs-ceramic-capacitor-kit" },
+  { tool: "Perf+", job: "Headers included", pick: "Smraza 104", does: "Board", slug: "smraza-104-pcs-pcb-board-kit" },
+].map((j) => ({ ...j, product: bySlug(j.slug) }));
+
+const crumbs = [
+  { name: "Home", url: "/" },
+  { name: "Soldering Accessories", url: "/best-soldering-accessories" },
+  { name: "Best Electronic Component Kits", url: PATH },
+];
+
+const faqs = [
+  {
+    question: "What electronic components should a beginner buy first?",
+    answer:
+      "A resistor kit, a ceramic capacitor kit with plenty of 100 nF, a few electrolytic values, LEDs and a couple of common transistors. An all-in-one box such as the MOGAOPI kit covers that in one order.",
+  },
+  {
+    question: "What is the difference between perfboard and a solderable breadboard?",
+    answer:
+      "Perfboard has separate pads, so you make every connection yourself and can lay the circuit out freely. A solderable breadboard has rows already connected like a breadboard, so a prototype moves across hole for hole.",
+  },
+  {
+    question: "Is perfboard good for soldering practice?",
+    answer:
+      "Yes. It is cheap, and FR4 boards with plated-through holes take repeated heating. Our practice kits add a circuit that lights up when you finish.",
+  },
+  {
+    question: "Should I buy 1% or 5% resistors?",
+    answer:
+      "1% metal film costs little more and gives predictable results in dividers and filters. 5% carbon is fine for LEDs and pull-ups.",
+  },
+  {
+    question: "Do these kits work with Arduino?",
+    answer:
+      "Yes. They are standard through-hole parts on a 2.54 mm grid, the same as Arduino kits and breadboards use.",
+  },
+  {
+    question: "How should I store small components?",
+    answer:
+      "A box with labelled compartments, one value per slot. The BOJACK capacitor kits arrive in one; bagged kits are worth moving into an organiser.",
+  },
+];
+
+const jsonLd = jsonLdGraph(
+  articleSchema({
+    title: "The Best Electronic Component Kits and Perfboards (2026)",
+    description:
+      "Resistor and capacitor kits, an all-in-one parts box, perfboards and solderable breadboards: seven picks with the values and sizes each listing states.",
+    url: PATH,
+    datePublished: '2026-12-16',
+    dateModified: '2026-12-16',
+  }),
+  itemListSchema(items, PATH),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+);
+---
+
+<BaseLayout
+  title="Best Electronic Component Kits and Perfboards (2026)"
+  description={`${items.length} component kits and perfboards: resistor and capacitor sets, an all-in-one box and boards to solder to. Values and sizes from the listings.`}
+  type="article"
+  jsonLd={jsonLd}
+  publishedTime="2026-12-16"
+  modifiedTime="2026-12-16"
+>
+  <div class="container-px py-8 lg:py-12">
+    <Breadcrumbs items={crumbs} />
+    <header class="mt-6 max-w-3xl">
+      <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
+        The Best Electronic Component Kits and Perfboards
+      </h1>
+      <p class="mt-5 text-lg leading-relaxed text-ink-600">
+        Once you design your own circuits, you need two things a kit used to supply: a drawer of
+        common parts and something to solder them to. This list covers both. Start with resistors and
+        capacitors, then choose a board: a solderable breadboard to copy a working prototype, or plain
+        perfboard to lay it out your own way. For the soldering itself, see
+        <a href="/guides/how-to-solder-a-circuit-board" class="font-semibold text-brand-600 hover:text-brand-700">how to solder a circuit board</a>.
+      </p>
+      <Byline updated="December 16, 2026" />
+    </header>
+
+    <div class="mt-8 max-w-3xl"><AffiliateDisclosure /></div>
+
+    <section class="mt-12 max-w-3xl" aria-labelledby="parts-by-job">
+      <div class="overflow-hidden rounded-2xl border border-ink-200 bg-white shadow-[var(--shadow-card)]">
+        <div class="flex items-center justify-between gap-4 bg-ink-900 px-5 py-3">
+          <h2 id="parts-by-job" class="whitespace-nowrap text-xs font-bold uppercase tracking-[0.14em] text-white">Start with the job</h2>
+          <span class="shrink-0 whitespace-nowrap text-xs text-ink-300">type · job · kind</span>
+        </div>
+        <ul class="divide-y divide-ink-100">
+          {
+            jobs.map((j) => (
+              <li>
+                <a href={`#${j.slug}`} class="group flex min-h-11 items-center gap-4 px-5 py-4 transition-colors hover:bg-brand-50/50">
+                  <span class="grid h-12 w-16 shrink-0 place-items-center rounded-lg bg-ink-900 text-[11px] font-bold uppercase tracking-[0.06em] text-brand-300">
+                    {j.tool}
+                  </span>
+                  <span class="min-w-0 flex-1">
+                    <span class="block font-semibold leading-snug text-ink-900">{j.job}</span>
+                    <span class="mt-0.5 block text-sm text-ink-600">{j.pick}</span>
+                  </span>
+                  <span class="w-16 shrink-0 text-right text-xs leading-tight text-ink-500">
+                    Kind
+                    <span class="block text-sm font-semibold text-ink-800">{j.does}</span>
+                  </span>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="border-t border-ink-100 bg-ink-50 px-5 py-3 text-xs leading-relaxed text-ink-500">
+          "Parts" are component kits. "Board" is something to solder them to.
+        </p>
+      </div>
+    </section>
+
+    <section class="mt-12">
+      <h2 class="mb-5 text-2xl font-extrabold tracking-tight text-ink-900">At a glance</h2>
+      <ComparisonTable products={items} />
+    </section>
+
+    <section class="mt-16 space-y-12">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">The kits and boards, reviewed</h2>
+      {items.map((p, i) => <RankedReview product={p} position={i + 1} />)}
+    </section>
+
+    <section class="prose prose-lg mt-16 max-w-3xl">
+      <h2>How to choose component kits and perfboard</h2>
+      <h3>What the listings state</h3>
+      <div class="not-prose overflow-x-auto rounded-xl border border-ink-200">
+        <table class="w-full min-w-[620px] text-left text-sm">
+          <thead class="bg-ink-50 text-xs font-bold uppercase tracking-wide text-ink-500">
+            <tr><th scope="col" class="px-4 py-3">Kit</th><th scope="col" class="px-4 py-3">Type</th><th scope="col" class="px-4 py-3">Pieces</th><th scope="col" class="px-4 py-3">Range or sizes</th><th scope="col" class="px-4 py-3">Storage</th></tr>
+          </thead>
+          <tbody class="divide-y divide-ink-100 text-ink-700">
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">BOJACK 630 resistors</th><td class="px-4 py-3">Resistors, 1%</td><td class="px-4 py-3">630</td><td class="px-4 py-3">0 Ω–1 MΩ, 17 values</td><td class="px-4 py-3">Card</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">MOGAOPI 1,390</th><td class="px-4 py-3">Mixed parts</td><td class="px-4 py-3">1,390</td><td class="px-4 py-3">6 part types</td><td class="px-4 py-3">Bags in a box</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">BOJACK electrolytic</th><td class="px-4 py-3">Capacitors</td><td class="px-4 py-3">630</td><td class="px-4 py-3">0.1–1000 µF, 24 values</td><td class="px-4 py-3">Compartment box</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">BOJACK ceramic</th><td class="px-4 py-3">Capacitors</td><td class="px-4 py-3">600</td><td class="px-4 py-3">10 pF–100 nF, 15 values</td><td class="px-4 py-3">Resealable case</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">ElectroCookie</th><td class="px-4 py-3">Solderable breadboard</td><td class="px-4 py-3">12 boards</td><td class="px-4 py-3">9 full, 3 mini</td><td class="px-4 py-3">Not stated</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">ELEGOO 32 boards</th><td class="px-4 py-3">Perfboard, FR4</td><td class="px-4 py-3">32 boards</td><td class="px-4 py-3">5 sizes, 2×8 to 7×9 cm</td><td class="px-4 py-3">Not stated</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Smraza 104</th><td class="px-4 py-3">Perfboard + headers</td><td class="px-4 py-3">31 boards + parts</td><td class="px-4 py-3">5 sizes</td><td class="px-4 py-3">Paper pack</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Where a listing leaves a figure out, the table says so rather than guessing.
+      </p>
+      <h3>Parts: start with resistors and capacitors</h3>
+      <p>
+        Nearly every circuit uses resistors and capacitors, and you will run short of the common
+        values first. A <a href="/reviews/bojack-630-pcs-1-percent-resistor-kit">weighted resistor kit</a>
+        and a <a href="/reviews/bojack-600-pcs-ceramic-capacitor-kit">ceramic capacitor kit</a> with
+        plenty of 100 nF cover most designs; add
+        <a href="/reviews/bojack-630-pcs-electrolytic-capacitor-kit">electrolytics</a> for power and
+        audio. If you would rather buy once, the <a href="/reviews/mogaopi-1390-pcs-electronic-component-kit">MOGAOPI box</a>
+        adds diodes, LEDs and transistors. Learning to read the values is half the job; our guide to
+        <a href="/guides/how-to-read-a-schematic">reading a schematic</a> covers the codes.
+      </p>
+      <h3>Boards: copy a breadboard, or lay it out yourself</h3>
+      <p>
+        A <a href="/reviews/electrocookie-solderable-breadboard-pcb">solderable breadboard</a> has the
+        same connected rows as the breadboard you prototyped on, so nothing needs redesigning.
+        <a href="/reviews/elegoo-32-pcs-pcb-prototype-board-kit">Perfboard</a> has separate pads: more
+        work, but you can pack the circuit tightly and fit it in a small box. Look for FR4 glass fibre
+        and plated-through holes, which survive rework far better than brown phenolic board.
+      </p>
+      <h3>What else you will need</h3>
+      <p>
+        Thin <a href="/best-solder-wire-for-electronics">solder wire</a> (0.6–0.8 mm), a
+        <a href="/best-soldering-irons">temperature-controlled iron</a>,
+        <a href="/best-flush-cutters-and-tweezers">flush cutters</a> to trim leads, and a
+        <a href="/best-multimeters-for-electronics">multimeter</a> to check for shorts before power-up.
+        New to building circuits? An <a href="/best-arduino-starter-kits">Arduino starter kit</a> teaches
+        the design side, and a <a href="/best-component-testers">component tester</a> sorts unknown parts.
+      </p>
+      <h3>How these were chosen</h3>
+      <p>
+        We did not bench-test these kits. Values, piece counts, sizes and materials on this page come
+        from the listings. We picked kits whose listings state their values or sizes clearly, and
+        covered parts and boards. Our <a href="/how-we-rank">ranking method</a> explains the scores.
+      </p>
+    </section>
+
+    <section class="mt-16"><FAQ faqs={faqs} /></section>
+  </div>
+  <StickyCta product={items[0]} label="Our #1 pick" />
+</BaseLayout>

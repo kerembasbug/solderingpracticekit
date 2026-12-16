@@ -10356,4 +10356,637 @@ export const PRODUCTS: Product[] = [
     imageHeight: 500,
     updatedAt: '2026-12-16',
   },
+  // ---- Wave 5b (16 Dec 2026): component kits and perfboards ----
+  {
+    asin: 'B07QXP4KVZ',
+    slug: 'bojack-630-pcs-1-percent-resistor-kit',
+    title: 'BOJACK 630-Piece 1% Resistor Kit',
+    fullTitle: 'BOJACK 630 Pcs 17 Values Resistor Kit 0 Ohm-1M Ohm with 1% 1/4W Metal Film Resistors Assortment Kit',
+    brand: 'BOJACK',
+    category: 'accessory',
+    award: 'Best Resistor Kit',
+    rank: 140,
+    ourScore: 8.8,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Seventeen useful values, with extra of the four you use most.',
+    excerpt:
+      'A 630-piece kit of 1% 1/4W metal film resistors in 17 values from 0 Ω to 1 MΩ, with 60 each of the common values and a color code guide, per the listing.',
+    bestFor: 'Anyone building their own circuits who is tired of being one resistor short.',
+    pros: [
+      '1% metal film, not 5% carbon',
+      '60 each of 100 Ω, 220 Ω, 1 kΩ and 10 kΩ',
+      'Color code guide included',
+      'Thicker leads, per the listing',
+    ],
+    cons: [
+      'Only 17 values (no 330 Ω or 3.3 kΩ)',
+      '1/4W only',
+      'Paper card packaging, not a compartment box',
+    ],
+    features: ['630 resistors, 17 values', '0 Ω to 1 MΩ', '±1% tolerance, 1/4W metal film', 'Color code guide'],
+    verdict:
+      'Every circuit you design yourself needs resistors, and most need the same handful of values: 220 Ω for LEDs, 1 kΩ and 10 kΩ for almost everything else. This kit is weighted toward exactly those, with 60 pieces of each common value and 30 of the rarer ones, so you run out of nothing quickly. The resistors are 1% metal film, which is tighter than the 5% carbon parts in many cheap kits and matters when you build a filter or a voltage divider. If you want more values to choose from, BOJACK\'s 25-value carbon kit fills the gaps for the same kind of money.',
+    roundupNote:
+      'The resistor kit to buy first: 17 values weighted toward the ones you use most, in 1% metal film. Fewer values than some kits.',
+    inTheBox: ['630 metal film resistors in 17 values', 'Color code guide'],
+    firstSteps:
+      'Learn the color code with the included guide, then confirm a few values with a multimeter; it is the quickest way to stop misreading brown and red bands under a desk lamp.',
+    alternatives: [
+      { slug: 'mogaopi-1390-pcs-electronic-component-kit', why: 'Resistors plus capacitors, diodes, LEDs and transistors in one box.' },
+      { slug: 'bojack-630-pcs-electrolytic-capacitor-kit', why: 'The capacitor kit to pair with it.' },
+    ],
+    faqs: [
+      {
+        question: 'What values are in the BOJACK 630-piece resistor kit?',
+        answer:
+          '0, 10, 20, 47, 100, 220 and 470 Ω; 1, 2.2, 4.7, 10, 22, 47, 100, 220 and 470 kΩ; and 1 MΩ, per the listing.',
+      },
+      {
+        question: 'Is 1% better than 5% for resistors?',
+        answer:
+          'For LEDs and pull-ups, 5% is fine. For voltage dividers, filters and anything where two resistors must match, 1% metal film gives more predictable results.',
+      },
+      {
+        question: 'Does the kit include a color code chart?',
+        answer: 'Yes. The listing mentions a color code guide to help read the resistance.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51cuUEmxo8S.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B09237GYCD',
+    slug: 'mogaopi-1390-pcs-electronic-component-kit',
+    title: 'MOGAOPI 1,390-Piece Electronic Component Kit',
+    fullTitle:
+      'MOGAOPI Electronic Component Kit Total 1390 Pcs, LED Diodes | Metal Film Resistors, Electrolytic Capacitor Package, Common Diodes, Ceramic Capacitors, Common Transistor Assortment Box',
+    brand: 'MOGAOPI',
+    category: 'accessory',
+    award: 'Best All-in-One Parts Kit',
+    rank: 141,
+    ourScore: 8.6,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Six kinds of common parts, one box, one purchase.',
+    excerpt:
+      'A 1,390-piece assortment of resistors, electrolytic and ceramic capacitors, diodes, LEDs and transistors, each type bagged with values stamped, per the listing.',
+    bestFor: 'Stocking a first parts drawer in one go.',
+    pros: [
+      'Six component types in one box',
+      'Resistor bags stamped with values',
+      'Transistors and diodes included',
+      'Good value against buying each kit separately',
+    ],
+    cons: [
+      'Listing does not give the full value list',
+      'Fewer of each value than dedicated kits',
+      'Bags inside a box, not individual compartments',
+    ],
+    features: [
+      '1,390 pieces',
+      'Resistors, electrolytic and ceramic capacitors',
+      'Diodes, LEDs, transistors',
+      'Values stamped on resistor bags',
+    ],
+    verdict:
+      'Separate resistor, capacitor and semiconductor kits are better organised, but buying four of them adds up. This box covers the six kinds of part a hobby circuit uses most, from LEDs and resistors to transistors and both types of capacitor, so you can build most beginner schematics without placing another order. The trade-off is depth: fewer pieces per value, and a listing that does not spell out every value included. For a first parts drawer, that is the right trade.',
+    roundupNote:
+      'The one-box start: resistors, both kinds of capacitor, diodes, LEDs and transistors. Less depth per value than single-type kits.',
+    firstSteps:
+      'Sort the bags into a labelled organiser when it arrives; a box of loose bags becomes a mess after the first project. Check unfamiliar transistors with a component tester or a data sheet before using them.',
+    alternatives: [
+      { slug: 'bojack-630-pcs-1-percent-resistor-kit', why: 'More resistors in tighter 1% tolerance.' },
+      { slug: 'bojack-630-pcs-electrolytic-capacitor-kit', why: 'A full electrolytic range in a compartment box.' },
+    ],
+    faqs: [
+      {
+        question: 'What is in the MOGAOPI component kit?',
+        answer:
+          'Diodes, metal film resistors, transistors, LEDs, electrolytic capacitors and ceramic capacitors, 1,390 pieces in total, per the listing.',
+      },
+      {
+        question: 'Are the resistor values labelled?',
+        answer: 'Yes. Each type is bagged and resistor values are stamped on the bag, per the listing.',
+      },
+      {
+        question: 'Is a component kit good for Arduino projects?',
+        answer: 'Yes. Resistors, LEDs, transistors and capacitors are the parts most Arduino projects add around the board.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41EJW4zQhhL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B07PBQXQNQ',
+    slug: 'bojack-630-pcs-electrolytic-capacitor-kit',
+    title: 'BOJACK 630-Piece Electrolytic Capacitor Kit',
+    fullTitle: 'BOJACK 24Value 630pcs Aluminum Electrolytic Capacitor Assortment Box Kit Range 0.1uF－1000uF',
+    brand: 'BOJACK',
+    category: 'accessory',
+    award: 'Best Electrolytic Capacitor Kit',
+    rank: 142,
+    ourScore: 8.6,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Twenty-four values and four voltages, in a box that keeps them apart.',
+    excerpt:
+      'A 630-piece kit of aluminum electrolytic capacitors in 24 values from 0.1 µF to 1000 µF, rated 10V to 50V and 105°C, in a labelled compartment box, per the listing.',
+    bestFor: 'Power supply filtering, audio projects and replacing tired capacitors in repairs.',
+    pros: [
+      '24 values, 0.1 µF to 1000 µF',
+      'Labelled compartments',
+      'Rated to 105°C, per the listing',
+      'Values and voltages printed on each part',
+    ],
+    cons: ['±20% tolerance (normal for electrolytics)', 'Top voltage 50V', 'Nothing above 1000 µF'],
+    features: ['630 capacitors, 24 values', '10V, 16V, 25V, 50V', '−40°C to +105°C', 'Compartment storage box'],
+    verdict:
+      'Electrolytic capacitors smooth power rails and couple audio stages, and they are the part most often replaced when old electronics fail. A kit with 24 values across four voltage ratings covers almost every hobby need, and BOJACK\'s compartment box keeps each value apart so you are not reading tiny print on a pile of cans. The 105°C rating is the one to want for anything that runs warm. For repairs, match or exceed the original voltage rating; the kit tops out at 50V.',
+    roundupNote:
+      'Twenty-four values to 1000 µF in a labelled box, rated 105°C. The capacitor kit for power and audio work and simple repairs.',
+    firstSteps:
+      'Electrolytics are polarised: the stripe marks the negative lead, and the longer lead is positive. Fit them the right way round and choose a voltage rating comfortably above the circuit voltage.',
+    alternatives: [
+      { slug: 'bojack-600-pcs-ceramic-capacitor-kit', why: 'Small-value ceramic capacitors to cover what electrolytics cannot.' },
+      { slug: 'mogaopi-1390-pcs-electronic-component-kit', why: 'Capacitors as part of a mixed parts box.' },
+    ],
+    faqs: [
+      {
+        question: 'What voltages are in the BOJACK electrolytic capacitor kit?',
+        answer: '10V, 16V, 25V and 50V, per the listing.',
+      },
+      {
+        question: 'What is the temperature rating?',
+        answer: '−40°C to +105°C, per the listing.',
+      },
+      {
+        question: 'Can I use these capacitors to repair a TV or monitor?',
+        answer:
+          'The listing names TV, monitor and audio repair. Match the capacitance and use an equal or higher voltage rating; anything above 50V needs a different part.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51gNwxgMmcS.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B07P8N8BW9',
+    slug: 'bojack-600-pcs-ceramic-capacitor-kit',
+    title: 'BOJACK 600-Piece Ceramic Capacitor Kit',
+    fullTitle: 'BOJACK 15 Type Values 600Pcs Ceramic Capacitor Assortment Kit Capacitors from 10pf to 100nF in a Box',
+    brand: 'BOJACK',
+    category: 'accessory',
+    award: 'Best Ceramic Capacitor Kit',
+    rank: 143,
+    ourScore: 8.4,
+    priceTier: '$',
+    featured: false,
+    tagline: 'The small values every chip and crystal needs.',
+    excerpt:
+      'A 600-piece kit of multilayer ceramic capacitors, 15 values from 10 pF to 100 nF, 40 of each, in a resealable case, per the listing.',
+    bestFor: 'Decoupling chips, crystal load capacitors and small filters.',
+    pros: ['40 of every value', 'Includes 100 nF, the decoupling standard', 'Resealable storage case', 'Through-hole, breadboard friendly'],
+    cons: ['Stops at 100 nF', '10% tolerance', 'Values are printed in code (e.g. 104), not plainly'],
+    features: ['600 capacitors, 15 values', '10 pF to 100 nF', 'Multilayer ceramic, 10% tolerance', 'Resealable case'],
+    verdict:
+      'Electrolytics handle the big values; ceramics handle the small ones. The 100 nF capacitor next to every chip\'s power pin, the 22 pF pair beside a crystal, the small cap that tames a noisy button: all ceramic. This kit gives 40 of each of 15 values in that range. You will use the 100 nF compartment far faster than the rest. Learn the three-digit code (104 = 100 nF) and the kit is easy to work from.',
+    roundupNote:
+      'Fifteen small values, 40 of each, including the 100 nF decoupling cap every chip needs. Stops at 100 nF.',
+    firstSteps:
+      'Read the code: the first two digits are the value and the third is the number of zeros, in picofarads. 104 is 100,000 pF, or 100 nF. Put one 100 nF cap as close as you can to each chip\'s power pins.',
+    alternatives: [
+      { slug: 'bojack-630-pcs-electrolytic-capacitor-kit', why: 'The larger values, from 0.1 µF to 1000 µF.' },
+      { slug: 'mogaopi-1390-pcs-electronic-component-kit', why: 'Ceramics as part of a mixed parts box.' },
+    ],
+    faqs: [
+      {
+        question: 'What values are in the BOJACK ceramic capacitor kit?',
+        answer: '10, 20, 30, 47, 56, 68, 100, 220, 330 and 680 pF; 1, 4.7, 10, 47 and 100 nF, per the listing.',
+      },
+      {
+        question: 'How many of each value?',
+        answer: '40 pieces of each of the 15 values, 600 in total, per the listing.',
+      },
+      {
+        question: 'Are ceramic capacitors polarised?',
+        answer: 'No. Ceramic capacitors can go in either way round, unlike electrolytics.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51KEPDzKnpS.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B07ZYPCXZ3',
+    slug: 'electrocookie-solderable-breadboard-pcb',
+    title: 'ElectroCookie Solderable Breadboard (12-Pack)',
+    fullTitle:
+      'ElectroCookie Solderable Breadboard PCB Board for Electronics Projects Compatible for DIY Arduino Soldering Projects, Gold-Plated (9 Pack + 3 Mini, Multicolor Pack)',
+    brand: 'ElectroCookie',
+    category: 'accessory',
+    award: 'Best Breadboard-to-Solder Board',
+    rank: 144,
+    ourScore: 8.8,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'The breadboard layout, but soldered: move a working circuit across hole for hole.',
+    excerpt:
+      'Solderable boards with the same layout as a breadboard, gold-plated and through-plated, in a pack of 9 full and 3 mini boards, per the listing.',
+    bestFor: 'Making a breadboard prototype permanent without redesigning it.',
+    pros: [
+      'Same layout as a breadboard',
+      'Gold plating resists oxidation',
+      'Through-plated holes',
+      'Fits Arduino Nano, Pro Mini and NodeMCU',
+    ],
+    cons: ['Fixed layout limits dense designs', 'Costs more per board than plain perfboard', 'Listing gives no board dimensions'],
+    features: ['9 full and 3 mini boards', 'Breadboard-style connections', 'Gold-plated, through-plated holes', 'Lead free, RoHS'],
+    verdict:
+      'The hardest part of moving a circuit off a breadboard is redrawing it for perfboard, where every connection has to be made by hand. A solderable breadboard skips that: the rows and power rails are already connected in the same pattern, so each part goes in the same hole it used on the breadboard. That makes it the easiest first step from prototype to permanent build. ElectroCookie\'s boards add gold plating and plated-through holes. For compact or complex circuits, plain perfboard gives more freedom.',
+    roundupNote:
+      'Same layout as a breadboard, so a working circuit moves across hole for hole. The easiest way to make a prototype permanent.',
+    firstSteps:
+      'Lay the board next to your breadboard and move one part at a time, soldering as you go. Trim leads after each joint. Check the power rails for shorts with a multimeter before connecting power.',
+    alternatives: [
+      { slug: 'elegoo-32-pcs-pcb-prototype-board-kit', why: 'Plain perfboard in five sizes for freeform layouts.' },
+      { slug: 'smraza-104-pcs-pcb-board-kit', why: 'Perfboards plus headers and screw terminals.' },
+    ],
+    faqs: [
+      {
+        question: 'What is a solderable breadboard?',
+        answer:
+          'A circuit board with holes connected in the same pattern as a solderless breadboard, so you can solder a prototype in place without redesigning the connections.',
+      },
+      {
+        question: 'How many boards are in the ElectroCookie pack?',
+        answer: '9 full boards and 3 mini boards, per the listing.',
+      },
+      {
+        question: 'Does it work with an Arduino Nano?',
+        answer: 'The listing names Arduino Nano, Pro Mini and NodeMCU as compatible.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/61qnEknVtoL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B072Z7Y19F',
+    slug: 'elegoo-32-pcs-pcb-prototype-board-kit',
+    title: 'ELEGOO 32-Piece PCB Prototype Board Kit',
+    fullTitle:
+      'ELEGOO 32Pcs Double Sided PCB Board Prototype Kit for DIY Soldering | FR4 PCB, Five Sizes with Pre-Tinned Plated-Through Holes, 2.54 mm Pitch and Corner Mounting Holes for Soldered Prototypes',
+    brand: 'ELEGOO',
+    category: 'accessory',
+    award: 'Best Perfboard Kit',
+    rank: 145,
+    ourScore: 8.6,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Plain, sturdy perfboard in five sizes, for circuits laid out your way.',
+    excerpt:
+      'Thirty-two double-sided FR4 perfboards in five sizes, with pre-tinned plated-through holes on a 2.54 mm grid and corner mounting holes, per the listing.',
+    bestFor: 'Soldering practice and permanent builds where you choose the layout.',
+    pros: [
+      'Five sizes from 2 × 8 cm to 7 × 9 cm',
+      'Double-sided, pre-tinned, plated-through',
+      'Rigid 1.6 mm FR4',
+      'Corner mounting holes',
+    ],
+    cons: ['Isolated pads: every connection is made by hand', 'No headers or parts included', 'More planning than a solderable breadboard'],
+    features: ['32 boards, five sizes', 'Double-sided FR4, about 1.6 mm', '2.54 mm (0.1 in) pitch', 'Corner mounting holes'],
+    verdict:
+      'Perfboard is the blank page of electronics: a grid of separate pads, and every connection is yours to make with a solder bridge, a trimmed lead or a piece of wire. That freedom lets you pack a circuit tightly and fit it in an enclosure. ELEGOO\'s kit uses proper FR4 glass fibre, not the brittle brown phenolic of the cheapest boards, and the holes are plated through, so pads survive a bit of rework. The listing is admirably clear about limits: no bus strips, no parts, no wire. It also doubles as cheap soldering practice.',
+    roundupNote:
+      'Sturdy FR4 perfboard in five sizes with plated-through holes. Every connection is yours to make, which takes planning.',
+    firstSteps:
+      'Sketch the layout on squared paper first, one square per hole. Place the tallest parts last. Use bent component leads to join neighbouring pads and insulated wire for longer runs, and check continuity before powering up, as the listing advises.',
+    alternatives: [
+      { slug: 'electrocookie-solderable-breadboard-pcb', why: 'Pre-connected rows, if you want to copy a breadboard layout.' },
+      { slug: 'smraza-104-pcs-pcb-board-kit', why: 'Adds headers, screw terminals and jumper caps.' },
+    ],
+    faqs: [
+      {
+        question: 'What sizes are in the ELEGOO PCB prototype kit?',
+        answer: '4 × 6 cm, 3 × 7 cm, 5 × 7 cm, 2 × 8 cm and 7 × 9 cm, 32 boards in total, per the listing.',
+      },
+      {
+        question: 'Do these perfboards have connected strips like a breadboard?',
+        answer: 'No. The listing describes isolated pads with no bus strips or stripboard traces.',
+      },
+      {
+        question: 'Are the boards good for soldering practice?',
+        answer: 'Yes. The listing names classroom soldering exercises, and plated-through FR4 holds up to repeated heating.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/61g6ip850OL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B07NM68FXK',
+    slug: 'smraza-104-pcs-pcb-board-kit',
+    title: 'Smraza 104-Piece PCB Board Kit',
+    fullTitle:
+      'Smraza 104pcs Double Sided PCB Board Kit, Prototype Boards for DIY Soldering and Electronic Project Circuit Boards Compatible with Arduino Kits, 30PCS 40 Pin 2.54mm Male and Female Header Connector',
+    brand: 'Smraza',
+    category: 'accessory',
+    award: 'Best Perfboard Starter Set',
+    rank: 146,
+    ourScore: 8.4,
+    priceTier: '$',
+    featured: false,
+    tagline: 'Perfboards plus the headers and terminals that connect them to the world.',
+    excerpt:
+      'Thirty-one double-sided perfboards in five sizes, with 30 pin headers, 13 screw terminal blocks and 30 jumper caps, per the listing.',
+    bestFor: 'Building Arduino add-on boards and projects with wires coming in and out.',
+    pros: ['Headers (male, right-angle, female) included', '13 screw terminals for wires', '31 boards in five sizes', '30 jumper caps'],
+    cons: ['Board material not stated', 'Fewer large boards (one 7 × 9 cm)', 'Paper packaging'],
+    features: ['31 perfboards, five sizes', '30 × 40-pin headers', '13 screw terminal blocks', '30 jumper caps'],
+    verdict:
+      'A finished project needs more than a board: headers so an Arduino Nano or sensor can plug in and come out again, and screw terminals so power and speaker wires can be connected without soldering. Smraza bundles those with 31 perfboards, which saves a second order. The board mix leans small, with only one 7 × 9 cm board, and the listing does not name the material, so for a big build add a larger board separately.',
+    roundupNote:
+      'Perfboards bundled with pin headers, screw terminals and jumper caps. Leans toward small boards.',
+    firstSteps:
+      'Solder female headers to the board for any module you want to remove later, such as an Arduino Nano. Tack one pin, check the header is straight, then solder the rest.',
+    alternatives: [
+      { slug: 'elegoo-32-pcs-pcb-prototype-board-kit', why: 'FR4 boards with more large sizes.' },
+      { slug: 'electrocookie-solderable-breadboard-pcb', why: 'Breadboard-style connections already in place.' },
+    ],
+    faqs: [
+      {
+        question: 'What comes in the Smraza 104-piece PCB kit?',
+        answer:
+          '31 double-sided boards (10 at 2 × 8 cm, 10 at 3 × 7 cm, 5 at 4 × 6 cm, 5 at 5 × 7 cm, 1 at 7 × 9 cm), 30 pin headers, 13 screw terminal blocks and 30 jumper caps, per the listing.',
+      },
+      {
+        question: 'What are the screw terminals rated for?',
+        answer: '300V and 16A with a 5.08 mm pitch, per the listing.',
+      },
+      {
+        question: 'Can I mount an Arduino Nano on these boards?',
+        answer: 'Yes. Solder the included female headers to the board and plug the Nano in, so it can be removed later.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/612ksX68rgL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  // ---- Wave 5b (16 Dec 2026): logic analyzers ----
+  {
+    asin: 'B07D21GG6J',
+    slug: 'innomaker-la1010-logic-analyzer',
+    title: 'innomaker LA1010 16-Channel Logic Analyzer',
+    fullTitle:
+      'innomaker LA1010 USB Logic Analyzer 16 Input Channels 100MHz with the English PC Software Handheld Instrument,Support Windows (32bit/64bit),Mac OS,Linux',
+    brand: 'innomaker',
+    category: 'test',
+    award: 'Best Logic Analyzer',
+    rank: 147,
+    ourScore: 8.7,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Sixteen channels at 100 MHz with software that is easy to learn.',
+    excerpt:
+      'A USB logic analyzer with 16 channels at a 100 MHz sample rate, KingstVIS software and 30+ protocol decoders (I2C, SPI, UART, CAN), for Windows, macOS and Linux, per the listing.',
+    bestFor: 'Hobbyists moving past the cheapest analyzers who want more channels and speed.',
+    pros: ['16 channels', '100 MHz sample rate', 'KingstVIS software included', 'Windows, macOS and Linux'],
+    cons: ['Not the fastest at its level', 'Digital only', 'Software is its own, not sigrok'],
+    features: ['16 inputs', '100 MHz sampling', '30+ protocol decoders', 'USB, cross-platform'],
+    verdict:
+      'An oscilloscope shows one or two signals in detail. A logic analyzer shows many digital lines at once and, more usefully, decodes them: instead of squinting at pulses, you read "I2C write to address 0x3C" on screen. The LA1010 is a well-known mid-level choice. Sixteen channels cover a parallel display or several buses at once, 100 MHz is ample for hobby microcontroller work, and the bundled KingstVIS software is easy to learn. For the first time you need to see why a sensor will not answer, it is the right size of tool.',
+    roundupNote:
+      '16 channels at 100 MHz with friendly software and 30+ decoders. The sensible step up from the cheapest analyzers.',
+    firstSteps:
+      'Install KingstVIS, connect ground first, then clip one channel to the line you suspect. Set a sample rate at least four times the bus speed and add the matching protocol decoder.',
+    alternatives: [
+      { slug: 'lonely-binary-8-channel-logic-analyzer-kit', why: 'A low-cost 8-channel kit to start with.' },
+      { slug: 'saleae-logic-8-logic-analyzer', why: 'The professional choice, with analog inputs too.' },
+    ],
+    faqs: [
+      {
+        question: 'How many channels does the innomaker LA1010 have?',
+        answer: '16 input channels at a 100 MHz sample rate, per the listing.',
+      },
+      {
+        question: 'What protocols can the LA1010 decode?',
+        answer: 'More than 30, including I2C, SPI, UART and CAN, per the listing.',
+      },
+      {
+        question: 'Does the LA1010 work on a Mac?',
+        answer: 'Yes. The listing names Windows 10/11, macOS 10.12 and later, and Linux.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41mCNClJrXL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B0749G85W2',
+    slug: 'saleae-logic-8-logic-analyzer',
+    title: 'Saleae Logic 8',
+    fullTitle: 'Logic 8 (Black) - Saleae 8-Channel Logic Analyzer',
+    brand: 'Saleae',
+    category: 'test',
+    award: 'Best Professional Analyzer',
+    rank: 148,
+    ourScore: 8.7,
+    priceTier: '$$$',
+    featured: false,
+    tagline: 'The analyzer professionals reach for, with analog capture on every input.',
+    excerpt:
+      'An 8-input USB logic analyzer: each input works as digital (to 100 MS/s) or analog (to 10 MS/s), with SPI, I2C and 23+ more decoders, for Mac, Windows and Linux, per the listing.',
+    bestFor: 'Engineers and serious hobbyists who debug firmware often.',
+    pros: ['Inputs capture digital or analog', '25+ protocol decoders', 'Mac, Windows and Linux', 'Sold by Saleae'],
+    cons: ['Costs many times more than hobby analyzers', 'Only 8 channels', 'Analog rate (10 MS/s) is no oscilloscope'],
+    features: ['8 digital/analog inputs', '100 MS/s digital, 10 MS/s analog', 'SPI, I2C and 23+ decoders', 'USB 2.0'],
+    verdict:
+      'Saleae made the USB logic analyzer something engineers liked using, and its software is still the benchmark. The Logic 8\'s trick is that every input can record analog as well as digital, so you can see a slow ramp or a noisy edge alongside the decoded data. That is a real help when a bus works on the bench and fails in the enclosure. It costs far more than a hobby analyzer, though. Buy it if debugging firmware is part of your job or a serious habit; for occasional use, the clones and the LA1010 do the decoding for a fraction.',
+    roundupNote:
+      'The professional standard: every input records digital or analog, with excellent software. Many times the cost of hobby analyzers.',
+    firstSteps:
+      'Download Saleae\'s Logic software, connect ground, and enable both digital and analog on the channel you are probing. Watch the analog trace for slow edges or noise when decoded data looks wrong.',
+    alternatives: [
+      { slug: 'alientek-dl16-plus-logic-analyzer', why: '16 channels and a faster sample rate for far less.' },
+      { slug: 'innomaker-la1010-logic-analyzer', why: '16 digital channels and friendly software at a hobby price.' },
+    ],
+    faqs: [
+      {
+        question: 'Can the Saleae Logic 8 record analog signals?',
+        answer: 'Yes. Each of the 8 inputs works as digital (up to 100 MS/s) or analog (up to 10 MS/s), per the listing.',
+      },
+      {
+        question: 'What protocols does Saleae decode?',
+        answer: 'SPI, I2C and 23+ more analyzers, per the listing.',
+      },
+      {
+        question: 'Does Saleae Logic work on Mac and Linux?',
+        answer: 'Yes. The listing says it is cross-platform: Mac, Windows and Linux.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/31D-soGV5iL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B0CYP2BJSN',
+    slug: 'alientek-dl16-plus-logic-analyzer',
+    title: 'ALIENTEK DL16 Plus Logic Analyzer',
+    fullTitle:
+      'DL16 Plus USB Logic Analyzer with 500MHz Max Sample Rate,16Channels, 3.5Gbits Memory, USB 2.0 Interface,ARM FPGA Debug Protocol Decoding Software (DL16 Plus+Big/Small Test Hook)',
+    brand: 'ALIENTEK',
+    category: 'test',
+    award: 'Best for Speed',
+    rank: 149,
+    ourScore: 8.5,
+    priceTier: '$$',
+    featured: false,
+    tagline: 'Sixteen channels, a 500 MHz top rate and onboard memory.',
+    excerpt:
+      'A 16-channel USB logic analyzer with a 500 MHz maximum sample rate, onboard memory with stream mode, 120+ protocol decoders and 2 PWM outputs, in a metal case, per the listing.',
+    bestFor: 'Fast buses and FPGA work, where cheaper analyzers run out of speed.',
+    pros: ['500 MHz top sample rate', '16 channels', '120+ protocol decoders', 'Two PWM outputs for testing'],
+    cons: ['Listing is vague on memory figures', 'Smaller community than Saleae or sigrok tools', 'More than a beginner needs'],
+    features: ['16 channels', '500 MHz max sample rate', 'Hardware memory, stream mode', 'Metal CNC case, test hooks'],
+    verdict:
+      'Cheap 24 MHz analyzers stream samples straight to the PC, which limits how fast they can go. Analyzers like the DL16 Plus have onboard memory, so they can capture short bursts at much higher rates, here up to 500 MHz, then hand the data over. That matters for fast SPI, FPGA signals and glitches only a few nanoseconds long. The software decodes more than 120 protocols, and the analyzer can also output two PWM signals for testing. The listing\'s memory figures are muddled (the title says 3.5 Gbits, a bullet says 1G depth), so treat them as approximate.',
+    roundupNote:
+      'Onboard memory and a 500 MHz top rate across 16 channels, for fast buses and FPGA work. The listing\'s memory figures conflict.',
+    firstSteps:
+      'Use buffer mode for short, fast captures at high sample rates, and stream mode for long, slow captures. Connect ground on every probe cable you use.',
+    alternatives: [
+      { slug: 'saleae-logic-8-logic-analyzer', why: 'Analog capture and best-in-class software.' },
+      { slug: 'innomaker-la1010-logic-analyzer', why: '16 channels at 100 MHz, if you do not need the speed.' },
+    ],
+    faqs: [
+      {
+        question: 'What is the maximum sample rate of the ALIENTEK DL16 Plus?',
+        answer: '500 MHz, per the listing title.',
+      },
+      {
+        question: 'How many protocols does the DL16 Plus decode?',
+        answer: 'More than 120, with an open decoding library for custom protocols, per the listing.',
+      },
+      {
+        question: 'Which operating systems does it support?',
+        answer: 'Windows, Ubuntu and Mac, per the listing.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/41HZhu44YsL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B0FKGN3JMZ',
+    slug: 'lonely-binary-8-channel-logic-analyzer-kit',
+    title: 'LONELY BINARY 8-Channel Logic Analyzer Kit',
+    fullTitle:
+      'LONELY BINARY Logic Analyzer Kit, 8 Channel 24MHz USB with Breakout Boards | Base Module and Breadboard Adapter, USB-A and USB-C Cables, 10 Test Clips, 5 Alligator Clips, Storage Case, I2C SPI UART',
+    brand: 'LONELY BINARY',
+    category: 'test',
+    award: 'Best Starter Analyzer',
+    rank: 150,
+    ourScore: 8.4,
+    priceTier: '$',
+    featured: false,
+    tagline: 'A cheap 24 MHz analyzer, with the adapters that make it easy to hook up.',
+    excerpt:
+      'An 8-channel 24 MHz USB logic analyzer kit with a breakout board, breadboard adapter, USB-A and USB-C cables, 10 test clips, 5 alligator clips and a case, per the listing.',
+    bestFor: 'Arduino and ESP32 users debugging I2C, SPI and UART for the first time.',
+    pros: ['Breadboard adapter and breakout board', 'USB-A and USB-C cables', 'Test clips and case included', 'Very low cost'],
+    cons: ['24 MHz limits fast buses', 'Streams to the PC, no onboard memory', 'Listing does not name the software'],
+    features: ['8 channels, 24 MHz', 'Breakout and breadboard adapter boards', '10 test clips, 5 alligator clips', 'Windows, Mac, Linux'],
+    verdict:
+      'The 8-channel 24 MHz analyzer is the classic cheap first analyzer, and it is plenty for the buses Arduino projects use: I2C, slow SPI and serial. Many sellers ship a bare board and a tangle of wires. This kit adds a breadboard adapter, a breakout with clip pads, both USB cable types and a case, which removes most of the fiddly part. Pair it with free open-source software such as PulseView (sigrok) for protocol decoding.',
+    roundupNote:
+      'The classic 24 MHz 8-channel analyzer, plus adapters, clips and a case that make hookup easy. Plenty for Arduino buses.',
+    firstSteps:
+      'Install PulseView (sigrok), plug the breadboard adapter into your circuit\'s ground and signal rows, and capture at 4–10× the bus speed. Add the I2C or UART decoder to read the data.',
+    alternatives: [
+      { slug: 'keeyees-24mhz-8-channel-logic-analyzer', why: 'The same class of analyzer with SMD test hooks.' },
+      { slug: 'innomaker-la1010-logic-analyzer', why: '16 channels at 100 MHz when you outgrow 24 MHz.' },
+    ],
+    faqs: [
+      {
+        question: 'Is a 24 MHz logic analyzer enough for Arduino?',
+        answer: 'For I2C, UART and moderate-speed SPI, yes. Fast SPI or parallel buses need a faster analyzer.',
+      },
+      {
+        question: 'What comes in the LONELY BINARY kit?',
+        answer:
+          'The analyzer base module, a logic level breakout board, a breadboard adapter, USB-A and USB-C cables, 10 test clips, 5 alligator clips and a storage case, per the listing.',
+      },
+      {
+        question: 'What software works with it?',
+        answer:
+          'The listing does not name one. Analyzers of this type are commonly used with the free PulseView (sigrok) software; check with the seller.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51OkC2t7HKL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
+  {
+    asin: 'B07K6HXDH1',
+    slug: 'keeyees-24mhz-8-channel-logic-analyzer',
+    title: 'KeeYees 24 MHz 8-Channel Logic Analyzer',
+    fullTitle:
+      'KeeYees USB Logic Analyzer Device with 12PCS 6 Colors Test Hook Clip Set USB Cable 24MHz 8CH 8 Channel UART IIC SPI Debug for Arduino FPGA M100 SCM',
+    brand: 'KeeYees',
+    category: 'test',
+    award: 'Best Budget Analyzer',
+    rank: 151,
+    ourScore: 8.2,
+    priceTier: '$',
+    featured: false,
+    tagline: 'The lowest-cost way to see your I2C and serial data.',
+    excerpt:
+      'An 8-channel 24 MHz USB logic analyzer with 12 SMD test hook clips, compatible with sigrok for decoding RS232, SPI, I2C and 1-Wire, per the listing.',
+    bestFor: 'A first analyzer at the lowest cost.',
+    pros: ['12 SMD test hook clips', 'Works with sigrok, per the listing', 'Tutorial on GitHub', 'Lowest cost here'],
+    cons: ['24 MHz limits fast buses', 'Bare board, no adapter', 'Manual by request'],
+    features: ['8 channels, 24 MHz', '12 test hooks in 6 colors', 'USB cable', 'sigrok compatible'],
+    verdict:
+      'At this price there is no reason to debug a stubborn I2C sensor by guesswork. The KeeYees board is the common 24 MHz design, and it works with the free sigrok software for protocol decoding. Its useful extra is a set of 12 small hook clips that grip chip legs, which the bare board does not come with elsewhere. It is less tidy than the LONELY BINARY kit, with no adapter boards or case, but it does the same job.',
+    roundupNote:
+      'The cheapest way in: a 24 MHz analyzer with 12 hook clips, decoded with free sigrok software. No adapters or case.',
+    firstSteps:
+      'Install PulseView (sigrok). Clip ground first, then one hook onto the signal pin, and capture at several times the bus speed before adding a decoder.',
+    alternatives: [
+      { slug: 'lonely-binary-8-channel-logic-analyzer-kit', why: 'The same speed, with adapters, both USB cables and a case.' },
+      { slug: 'innomaker-la1010-logic-analyzer', why: 'More channels and four times the sample rate.' },
+    ],
+    faqs: [
+      {
+        question: 'Does the KeeYees logic analyzer work with sigrok?',
+        answer: 'The listing says it is compatible with sigrok for RS232, SPI, I2C and 1-Wire protocol analysis.',
+      },
+      {
+        question: 'What clips come with it?',
+        answer: '12 SMD IC test hook clips in 6 colors, per the listing.',
+      },
+      {
+        question: 'Where is the KeeYees tutorial?',
+        answer: 'The listing points to a tutorial on KeeYees\' GitHub and offers a PDF on request through Amazon.',
+      },
+    ],
+    image: 'https://m.media-amazon.com/images/I/51+EULxY1WL.jpg',
+    imageWidth: 500,
+    imageHeight: 500,
+    updatedAt: '2026-12-16',
+  },
 ];

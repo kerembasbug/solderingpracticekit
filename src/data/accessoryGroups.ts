@@ -164,6 +164,20 @@ export const ACCESSORY_GROUPS = [
     ],
   },
   {
+    key: 'parts-boards',
+    label: 'Component Kits & Perfboards',
+    href: '/best-electronic-component-kits',
+    slugs: [
+      'bojack-630-pcs-1-percent-resistor-kit',
+      'electrocookie-solderable-breadboard-pcb',
+      'mogaopi-1390-pcs-electronic-component-kit',
+      'bojack-630-pcs-electrolytic-capacitor-kit',
+      'elegoo-32-pcs-pcb-prototype-board-kit',
+      'bojack-600-pcs-ceramic-capacitor-kit',
+      'smraza-104-pcs-pcb-board-kit',
+    ],
+  },
+  {
     key: 'arduino-kits',
     label: 'Arduino Starter Kits',
     href: '/best-arduino-starter-kits',
