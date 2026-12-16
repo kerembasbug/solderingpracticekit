@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -64,7 +65,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'Best Complete Soldering Kits for Beginners (2026)',
+    title: `Best Complete Soldering Kits for Beginners (${TITLE_YEAR})`,
     description:
       'Complete soldering kits that put the iron, solder and basic tools in one box — plus the rare practice kit that includes the iron. Ranked for beginners.',
     url: '/best-complete-soldering-kits',
@@ -78,7 +79,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Complete Soldering Kits for Beginners (2026)"
+  title={`Best Complete Soldering Kits for Beginners (${TITLE_YEAR})`}
   description={`The ${kits.length} best complete soldering kits for beginners — iron, solder and tools in one box, plus a practice kit that includes the iron. Ranked, with honest pros and cons.`}
   type="article"
   jsonLd={jsonLd}

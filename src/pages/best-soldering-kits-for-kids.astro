@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -79,7 +80,7 @@ const quickAnswer =
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'Best Soldering Kits for Kids & Teens for 2026',
+    title: `Best Soldering Kits for Kids & Teens for ${TITLE_YEAR}`,
     description:
       'The best soldering kits for kids and teens — safe, fun STEM builds with playable results, ranked for younger makers. Plus age and safety guidance for parents.',
     url: '/best-soldering-kits-for-kids',
@@ -94,7 +95,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Soldering Kits for Kids & Teens (2026 Picks)"
+  title={`Best Soldering Kits for Kids & Teens (${TITLE_YEAR} Picks)`}
   description="Safe, fun soldering kits for kids and teens — STEM builds with playable results, ranked for younger makers, plus age and safety guidance for parents."
   type="article"
   jsonLd={jsonLd}

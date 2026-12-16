@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -66,7 +67,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: "The Best Logic Analyzers for Electronics (2026)",
+    title: `The Best Logic Analyzers for Electronics (${TITLE_YEAR})`,
     description:
       "Five USB logic analyzers from 24 MHz starter boards to 16-channel and professional models, with the channels, sample rates and decoders each listing states.",
     url: PATH,
@@ -80,7 +81,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Logic Analyzers for Electronics (2026)"
+  title={`Best Logic Analyzers for Electronics (${TITLE_YEAR})`}
   description={`${items.length} USB logic analyzers compared: 24 MHz starters, 16-channel models and Saleae. Channels, sample rates and decoders from the listings.`}
   type="article"
   jsonLd={jsonLd}

@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -118,7 +119,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Soldering Iron Tips, Tip Cleaners and Stands (2026)',
+    title: `The Best Soldering Iron Tips, Tip Cleaners and Stands (${TITLE_YEAR})`,
     description:
       'Brass wool, tip tinner, iron stands and replacement tips by series: ET for Weller, T18 for Hakko, 900M for Yihua-type stations, TS100 for pen irons.',
     url: PATH,
@@ -132,7 +133,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Soldering Iron Tips, Stands & Tip Cleaners (2026)"
+  title={`Best Soldering Iron Tips, Stands & Tip Cleaners (${TITLE_YEAR})`}
   description={`${items.length} picks for looking after a soldering tip: a brass wool cleaner, tip tinner, two stands, and replacement tips matched to the iron they fit.`}
   type="article"
   jsonLd={jsonLd}

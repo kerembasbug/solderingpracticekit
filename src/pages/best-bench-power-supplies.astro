@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -51,7 +52,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Bench Power Supplies for Hobby Electronics (2026)',
+    title: `The Best Bench Power Supplies for Hobby Electronics (${TITLE_YEAR})`,
     description: 'The best adjustable bench power supplies for hobby electronics, ranked — current-limited 30V 10A supplies with output switches, presets and USB charging.',
     url: '/best-bench-power-supplies',
     datePublished: '2026-09-28',
@@ -64,7 +65,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Bench Power Supply for Hobby Electronics (2026)"
+  title={`Best Bench Power Supply for Hobby Electronics (${TITLE_YEAR})`}
   description={`The ${items.length} best bench power supplies for hobby electronics, ranked — adjustable, current-limited 30V 10A supplies with output switches, memory presets and USB charging.`}
   type="article"
   jsonLd={jsonLd}

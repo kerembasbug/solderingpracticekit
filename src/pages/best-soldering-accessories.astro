@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -57,7 +58,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'Best Soldering Accessories for 2026',
+    title: `Best Soldering Accessories for ${TITLE_YEAR}`,
     description:
       'The soldering accessories that actually matter — desoldering pumps, wick, flux, helping hands, fume extractors and beginner solder. Reviewed and ranked.',
     url: '/best-soldering-accessories',
@@ -71,7 +72,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Soldering Accessories for 2026"
+  title={`Best Soldering Accessories for ${TITLE_YEAR}`}
   description="The soldering accessories worth owning — solder suckers, wick & flux, helping hands and fume extractors. Ranked and reviewed, with the gear that fixes mistakes and keeps you safe."
   type="article"
   jsonLd={jsonLd}
@@ -82,7 +83,7 @@ const jsonLd = jsonLdGraph(
     <Breadcrumbs items={crumbs} />
     <header class="mt-6 max-w-3xl">
       <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
-        The Best Soldering Accessories for 2026
+        The Best Soldering Accessories for {TITLE_YEAR}
       </h1>
       <p class="mt-5 text-lg leading-relaxed text-ink-600">
         An iron and solder get you started, but the accessories are what make soldering

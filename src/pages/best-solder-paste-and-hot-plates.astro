@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -69,7 +70,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Solder Paste and PCB Hot Plates (2026)',
+    title: `The Best Solder Paste and PCB Hot Plates (${TITLE_YEAR})`,
     description:
       'Solder paste by alloy (low-temperature, tin-lead, SAC305) and PCB hot plates by board size: seven picks with the melting points and plate sizes each listing states.',
     url: PATH,
@@ -83,7 +84,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Solder Paste & PCB Hot Plates for Reflow (2026)"
+  title={`Best Solder Paste & PCB Hot Plates for Reflow (${TITLE_YEAR})`}
   description={`${items.length} picks for reflow soldering: solder paste by alloy and melting point, and PCB hot plates by board size. Figures from the listings.`}
   type="article"
   jsonLd={jsonLd}

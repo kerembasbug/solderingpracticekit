@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -111,7 +112,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Flush Cutters and Tweezers for Electronics (2026)',
+    title: `The Best Flush Cutters and Tweezers for Electronics (${TITLE_YEAR})`,
     description:
       'Flush cutters for trimming component leads and tweezers for placing small parts: seven picks, with the cutting limits and tip shapes each listing states.',
     url: PATH,
@@ -125,7 +126,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Flush Cutters & Tweezers for Electronics (2026)"
+  title={`Best Flush Cutters & Tweezers for Electronics (${TITLE_YEAR})`}
   description={`${items.length} picks: flush cutters that trim component leads flat, and tweezers sets for placing small parts. Cutting limits and tip shapes from the listings.`}
   type="article"
   jsonLd={jsonLd}

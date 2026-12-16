@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -68,7 +69,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: "The Best Electronic Component Kits and Perfboards (2026)",
+    title: `The Best Electronic Component Kits and Perfboards (${TITLE_YEAR})`,
     description:
       "Resistor and capacitor kits, an all-in-one parts box, perfboards and solderable breadboards: seven picks with the values and sizes each listing states.",
     url: PATH,
@@ -82,7 +83,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Electronic Component Kits and Perfboards (2026)"
+  title={`Best Electronic Component Kits and Perfboards (${TITLE_YEAR})`}
   description={`${items.length} component kits and perfboards: resistor and capacitor sets, an all-in-one box and boards to solder to. Values and sizes from the listings.`}
   type="article"
   jsonLd={jsonLd}

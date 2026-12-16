@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 // Q4-DALGA-2026-10 ADAPTOR — uret/adaptor/solderingpracticekit_com.py ile solderingpracticekit.com~1 sayfasından üretildi (2026-10-09).
 // Elle düzenleme bir sonraki üretimde ezilir; değişikliği sayfa JSON'unda ya da adaptörde yapın.
 import Byline from '@/components/Byline.astro';
@@ -54,7 +55,7 @@ const listed = [...picks.map((k) => k.product), ...sectionProducts.flat()];
 
 const crumbs = [
   { name: 'Home', url: '/' },
-  { name: "Best Soldering Iron for Electronics Hobbyists (2026 Picks)", url: PATH },
+  { name: `Best Soldering Iron for Electronics Hobbyists (${TITLE_YEAR} Picks)`, url: PATH },
 ];
 
 const faqs = [
@@ -86,7 +87,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: "The Best Soldering Iron for Electronics Hobbyists: 2026 Picks by How Often You Solder",
+    title: `The Best Soldering Iron for Electronics Hobbyists: ${TITLE_YEAR} Picks by How Often You Solder`,
     description: "Six soldering irons for Arduino headers, kits and PCB repair, matched to how often you solder, plus what else to buy, tip advice and safe temperatures.",
     url: PATH,
     datePublished: "2026-10-09",
@@ -101,7 +102,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title={"Best Soldering Iron for Electronics Hobbyists (2026 Picks)"}
+  title={`Best Soldering Iron for Electronics Hobbyists (${TITLE_YEAR} Picks)`}
   description={"Six soldering irons for Arduino headers, kits and PCB repair, matched to how often you solder, plus what else to buy, tip advice and safe temperatures."}
   rawTitle
   type="article"
@@ -113,7 +114,7 @@ const jsonLd = jsonLdGraph(
     <Breadcrumbs items={crumbs} />
     <header class="mt-6 max-w-3xl">
       <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
-        The Best Soldering Iron for Electronics Hobbyists: 2026 Picks by How Often You Solder
+        The Best Soldering Iron for Electronics Hobbyists: {TITLE_YEAR} Picks by How Often You Solder
       </h1>
       <p class="mt-5 text-lg leading-relaxed text-ink-600">
         Six temperature-controlled irons for Arduino headers, through-hole kits and small PCB repairs, matched to how often you solder. Each pick lists what&#x27;s in the box and what you still need.

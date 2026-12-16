@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -76,7 +77,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Soldering Iron for 2026: Stations, Cordless & Budget Picks',
+    title: `The Best Soldering Iron for ${TITLE_YEAR}: Stations, Cordless & Budget Picks`,
     description:
       'The best soldering irons and stations to pair with a practice kit — for beginners, hobbyists and portable repairs. Reviewed and ranked.',
     url: '/best-soldering-irons',
@@ -90,7 +91,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title={`Best Soldering Iron for Electronics (2026): ${tools.length} Ranked`}
+  title={`Best Soldering Iron for Electronics (${TITLE_YEAR}): ${tools.length} Ranked`}
   description={`The best soldering iron for your budget: ${tools.length} stations, cordless and pen-style irons ranked — with quick picks for beginners, electronics, portable repairs and premium benches.`}
   type="article"
   jsonLd={jsonLd}
@@ -101,7 +102,7 @@ const jsonLd = jsonLdGraph(
     <Breadcrumbs items={crumbs} />
     <header class="mt-6 max-w-3xl">
       <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
-        The Best Soldering Iron for 2026: Stations, Cordless &amp; Budget Picks
+        The Best Soldering Iron for {TITLE_YEAR}: Stations, Cordless &amp; Budget Picks
       </h1>
       <p class="mt-5 text-lg leading-relaxed text-ink-600">
         Most failed first attempts at soldering come down to the iron, not the hands. The best

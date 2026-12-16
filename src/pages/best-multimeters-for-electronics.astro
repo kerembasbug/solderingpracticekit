@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -51,7 +52,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Multimeters for Electronics and Soldering (2026)',
+    title: `The Best Multimeters for Electronics and Soldering (${TITLE_YEAR})`,
     description: 'The best multimeters for electronics, ranked — budget meters for kit building, an auto-ranging True RMS all-rounder, a rugged trade meter and a professional Fluke.',
     url: '/best-multimeters-for-electronics',
     datePublished: '2026-09-28',
@@ -64,7 +65,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Multimeter for Electronics & Soldering (2026)"
+  title={`Best Multimeter for Electronics & Soldering (${TITLE_YEAR})`}
   description={`The ${items.length} best multimeters for electronics and soldering projects, ranked — from a budget continuity-checker to an auto-ranging True RMS all-rounder and a professional Fluke.`}
   type="article"
   jsonLd={jsonLd}

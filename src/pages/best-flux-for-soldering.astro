@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -92,7 +93,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Flux for Soldering Electronics (2026)',
+    title: `The Best Flux for Soldering Electronics (${TITLE_YEAR})`,
     description:
       'Soldering flux for electronics, chosen by job and form: a jar of rosin paste for wires, a no-clean syringe for SMD pads, a flux pen, tack flux for hot air and a liquid for wick.',
     url: PATH,
@@ -106,7 +107,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Flux for Soldering Electronics (2026)"
+  title={`Best Flux for Soldering Electronics (${TITLE_YEAR})`}
   description={`${items.length} soldering fluxes for electronics, chosen by job: rosin paste for wires, a no-clean syringe for SMD pads, a flux pen, tack flux for hot air and a liquid for wick. With what to clean afterwards.`}
   type="article"
   jsonLd={jsonLd}

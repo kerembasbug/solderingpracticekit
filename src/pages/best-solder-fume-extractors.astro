@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -104,7 +105,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Solder Fume Extractors (2026)',
+    title: `The Best Solder Fume Extractors (${TITLE_YEAR})`,
     description:
       'Solder fume extractors chosen by how much you solder: carbon fans for occasional kits, bench absorbers for regular sessions, and hose units with HEPA filters for long ones.',
     url: PATH,
@@ -118,7 +119,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Solder Fume Extractors (2026): Carbon Fans to HEPA"
+  title={`Best Solder Fume Extractors (${TITLE_YEAR}): Carbon Fans to HEPA`}
   description={`${items.length} solder fume extractors chosen by how much you solder: carbon fans for occasional kits, bench absorbers for regular use, HEPA hose units for long sessions.`}
   type="article"
   jsonLd={jsonLd}

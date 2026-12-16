@@ -20,6 +20,9 @@ function pick(importVal: string | undefined, key: string, fallback = ''): string
   return (fromProcess || importVal || fallback) as string;
 }
 
+/** Year in list-page titles, e.g. "Best X (2027)". Set at build time, so a rebuild on 1 January updates every title. */
+export const TITLE_YEAR = new Date().getFullYear();
+
 export const SITE = {
   /** Canonical production URL (no trailing slash). */
   url: pick(import.meta.env.SITE_URL, 'SITE_URL', 'https://solderingpracticekit.com').replace(

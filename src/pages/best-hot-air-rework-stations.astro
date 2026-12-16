@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -69,7 +70,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Hot Air Rework Stations for Electronics (2026)',
+    title: `The Best Hot Air Rework Stations for Electronics (${TITLE_YEAR})`,
     description:
       'Hot-air-only and 2-in-1 iron + hot air stations for surface-mount rework: seven picks with the temperature ranges, presets and box contents each listing states.',
     url: PATH,
@@ -83,7 +84,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Hot Air Rework Stations for Electronics (2026)"
+  title={`Best Hot Air Rework Stations for Electronics (${TITLE_YEAR})`}
   description={`${items.length} hot air rework stations for SMD work: hot air alone or 2-in-1 with an iron. Temperature ranges, presets and box contents from the listings.`}
   type="article"
   jsonLd={jsonLd}

@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -51,7 +52,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Oscilloscopes for Beginners and Hobbyists (2026)',
+    title: `The Best Oscilloscopes for Beginners and Hobbyists (${TITLE_YEAR})`,
     description: 'The best oscilloscopes for beginners, ranked — a budget learning scope, a 3-in-1 handheld, a 100MHz bench scope and a four-channel favourite.',
     url: '/best-oscilloscopes-for-beginners',
     datePublished: '2026-09-28',
@@ -64,7 +65,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Oscilloscope for Beginners & Hobbyists (2026)"
+  title={`Best Oscilloscope for Beginners & Hobbyists (${TITLE_YEAR})`}
   description={`The ${items.length} best oscilloscopes for beginners, ranked — a budget learning scope, a 3-in-1 handheld with multimeter and signal generator, and two benchtop scopes.`}
   type="article"
   jsonLd={jsonLd}

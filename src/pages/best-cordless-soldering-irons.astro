@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -65,7 +66,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Cordless Soldering Irons for 2026',
+    title: `The Best Cordless Soldering Irons for ${TITLE_YEAR}`,
     description:
       'The best cordless and portable soldering irons — battery, USB-C and butane — ranked for repairs, electronics and field work.',
     url: '/best-cordless-soldering-irons',
@@ -79,7 +80,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Cordless Soldering Iron (2026): Battery, USB-C & Butane"
+  title={`Best Cordless Soldering Iron (${TITLE_YEAR}): Battery, USB-C & Butane`}
   description={`The ${irons.length} best cordless soldering irons, ranked — battery irons that heat in seconds, USB-C portable irons and butane irons for off-grid repairs. Honest pros, cons and who each suits.`}
   type="article"
   jsonLd={jsonLd}
@@ -90,7 +91,7 @@ const jsonLd = jsonLdGraph(
     <Breadcrumbs items={crumbs} />
     <header class="mt-6 max-w-3xl">
       <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
-        The Best Cordless Soldering Irons for 2026
+        The Best Cordless Soldering Irons for {TITLE_YEAR}
       </h1>
       <p class="mt-5 text-lg leading-relaxed text-ink-600">
         A good cordless soldering iron heats up in seconds and goes wherever the repair is — the

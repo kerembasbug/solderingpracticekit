@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -111,7 +112,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Helping Hands and PCB Holders for Soldering (2026)',
+    title: `The Best Helping Hands and PCB Holders for Soldering (${TITLE_YEAR})`,
     description:
       'Helping hands and PCB holders chosen by what you hold: clips and flexible arms for wires, a rotating frame for through-hole boards, a low vise for surface-mount work.',
     url: PATH,
@@ -125,7 +126,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Helping Hands for Soldering (2026) & PCB Holders"
+  title={`Best Helping Hands for Soldering (${TITLE_YEAR}) & PCB Holders`}
   description={`${items.length} helping hands and PCB holders chosen by what you hold: flexible arms for wires, a rotating frame for through-hole boards, a low vise for surface-mount.`}
   type="article"
   jsonLd={jsonLd}

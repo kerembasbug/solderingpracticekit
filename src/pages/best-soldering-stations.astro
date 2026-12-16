@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -58,7 +59,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Soldering Stations for 2026',
+    title: `The Best Soldering Stations for ${TITLE_YEAR}`,
     description:
       'The best soldering stations ranked — beginner station kits, pro-grade Hakko and Weller benches, an ESD-safe value pick and a 2-in-1 hot air station.',
     url: '/best-soldering-stations',
@@ -72,7 +73,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Soldering Station (2026): Beginner, Pro & 2-in-1 Picks"
+  title={`Best Soldering Station (${TITLE_YEAR}): Beginner, Pro & 2-in-1 Picks`}
   description={`The ${stations.length} best soldering stations, ranked — beginner station kits, Hakko and Weller pro benches, an ESD-safe value station and a 2-in-1 hot air rework station.`}
   type="article"
   jsonLd={jsonLd}
@@ -83,7 +84,7 @@ const jsonLd = jsonLdGraph(
     <Breadcrumbs items={crumbs} />
     <header class="mt-6 max-w-3xl">
       <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
-        The Best Soldering Stations for 2026
+        The Best Soldering Stations for {TITLE_YEAR}
       </h1>
       <p class="mt-5 text-lg leading-relaxed text-ink-600">
         A soldering station is the most reliable way to make consistent joints: the separate base

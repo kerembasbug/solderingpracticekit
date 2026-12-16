@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -104,7 +105,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Soldering Microscopes and Magnifiers (2026)',
+    title: `The Best Soldering Microscopes and Magnifiers (${TITLE_YEAR})`,
     description:
       'Magnification for soldering chosen by the size of the part: a head magnifier or lamp for through-hole kits, a screen microscope for inspection and SMD, a stereo microscope for fine pitch.',
     url: PATH,
@@ -118,7 +119,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Soldering Microscopes & Magnifiers (2026)"
+  title={`Best Soldering Microscopes & Magnifiers (${TITLE_YEAR})`}
   description={`${items.length} ways to see a solder joint, chosen by part size: head magnifier and lamp for through-hole, screen microscopes for SMD, a stereo microscope for fine pitch.`}
   type="article"
   jsonLd={jsonLd}

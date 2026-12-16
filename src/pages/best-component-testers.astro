@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -67,7 +68,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Component Testers and LCR Meters (2026)',
+    title: `The Best Component Testers and LCR Meters (${TITLE_YEAR})`,
     description:
       'Transistor testers, an LCR meter, LCR tweezers and a capacitor ESR meter: five picks with the test frequencies, ranges and part types each listing states.',
     url: PATH,
@@ -81,7 +82,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Component Testers and LCR Meters (2026)"
+  title={`Best Component Testers and LCR Meters (${TITLE_YEAR})`}
   description={`${items.length} component testers compared: transistor testers, an LCR meter, SMD tweezers and an ESR meter. Ranges and part types from the listings.`}
   type="article"
   jsonLd={jsonLd}

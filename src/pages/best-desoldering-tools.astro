@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -92,7 +93,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Desoldering Tools (2026)',
+    title: `The Best Desoldering Tools (${TITLE_YEAR})`,
     description:
       'Desoldering tools chosen by the joint: pumps for through-holes, braid for flat pads and bridges, a heated pump for many-pin parts and a desoldering gun for regular repair work.',
     url: PATH,
@@ -106,7 +107,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Desoldering Tools (2026): Pumps, Wick & Guns"
+  title={`Best Desoldering Tools (${TITLE_YEAR}): Pumps, Wick & Guns`}
   description={`${items.length} desoldering tools chosen by the joint: pumps for through-holes, braid for flat pads and bridges, a heated pump for many-pin parts and a desoldering gun for regular repairs.`}
   type="article"
   jsonLd={jsonLd}

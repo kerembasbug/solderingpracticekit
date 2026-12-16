@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -86,7 +87,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Solder Wire for Electronics (2026)',
+    title: `The Best Solder Wire for Electronics (${TITLE_YEAR})`,
     description:
       'Solder wire for electronics, chosen by job: a 63/37 spool to learn on, fine wire for surface-mount pads, two lead-free options and a one-pound bench spool.',
     url: PATH,
@@ -100,7 +101,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Solder Wire for Electronics (2026)"
+  title={`Best Solder Wire for Electronics (${TITLE_YEAR})`}
   description={`${items.length} solder wires for electronics, chosen by job: 63/37 to learn on, fine wire for SMD pads, two lead-free spools and a one-pound bench spool. Alloy, diameter and flux for each.`}
   type="article"
   jsonLd={jsonLd}

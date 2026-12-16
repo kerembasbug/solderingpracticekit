@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 // Q4-DALGA-2026-10 ADAPTOR — uret/adaptor/solderingpracticekit_com.py ile solderingpracticekit.com~3 sayfasından üretildi (2026-10-09).
 // Elle düzenleme bir sonraki üretimde ezilir; değişikliği sayfa JSON'unda ya da adaptörde yapın.
 import Byline from '@/components/Byline.astro';
@@ -60,7 +61,7 @@ if (!shoppingSet) throw new Error('Set teen-maker-soldering-set not found');
 
 const crumbs = [
   { name: 'Home', url: '/' },
-  { name: "Soldering Kit for Teens: Best Builds for Ages 13–17 (2026)", url: PATH },
+  { name: `Soldering Kit for Teens: Best Builds for Ages 13–17 (${TITLE_YEAR})`, url: PATH },
 ];
 
 const faqs = [
@@ -92,7 +93,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: "Soldering Kits for Teens: The Best Builds for Ages 13–17 (2026)",
+    title: `Soldering Kits for Teens: The Best Builds for Ages 13–17 (${TITLE_YEAR})`,
     description: "Seven soldering kits teens will finish and use: a game console, speaker, clock, Arduino board and more. Plus what to add and how much to supervise.",
     url: PATH,
     datePublished: "2026-10-09",
@@ -107,7 +108,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title={"Soldering Kit for Teens: Best Builds for Ages 13–17 (2026)"}
+  title={`Soldering Kit for Teens: Best Builds for Ages 13–17 (${TITLE_YEAR})`}
   description={"Seven soldering kits teens will finish and use: a game console, speaker, clock, Arduino board and more. Plus what to add and how much to supervise."}
   rawTitle
   type="article"
@@ -119,7 +120,7 @@ const jsonLd = jsonLdGraph(
     <Breadcrumbs items={crumbs} />
     <header class="mt-6 max-w-3xl">
       <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
-        Soldering Kits for Teens: The Best Builds for Ages 13–17 (2026)
+        Soldering Kits for Teens: The Best Builds for Ages 13–17 ({TITLE_YEAR})
       </h1>
       <p class="mt-5 text-lg leading-relaxed text-ink-600">
         Teen-level soldering kits picked by what they become: a playable console, a Bluetooth speaker, an Arduino-compatible board, a desk clock, a sensor gadget and a first surface-mount board. Plus what to add and how much supervision teens need.

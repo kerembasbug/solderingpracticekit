@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 import StickyCta from '@/components/StickyCta.astro';
 import Byline from '@/components/Byline.astro';
 import BaseLayout from '@/layouts/BaseLayout.astro';
@@ -111,7 +112,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: 'The Best Wire Strippers for Electronics (2026)',
+    title: `The Best Wire Strippers for Electronics (${TITLE_YEAR})`,
     description:
       'Wire strippers chosen by the wire they fit: fine-wire strippers for 22–30 AWG jumpers, compact strippers for hookup wire, and self-adjusting ones for power leads.',
     url: PATH,
@@ -125,7 +126,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title="Best Wire Strippers for Electronics (2026), by Wire Gauge"
+  title={`Best Wire Strippers for Electronics (${TITLE_YEAR}), by Wire Gauge`}
   description={`${items.length} wire strippers matched to wire size: fine-wire strippers for 22–30 AWG, compact ones for hookup wire, and self-adjusting strippers for power leads.`}
   type="article"
   jsonLd={jsonLd}

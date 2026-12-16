@@ -1,4 +1,5 @@
 ---
+import { TITLE_YEAR } from '@/config/site';
 // Q4-DALGA-2026-10 ADAPTOR — uret/adaptor/solderingpracticekit_com.py ile solderingpracticekit.com~2 sayfasından üretildi (2026-10-09).
 // Elle düzenleme bir sonraki üretimde ezilir; değişikliği sayfa JSON'unda ya da adaptörde yapın.
 import Byline from '@/components/Byline.astro';
@@ -52,7 +53,7 @@ const listed = [...picks.map((k) => k.product), ...sectionProducts.flat()];
 
 const crumbs = [
   { name: 'Home', url: '/' },
-  { name: "Electronics Kits for Adults: 10 Soldering Builds for 2026", url: PATH },
+  { name: `Electronics Kits for Adults: 10 Soldering Builds for ${TITLE_YEAR}`, url: PATH },
 ];
 
 const faqs = [
@@ -84,7 +85,7 @@ const faqs = [
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: "Electronics Kits for Adults: 10 Soldering Builds Worth Finishing in 2026",
+    title: `Electronics Kits for Adults: 10 Soldering Builds Worth Finishing in ${TITLE_YEAR}`,
     description: "Electronics kits for adults that end in a speaker, radio, clock, game or learning board, with difficulty tiers and the tools you need to add.",
     url: PATH,
     datePublished: "2026-10-09",
@@ -99,7 +100,7 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title={"Electronics Kits for Adults: 10 Soldering Builds for 2026"}
+  title={`Electronics Kits for Adults: 10 Soldering Builds for ${TITLE_YEAR}`}
   description={"Electronics kits for adults that end in a speaker, radio, clock, game or learning board, with difficulty tiers and the tools you need to add."}
   rawTitle
   type="article"
@@ -111,7 +112,7 @@ const jsonLd = jsonLdGraph(
     <Breadcrumbs items={crumbs} />
     <header class="mt-6 max-w-3xl">
       <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
-        Electronics Kits for Adults: 10 Soldering Builds Worth Finishing in 2026
+        Electronics Kits for Adults: 10 Soldering Builds Worth Finishing in {TITLE_YEAR}
       </h1>
       <p class="mt-5 text-lg leading-relaxed text-ink-600">
         Ten soldering kits for grown-ups that end in something worth keeping: a speaker, radio, clock, lamp, game or learning board. Each has a difficulty tier and a note on what you still need, because none include an iron or solder.
