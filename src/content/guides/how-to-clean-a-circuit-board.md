@@ -14,7 +14,6 @@ relatedList: 'flux'
 boxTitle: 'No-clean flux, for less cleaning next time'
 relatedProducts:
   - mg-chemicals-8341-no-clean-flux-paste
-  - chip-quik-nc191-tack-flux
   - ifixit-portable-anti-static-mat
 faqs:
   - question: 'What is the best way to remove flux from a circuit board?'

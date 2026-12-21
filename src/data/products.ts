@@ -2866,8 +2866,8 @@ export const PRODUCTS: Product[] = [
       'Fit the plunger and tip, then press out a line about as thick as a pencil lead along the pads. Solder as normal; the paste turns liquid as it heats. Cap the syringe after use and store it upright so the tip does not clog.',
     alternatives: [
       {
-        slug: 'chip-quik-nc191-tack-flux',
-        why: 'A tackier no-clean flux that holds parts in place for hot-air rework.',
+        slug: 'mg-chemicals-835-rosin-flux-pen',
+        why: 'A flux pen for touch-ups and a row of IC pins, with less to clean up.',
       },
       {
         slug: 'sra-135-rosin-paste-flux',
@@ -3036,6 +3036,8 @@ export const PRODUCTS: Product[] = [
     ourScore: 8.5,
     priceTier: '$',
     featured: false,
+    // Out of stock on Amazon US since 21 Dec 2026; off the lists until it is back.
+    unlisted: true,
     tagline: 'Sticky no-clean flux that holds parts for hot air.',
     excerpt:
       'A 10 cc syringe of tacky, halogen-free no-clean flux. Tack flux is thick enough to hold a small part on its pads while hot air or an iron brings the solder up to temperature.',
@@ -6256,8 +6258,8 @@ export const PRODUCTS: Product[] = [
         why: 'Harder edges and a finer build, for daily use.',
       },
       {
-        slug: 'kata-micro-flush-cutters-2-pack',
-        why: 'Two low-cost cutters with safety caps.',
+        slug: 'hakko-chp-170-micro-cutter-2-pack',
+        why: 'Two cutters in one pack: one for leads, one for everything else.',
       },
     ],
     faqs: [
@@ -6578,6 +6580,8 @@ export const PRODUCTS: Product[] = [
     ourScore: 8.3,
     priceTier: '$',
     featured: false,
+    // Out of stock on Amazon US since 21 Dec 2026; off the lists until it is back.
+    unlisted: true,
     tagline: 'Two spring-loaded cutters with safety caps.',
     excerpt:
       'Two 5-inch flush cutters for soft wire up to 16 AWG. Per the listing the blades are 2.5 mm manganese steel with a 10 mm angled jaw, spring loaded, and each has a plastic safety cap.',

@@ -39,12 +39,6 @@ const jobs = [
     slug: 'mg-chemicals-835-rosin-flux-pen',
   },
   {
-    form: 'Tack',
-    job: 'Hot-air rework and reflow',
-    after: 'Can stay',
-    slug: 'chip-quik-nc191-tack-flux',
-  },
-  {
     form: 'Liquid',
     job: 'Soaking wick, long connectors',
     after: 'Wipe off',
@@ -95,7 +89,7 @@ const jsonLd = jsonLdGraph(
   articleSchema({
     title: `The Best Flux for Soldering Electronics (${TITLE_YEAR})`,
     description:
-      'Soldering flux for electronics, chosen by job and form: a jar of rosin paste for wires, a no-clean syringe for SMD pads, a flux pen, tack flux for hot air and a liquid for wick.',
+      'Soldering flux for electronics, chosen by job and form: a jar of rosin paste for wires, a no-clean syringe for SMD pads, a flux pen and a liquid for wick.',
     url: PATH,
     datePublished: '2026-12-08',
     dateModified: '2026-12-08',
@@ -108,7 +102,7 @@ const jsonLd = jsonLdGraph(
 
 <BaseLayout
   title={`Best Flux for Soldering Electronics (${TITLE_YEAR})`}
-  description={`${items.length} soldering fluxes for electronics, chosen by job: rosin paste for wires, a no-clean syringe for SMD pads, a flux pen, tack flux for hot air and a liquid for wick. With what to clean afterwards.`}
+  description={`${items.length} soldering fluxes for electronics, chosen by job: rosin paste for wires, a no-clean syringe for SMD pads, a flux pen and a liquid for wick. With what to clean afterwards.`}
   type="article"
   jsonLd={jsonLd}
   publishedTime="2026-12-08"
@@ -185,7 +179,7 @@ const jsonLd = jsonLdGraph(
             <tr><th scope="col" class="px-4 py-3">Type</th><th scope="col" class="px-4 py-3">Strength</th><th scope="col" class="px-4 py-3">Residue</th><th scope="col" class="px-4 py-3">On this list</th></tr>
           </thead>
           <tbody class="divide-y divide-ink-100 text-ink-700">
-            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">No-clean</th><td class="px-4 py-3">Mild</td><td class="px-4 py-3">Light film, can stay</td><td class="px-4 py-3">MG 8341, Chip Quik NC191</td></tr>
+            <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">No-clean</th><td class="px-4 py-3">Mild</td><td class="px-4 py-3">Light film, can stay</td><td class="px-4 py-3">MG 8341</td></tr>
             <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">RMA rosin</th><td class="px-4 py-3">Mild to medium</td><td class="px-4 py-3">Amber, usually cleaned</td><td class="px-4 py-3">QUIMTECH liquid. The MG 835 pens are rosin too; the listing does not give the grade</td></tr>
             <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">RA rosin</th><td class="px-4 py-3">Stronger</td><td class="px-4 py-3">Amber, clean it off boards</td><td class="px-4 py-3">SRA 135</td></tr>
             <tr><th scope="row" class="px-4 py-3 font-semibold text-ink-900">Water-soluble</th><td class="px-4 py-3">Very strong</td><td class="px-4 py-3">Must be washed promptly</td><td class="px-4 py-3">None</td></tr>
@@ -216,7 +210,7 @@ const jsonLd = jsonLdGraph(
       <h3>How these were chosen</h3>
       <p>
         We did not bench-test these fluxes. Each is on the list because its listing states what
-        kind of flux it is, and because the five cover different jobs and forms. Where a listing
+        kind of flux it is, and because the four cover different jobs and forms. Where a listing
         is thin or contradicts itself, the review says so. Our
         <a href="/how-we-rank">ranking method</a> explains the scores.
       </p>
