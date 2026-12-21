@@ -56,7 +56,7 @@ ${SITE.name} is an independent review and buying-guide site for soldering practi
 - [Best Hot Air Rework Stations](${origin}/best-hot-air-rework-stations): Hot-air-only and 2-in-1 iron + hot air stations for surface-mount rework, by how much rework you do.
 - [Best Solder Paste and Hot Plates](${origin}/best-solder-paste-and-hot-plates): Low-temperature, tin-lead and SAC305 solder paste, and PCB hot plates sized to the board.
 - [Best Electronic Component Kits and Perfboards](${origin}/best-electronic-component-kits): Resistor and capacitor kits, an all-in-one parts box, perfboards and solderable breadboards.
-- [Best Soldering Kits for Kids & Teens](${origin}/best-soldering-kits-for-kids): Safe, fun STEM builds ranked for younger makers.
+- [Best Soldering Kits for Kids](${origin}/best-soldering-kits-for-kids): Safe first builds by age, a kid-safe iron setup and science fair ideas.
 - [Best Soldering Kits for Teens](${origin}/best-soldering-kits-for-teens): Harder builds for 13–17-year-olds — game consoles, speakers, radios and surface-mount practice.
 - [Best Electronics Kits for Adults](${origin}/best-electronics-kits-for-adults): Ten soldering builds for adults that are worth finishing.
 - [Best Soldering Irons for Hobbyists](${origin}/best-soldering-irons-for-hobbyists): Soldering irons for electronics hobbyists, picked by how often you solder.

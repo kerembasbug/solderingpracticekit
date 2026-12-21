@@ -75,7 +75,7 @@ export const SETS: ProductSet[] = [
       },
       {
         question: 'What comes after the Jitterbug?',
-        answer: 'A build with a bigger payoff — the MiOYOOW line-following robot or the PEMENOL retro game console. Our best soldering kits for kids roundup ranks the next steps.',
+        answer: 'A build with a bigger payoff — the MiOYOOW line-following robot or the VOGURTIME mini piano. Our best soldering kits for kids roundup ranks the next steps.',
       },
     ],
     readMore: { label: 'Best soldering kits for kids, with age and safety advice', href: '/best-soldering-kits-for-kids' },

@@ -19,13 +19,15 @@ import {
   jsonLdGraph,
 } from '@/lib/seo';
 
-// Hand-picked kid- and teen-friendly builds (a playable, motivating result and
-// forgiving joints). Ordered by suitability for younger makers first.
+// Hand-picked kid-friendly builds (a motivating result and forgiving joints),
+// ordered by suitability for younger makers first. Kits whose maker states an
+// older age on the listing live on /best-soldering-kits-for-teens: PEMENOL
+// gives 15+ for its 7-in-1 console, so it is linked from here, not ranked.
 const KID_SLUGS = [
   'learn-to-solder-jitterbug-kit',
   'mioyoow-line-following-robot-soldering-kit',
-  'pemenol-retro-game-console-soldering-kit',
   'vogurtime-diy-piano-soldering-kit',
+  'elenco-practical-soldering-project-kit',
   'pemenol-rotating-globe-soldering-kit',
 ];
 
@@ -51,12 +53,22 @@ const faqs = [
   {
     question: 'Which soldering kit is best for a complete beginner child?',
     answer:
-      'A kit with very few joints and a fun, moving result — like the Jitterbug vibrating bug — is the classic first choice. It can be finished in one sitting, which keeps a child motivated, and there is little to go wrong. From there, a line-following robot or a game console kit adds more challenge.',
+      'A kit with very few joints and a fun, moving result — like the Jitterbug vibrating bug — is the classic first choice. It can be finished in one sitting, which keeps a child motivated, and there is little to go wrong. From there, a line-following robot or a mini piano adds more challenge.',
   },
   {
     question: 'Is soldering safe for kids?',
     answer:
       'It can be, with the right precautions: adult supervision at all times, a fume extractor or open window, safety glasses, and lead-free or carefully handled solder with hand-washing afterward. Never leave a child alone with a hot iron. See our soldering safety and fume guidance for the full checklist.',
+  },
+  {
+    question: 'Is there a soldering iron kit made for kids?',
+    answer:
+      'Not really. Kits sold for young builders are almost always the project only: a board and its parts, with no iron or solder. The practical route is to pair a short first kit with a temperature-controlled iron on a stable stand, thin solder, safety glasses and a heat-proof mat. Our child\'s first soldering set on this page lists one of each.',
+  },
+  {
+    question: 'Which soldering kit works for a school science fair?',
+    answer:
+      'Pick a kit that shows a principle the child can explain. A line-following robot demonstrates light sensors keeping a car on a dark line, and a two-tone siren demonstrates an oscillator circuit. Check the fair rules first, because rules on work with heat differ from fair to fair, and keep the question and the testing the student\'s own.',
   },
   {
     question: 'Do these kits include a soldering iron?',
@@ -73,19 +85,24 @@ const faqs = [
     answer:
       'About 30–45 minutes. Short, successful sessions keep children motivated and reduce the chance of rushed, careless handling of the hot iron.',
   },
+  {
+    question: 'What about soldering kits for teenagers?',
+    answer:
+      'Teenagers who have finished a first kit are ready for longer builds: a handheld game console, a Bluetooth speaker, a radio or a first surface-mount board. Those are ranked separately on our best soldering kits for teens page.',
+  },
 ];
 
 const quickAnswer =
-  'Most children can start soldering around age 8–10 with an adult guiding every joint, and from about 12 with close supervision. Start with a short kit that works at the end, such as the Jitterbug, then step up to a robot or game console. Pair it with a temperature-controlled iron on a stable stand, safety glasses and good ventilation.';
+  'Most children can start soldering around age 8–10 with an adult guiding every joint, and from about 12 with close supervision. Start with a short kit that works at the end, such as the Jitterbug, then step up to a line-following robot or a mini piano. Pair it with a temperature-controlled iron on a stable stand, safety glasses and good ventilation.';
 
 const jsonLd = jsonLdGraph(
   articleSchema({
-    title: `Best Soldering Kits for Kids & Teens for ${TITLE_YEAR}`,
+    title: `Best Soldering Kits for Kids (${TITLE_YEAR}): Safe First Builds by Age`,
     description:
-      'The best soldering kits for kids and teens — safe, fun STEM builds with playable results, ranked for younger makers. Plus age and safety guidance for parents.',
+      'Soldering kits for kids, ranked by age and difficulty: short first builds, robot and piano projects, what to add for a soldering iron kit, and science fair ideas.',
     url: '/best-soldering-kits-for-kids',
     datePublished: '2026-06-23',
-    dateModified: '2026-12-04',
+    dateModified: '2027-01-18',
     abstract: quickAnswer,
   }),
   itemListSchema(kits, '/best-soldering-kits-for-kids'),
@@ -95,27 +112,32 @@ const jsonLd = jsonLdGraph(
 ---
 
 <BaseLayout
-  title={`Best Soldering Kits for Kids & Teens (${TITLE_YEAR} Picks)`}
-  description="Safe, fun soldering kits for kids and teens — STEM builds with playable results, ranked for younger makers, plus age and safety guidance for parents."
+  title={`Best Soldering Kits for Kids (${TITLE_YEAR}): Safe First Builds by Age`}
+  description="Soldering kits for kids, picked by age: short first builds that work at the end, what to add for a kid-safe soldering iron setup, and science fair project ideas."
   type="article"
   jsonLd={jsonLd}
   publishedTime="2026-06-23"
-  modifiedTime="2026-12-04"
+  modifiedTime="2027-01-18"
 >
   <div class="container-px py-8 lg:py-12">
     <Breadcrumbs items={crumbs} />
     <header class="mt-6 max-w-3xl">
       <h1 class="text-4xl font-extrabold leading-tight tracking-tight text-ink-900 sm:text-5xl">
-        The Best Soldering Kits for Kids &amp; Teens
+        The Best Soldering Kits for Kids: Safe First Builds by Age
       </h1>
       <p class="mt-5 text-lg leading-relaxed text-ink-600">
-        Soldering is one of the most rewarding STEM skills a child can learn — as long as the kit
-        ends in something fun. These picks all finish as a playable gadget, with forgiving joints
-        and clear instructions. Below the picks you will find our
+        The best soldering kit for a kid is a short build that works at the end. For a first solder
+        at around 8–10 with an adult, that is the Jitterbug; a line-following robot, a mini piano
+        or a two-tone siren comes next. Below the picks you will find our
         <a href="#parents-guide" class="font-semibold text-brand-600 hover:text-brand-700">parent's guide</a>
-        to age, safety and the first session.
+        to age and safety, what to add for a
+        <a href="#iron-kit" class="font-semibold text-brand-600 hover:text-brand-700">soldering iron setup</a>,
+        and ideas for a
+        <a href="#science-fair" class="font-semibold text-brand-600 hover:text-brand-700">science fair project</a>.
+        Buying for a 13–17 year old? See the
+        <a href="/best-soldering-kits-for-teens" class="font-semibold text-brand-600 hover:text-brand-700">best soldering kits for teens</a>.
       </p>
-      <Byline updated="December 4, 2026" />
+      <Byline updated="January 18, 2027" />
     </header>
 
     <aside class="mt-8 max-w-3xl rounded-2xl border border-brand-200 bg-brand-50 p-6" aria-labelledby="quick-answer">
@@ -156,11 +178,13 @@ const jsonLd = jsonLdGraph(
         <tbody>
           <tr><td><strong>8–10</strong></td><td>Very few, large joints; finishable in one sitting</td><td><a href="/reviews/learn-to-solder-jitterbug-kit">Jitterbug</a></td></tr>
           <tr><td><strong>10–12</strong></td><td>Modest joint count with a clear payoff</td><td><a href="/reviews/mioyoow-line-following-robot-soldering-kit">Line-following robot</a>, <a href="/reviews/vogurtime-diy-piano-soldering-kit">mini piano</a></td></tr>
-          <tr><td><strong>12–14</strong></td><td>Longer builds with a game or gadget at the end</td><td><a href="/reviews/pemenol-retro-game-console-soldering-kit">7-in-1 console</a></td></tr>
-          <tr><td><strong>14+</strong></td><td>Weekend builds and first surface-mount practice</td><td><a href="/reviews/muxwell-bluetooth-speaker-soldering-kit">Bluetooth speaker kit</a>, <a href="/reviews/gikfun-smd-smt-welding-practice-board-ek7028">SMD practice board</a></td></tr>
+          <tr><td><strong>12–14</strong></td><td>Longer builds that teach how the circuit works</td><td><a href="/reviews/elenco-practical-soldering-project-kit">Two-tone siren</a>, <a href="/reviews/pemenol-rotating-globe-soldering-kit">rotating globe</a></td></tr>
+          <tr><td><strong>14+</strong></td><td>Weekend builds and first surface-mount practice</td><td><a href="/reviews/muxwell-bluetooth-speaker-soldering-kit">Bluetooth speaker kit</a>, <a href="/reviews/gikfun-smd-smt-welding-practice-board-ek7028">SMD practice board</a>; the <a href="/reviews/pemenol-retro-game-console-soldering-kit">7-in-1 game console</a> from 15, the age its maker gives</td></tr>
         </tbody>
       </table>
       <p>
+        The age bands are our guidance for supervised builds, not a rating printed on the box. Where a
+        maker states an age on its listing, follow that first.
         These are starting points; maturity and patience matter more than the number. If you are unsure,
         start with the shorter build — a quick success is far more motivating than an abandoned kit. Our
         <a href="/jitterbug-vs-robot-car-kit">Jitterbug vs robot car kit comparison</a> weighs the two most
@@ -202,8 +226,40 @@ const jsonLd = jsonLdGraph(
       </ol>
     </section>
 
-    <section class="mx-auto mt-16 max-w-3xl" aria-label="Shopping set">
-      <p class="mb-4 text-sm font-semibold text-ink-600">Rather not hunt for each part? Here is the whole list, ready for your cart.</p>
+    <section id="science-fair" class="prose prose-lg mt-16 max-w-3xl scroll-mt-24">
+      <h2>Soldering kits for a school science fair</h2>
+      <p>
+        Building a kit is a demonstration; a science fair project needs a question on top of it. The
+        kits that work best are the ones where a child can change one thing and measure what happens.
+      </p>
+      <table>
+        <thead>
+          <tr><th>Kit</th><th>What it demonstrates</th><th>A question to test</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="/reviews/mioyoow-line-following-robot-soldering-kit">Line-following robot</a></td><td>Light sensors telling a dark line from a pale floor and steering the car along it</td><td>How tight a curve can it follow? Does the width of the tape change the answer?</td></tr>
+          <tr><td><a href="/reviews/elenco-practical-soldering-project-kit">Two-tone siren</a></td><td>An oscillator (multivibrator) circuit switching between two tones</td><td>What sets the pitch? Which parts on the board form the oscillator?</td></tr>
+          <tr><td><a href="/reviews/learn-to-solder-jitterbug-kit">Jitterbug</a></td><td>A battery, a switch, two LEDs and a vibration motor as one complete circuit</td><td>Does the surface (wood, paper, tile) change how far it travels in 30 seconds?</td></tr>
+        </tbody>
+      </table>
+      <p>
+        Read the fair's rules before buying: rules on work with heat and on adult help differ from
+        fair to fair. Photograph each stage of the soldering for
+        the display board, and keep the question and the testing the student's own work. For the
+        soldering itself, our <a href="/guides/how-to-solder-a-circuit-board">circuit board soldering guide</a>
+        covers the order to fit the parts in.
+      </p>
+    </section>
+
+    <section id="iron-kit" class="mx-auto mt-16 max-w-3xl scroll-mt-24" aria-label="Shopping set">
+      <h2 class="text-2xl font-extrabold tracking-tight text-ink-900">A soldering iron kit for kids: what to put together</h2>
+      <p class="mt-4 leading-relaxed text-ink-600">
+        The project kits on this page do not come with an iron or solder, and all-in-one iron kits
+        are not designed around a child's first session. So the kid-friendly "soldering iron kit" is one you assemble: a short first
+        project, a temperature-controlled iron that lives in a stable stand, thin solder, safety
+        glasses, a heat-proof mat and a small fume extractor.
+      </p>
+      <p class="mb-4 mt-4 text-sm font-semibold text-ink-600">Rather not hunt for each part? Here is the whole list, ready for your cart.</p>
       <ProductSet set={shoppingSet} />
     </section>
 
