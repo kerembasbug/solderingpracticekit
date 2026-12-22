@@ -8,7 +8,7 @@ takeaways:
   - 'Lift braid and iron together, or the braid solders itself to the pad.'
   - 'A used section will not absorb more solder. Cut it off.'
 pubDate: 2026-12-04
-updatedDate: 2026-12-11
+updatedDate: 2026-12-22
 category: 'Technique'
 relatedList: 'desoldering'
 boxTitle: 'Desoldering tools from this guide'
@@ -76,6 +76,11 @@ It is slower than a pump for emptying filled through-holes. Our [solder sucker v
 9. **Clean the area** with isopropyl alcohol if the flux leaves residue, then check the pad.
 
 Two habits prevent most damage. **Do not drag or scrub** the braid across the board, because that can scratch or lift pads. And **work near the end of the braid**: a long tail of used braid only draws heat away from the joint.
+
+<figure>
+<img src="/images/guides/steps/solder-wick-in-use.jpg" alt="Soldering iron pressing copper braid onto a pad, with the braid turning silver under the tip" width="1200" height="670" loading="lazy" decoding="async" />
+<figcaption>The iron goes on top of the braid. Where the braid turns silver, it is full: trim it and move to a clean section. AI-generated illustration.</figcaption>
+</figure>
 
 ## Choosing solder wick: width and flux type
 

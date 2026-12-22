@@ -45,6 +45,11 @@ The tip is where heat leaves the iron and enters the joint. Its shape decides ho
 
 Variations exist: bent conicals for awkward angles, hoof or "gull-wing" tips with a hollow for drag soldering, and very wide chisels for heavy joints. The four above cover almost every hobby job.
 
+<figure>
+<img src="/images/guides/steps/soldering-tip-shapes.jpg" alt="Five soldering iron tips in a row: conical, chisel, bevel, knife and bent" width="1200" height="670" loading="lazy" decoding="async" />
+<figcaption>From left: conical, chisel, bevel, knife, and a bent tip for reaching around parts. AI-generated illustration.</figcaption>
+</figure>
+
 ## Why size matters more than temperature
 
 Heat flows through contact area. A 2.4 mm chisel laid against a pad and lead touches far more metal than the point of a conical tip, so it delivers heat faster at the same setting.

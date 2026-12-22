@@ -9,7 +9,7 @@ takeaways:
   - 'Bridges and blobs mean too much solder; wick or sucker fixes them in seconds.'
   - 'Lifted pads come from too much heat for too long — bigger tip, shorter contact.'
 pubDate: 2026-02-26
-updatedDate: 2026-12-11
+updatedDate: 2026-12-22
 category: 'Troubleshooting'
 set: 'beginner-soldering-bench'
 relatedList: 'desoldering'
@@ -43,6 +43,11 @@ Every solderer makes these mistakes early on. The good news: each has a clear ca
 
 **The fix:** Press the tip to both surfaces first, let them heat, then feed solder into the joint.
 
+<figure>
+<img src="/images/guides/steps/heating-pad-and-lead.jpg" alt="Soldering iron tip touching the pad and the lead while solder wire feeds in from the other side" width="1200" height="670" loading="lazy" decoding="async" />
+<figcaption>The iron heats the pad and the lead together. The solder goes in from the other side and melts on the joint, not on the tip. AI-generated illustration.</figcaption>
+</figure>
+
 ## 3. A dirty or un-tinned tip
 
 **The problem:** A blackened, dull tip won't transfer heat, so nothing flows.
@@ -60,6 +65,11 @@ Every solderer makes these mistakes early on. The good news: each has a clear ca
 **The problem:** Solder accidentally connects two adjacent pads or pins.
 
 **The fix:** Add flux and drag a clean tip across the bridge, or wick it away with [desoldering braid](/best-desoldering-tools).
+
+<figure>
+<img src="/images/guides/steps/solder-bridge.jpg" alt="Row of header pins with a blob of solder joining two neighbouring pins" width="1200" height="670" loading="lazy" decoding="async" />
+<figcaption>A bridge. One blob joins two pins that should be separate. AI-generated illustration.</figcaption>
+</figure>
 
 ## 6. Lifted or burned pads
 

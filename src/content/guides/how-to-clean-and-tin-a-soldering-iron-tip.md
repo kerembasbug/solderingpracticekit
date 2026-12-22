@@ -50,6 +50,11 @@ That iron plating is the part you are protecting. Once it wears through, solder 
 
 A shiny, silver tip works. A dull, blackened tip does not — no matter how hot it is — because the oxide layer blocks heat transfer.
 
+<figure>
+<img src="/images/guides/steps/tinned-vs-oxidized-tip.jpg" alt="Two chisel soldering tips side by side: one bright and tinned, one black and oxidized" width="1200" height="670" loading="lazy" decoding="async" />
+<figcaption>Left: a tinned tip that carries heat into the joint. Right: an oxidized tip that solder will not stick to. AI-generated illustration.</figcaption>
+</figure>
+
 ## Signs your tip needs attention
 
 - Solder balls up on the tip instead of spreading across it.
@@ -71,6 +76,11 @@ While soldering, clean the tip every few joints:
 
 1. Wipe it on **brass wool** (preferred) or a damp sponge.
 2. Re-tin with a touch of fresh solder if it looks dry.
+
+<figure>
+<img src="/images/guides/steps/cleaning-tip-brass-wool.jpg" alt="Soldering iron tip pushed into a tin of coiled brass wool" width="1200" height="670" loading="lazy" decoding="async" />
+<figcaption>Push the tip into the brass wool a few times, then add fresh solder. AI-generated illustration.</figcaption>
+</figure>
 
 ## Tip cleaners compared
 

@@ -58,6 +58,11 @@ The dose makes the poison. A few minutes a month near an open window is very dif
 
 **4. Handle leaded solder responsibly.** Although the fumes are essentially lead-free, the solder itself is not. Do not eat or drink at the bench, and **wash your hands** when you finish. Better still, use [lead-free solder](/guides/lead-free-vs-leaded-solder) for work that will be handled by others or by children.
 
+<figure>
+<img src="/images/guides/steps/fume-extractor-position.jpg" alt="Bench fume extractor beside a circuit board, pulling smoke sideways away from the person soldering" width="1200" height="670" loading="lazy" decoding="async" />
+<figcaption>Put the extractor beside the board, level with the joint, so the smoke moves sideways and not up past your face. AI-generated illustration.</figcaption>
+</figure>
+
 ## A sensible setup
 
 You do not need a lab. A [decent station](/reviews/yihua-926-iii-soldering-station) or iron, a small fume absorber beside your work, a window cracked open, and clean hands afterward covers the vast majority of hobby soldering safely. Add safety glasses when clipping component legs and you have a bench you can use for years without worry.

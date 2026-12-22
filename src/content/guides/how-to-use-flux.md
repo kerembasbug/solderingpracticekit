@@ -8,7 +8,7 @@ takeaways:
   - 'Pens are tidiest for boards, paste or gel for SMD and larger joints.'
   - 'If solder balls up or will not flow, the answer is almost always flux.'
 pubDate: 2026-06-23
-updatedDate: 2026-12-11
+updatedDate: 2026-12-22
 category: 'Materials'
 heroImage: '/images/guides/how-to-use-flux.jpg'
 relatedList: 'flux'
@@ -82,6 +82,11 @@ A flux pen is a marker-style applicator filled with liquid flux, usually no-clea
 4. **Clean up if needed.** Wipe rosin or water-soluble residue away with isopropyl alcohol; no-clean residue can usually stay.
 
 A clean tip and the right temperature matter too — work at around 315–340°C (600–650°F) with leaded solder, and keep your tip [clean and tinned](/guides/how-to-clean-and-tin-a-soldering-iron-tip).
+
+<figure>
+<img src="/images/guides/steps/flux-on-smd-pads.jpg" alt="Syringe laying a thin line of amber flux gel across a row of bare pads" width="1200" height="670" loading="lazy" decoding="async" />
+<figcaption>A thin line of gel flux across the pads is enough. AI-generated illustration.</figcaption>
+</figure>
 
 ## Using flux for different jobs
 

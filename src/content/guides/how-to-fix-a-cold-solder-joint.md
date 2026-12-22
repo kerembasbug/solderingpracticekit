@@ -49,6 +49,16 @@ Look closely (a [magnifier or helping-hands tool](/reviews/kaisiking-helping-han
 - **Cracks or a ring** around the component lead
 - The joint can sometimes be **wiggled** or the part moves
 
+<figure>
+<img src="/images/guides/steps/good-solder-joint.jpg" alt="Good solder joint: a smooth shiny cone of solder covers the whole pad and climbs the lead" width="1200" height="670" loading="lazy" decoding="async" />
+<figcaption>A good joint. The solder covers the pad, thins out at the edge and curves inward up the lead. AI-generated illustration.</figcaption>
+</figure>
+
+<figure>
+<img src="/images/guides/steps/cold-solder-joint.jpg" alt="Cold solder joint: a dull grainy ball of solder sits on the pad without bonding to it" width="1200" height="670" loading="lazy" decoding="async" />
+<figcaption>A cold joint. A dull, grainy ball grips the lead, with a gap where it should meet the pad. AI-generated illustration.</figcaption>
+</figure>
+
 Electrically, cold joints cause flaky behaviour: a circuit that works when you press on it, then stops; intermittent faults; or no connection at all.
 
 ## Why cold joints happen
@@ -109,6 +119,11 @@ People searching for cold joints often come across **solder cold flow**, which i
 | Typical location | Anywhere, especially large pads | Heavy parts, connectors, hot components, flexing boards |
 | Appearance | Dull ball, poor wetting | A fine circular crack around the lead of an otherwise good joint |
 | Fix | Reflow with flux | Reflow, then relieve the stress (support, strain relief, better mounting) |
+
+<figure>
+<img src="/images/guides/steps/cracked-solder-joint.jpg" alt="Cracked solder joint with a thin dark ring around a thick connector pin" width="1200" height="670" loading="lazy" decoding="async" />
+<figcaption>A creep crack. The cone looks sound, but a thin dark ring separates it from the pin. AI-generated illustration.</figcaption>
+</figure>
 
 A cracked ring around the lead of a large capacitor, a power connector or a heatsinked regulator on an older board is usually creep, not a soldering mistake. Reflowing it restores the connection, but adding mechanical support stops it recurring.
 
