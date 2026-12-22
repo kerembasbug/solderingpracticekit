@@ -46,6 +46,8 @@ Temperature is one of the most misunderstood parts of soldering. Beginners often
 
 These are starting points, not laws. The guiding rule: **use the lowest temperature that lets you make a clean joint in about 2–3 seconds.**
 
+**No temperature dial on your iron?** Then you cannot set any of these numbers; a basic iron just heats up until it levels off. You need an iron or station with temperature control, and our <a href="/best-soldering-stations" data-cta-label="Stations list (under chart)" data-cta-position="inline">soldering station list</a> compares them side by side.
+
 ## Solder melting points (and why the iron runs hotter)
 
 Your iron is set far above the melting point of the solder — and that is correct. The tip has to push heat *into* a cold pad and component lead fast enough to melt the solder and let it flow before the flux burns away. A tip roughly 100–150°C above the solder's melting point does that without cooking the board.
