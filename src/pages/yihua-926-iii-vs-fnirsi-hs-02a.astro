@@ -41,6 +41,20 @@ const faqs = [
   },
 ];
 
+const specs: [string, string, string][] = [
+  ['Type', 'Bench station', 'Pen iron'],
+  ['Power', '60W', 'Up to 100W'],
+  ['Runs on', '110–127V wall outlet', '9–20V over USB-C; 100W adapter in the kit'],
+  ['Temperature range', '194–896°F', '212–842°F'],
+  ['Tip family', '900M', 'F245'],
+  ['Tips in the kit', 'Six', 'Six: K, KU, JS, I, C2, B'],
+  ['Auto sleep', 'Yes: 5, 10 or 30 minutes', 'Yes'],
+  ['Also in the box', 'Two helping hands, solder, solder sucker, tweezers, sponge', 'Case, stand, brass tip cleaner, solder wire'],
+];
+const sources = [
+  { name: 'Tom\'s Hardware\'s HS-02 review', url: 'https://www.tomshardware.com/maker-stem/fnirsi-hs-02-review' },
+];
+
 const jsonLd = jsonLdGraph(
   articleSchema({
     title: 'YIHUA 926 III vs FNIRSI HS-02A: Soldering Station or Smart Pencil Iron?',
@@ -48,7 +62,7 @@ const jsonLd = jsonLdGraph(
       'YIHUA 926 III vs FNIRSI HS-02A compared: temperature control, accessories, wattage and value — which iron is right for your bench?',
     url: '/yihua-926-iii-vs-fnirsi-hs-02a',
     datePublished: '2026-06-28',
-    dateModified: '2026-06-28',
+    dateModified: '2026-12-22',
   }),
   breadcrumbSchema(crumbs),
   faqSchema(faqs),
@@ -61,7 +75,7 @@ const jsonLd = jsonLdGraph(
   type="article"
   jsonLd={jsonLd}
   publishedTime="2026-06-28"
-  modifiedTime="2026-06-28"
+  modifiedTime="2026-12-22"
 >
   <div class="container-px py-8 lg:py-12">
     <Breadcrumbs items={crumbs} />
@@ -81,7 +95,7 @@ const jsonLd = jsonLdGraph(
     <div class="mx-auto mt-8 max-w-3xl"><AffiliateDisclosure /></div>
 
     <div class="mt-12">
-      <VsComparison a={a} b={b} />
+      <VsComparison a={a} b={b} specs={specs} sources={sources} />
     </div>
 
     <section class="prose prose-lg mx-auto mt-16 max-w-3xl">
@@ -96,10 +110,10 @@ const jsonLd = jsonLdGraph(
       <p>
         The <strong>{b.title}</strong> takes a different approach: all 100W of regulation fits
         inside a pencil iron no bigger than a chunky pen, with a clear smart display and three
-        preset temperatures. It heats in seconds and holds temperature under load — more so than
+        preset temperatures. It is powered over USB-C, and a 100W adapter comes in the kit. It heats in seconds and holds temperature under load — more so than
         the YIHUA, watt for watt, because 100W has more thermal headroom when you push it into
-        a big ground plane. The storage case is a neat bonus. What it lacks is the accessory
-        bundle; you bring your own solder, sucker and tip cleaner.
+        a big ground plane. The storage case is a neat bonus. The case also holds a
+        stand, a brass tip cleaner and some solder; there are no helping hands or solder sucker.
       </p>
 
       <h2>Choose the {a.title} if…</h2>

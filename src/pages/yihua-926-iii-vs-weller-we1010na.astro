@@ -41,6 +41,21 @@ const faqs = [
   },
 ];
 
+const specs: [string, string, string][] = [
+  ['Iron power', '60W', '70W'],
+  ['Temperature range', '194–896°F', '200–850°F'],
+  ['Claimed heat-up', 'Not stated', '28 seconds from 120 to 660°F'],
+  ['Tip family', '900M', 'Weller ET'],
+  ['Auto sleep or setback', 'Yes: 5, 10 or 30 minutes', 'Yes'],
+  ['Temperature calibration', 'Yes', 'Not listed'],
+  ['Settings lock', 'Not listed', 'Yes, by password'],
+  ['ESD safe', 'Not stated for the station', 'Yes'],
+  ['In the box', 'Six tips, two helping hands, solder, solder sucker, tweezers, sponge', 'One ETA tip, safety rest, sponge'],
+];
+const sources = [
+  { name: 'Weller', url: 'https://www.weller-tools.com/us/en/industrial-soldering/products/soldering-stations/we1010na' },
+];
+
 const jsonLd = jsonLdGraph(
   articleSchema({
     title: 'YIHUA 926 III vs Weller WE1010NA: Is the Premium Brand Worth It?',
@@ -48,7 +63,7 @@ const jsonLd = jsonLdGraph(
       'YIHUA 926 III vs Weller WE1010NA compared: budget bundle versus professional-grade brand. Which soldering station is actually worth your money?',
     url: '/yihua-926-iii-vs-weller-we1010na',
     datePublished: '2026-07-17',
-    dateModified: '2026-07-17',
+    dateModified: '2026-12-22',
   }),
   breadcrumbSchema(crumbs),
   faqSchema(faqs),
@@ -61,7 +76,7 @@ const jsonLd = jsonLdGraph(
   type="article"
   jsonLd={jsonLd}
   publishedTime="2026-07-17"
-  modifiedTime="2026-07-17"
+  modifiedTime="2026-12-22"
 >
   <div class="container-px py-8 lg:py-12">
     <Breadcrumbs items={crumbs} />
@@ -81,7 +96,7 @@ const jsonLd = jsonLdGraph(
     <div class="mx-auto mt-8 max-w-3xl"><AffiliateDisclosure /></div>
 
     <div class="mt-12">
-      <VsComparison a={a} b={b} />
+      <VsComparison a={a} b={b} specs={specs} sources={sources} />
     </div>
 
     <section class="prose prose-lg mx-auto mt-16 max-w-3xl">
@@ -90,7 +105,7 @@ const jsonLd = jsonLdGraph(
         The <strong>{a.title}</strong> wins on immediate value: a 60W digital station with six
         spare tips, helping hands, solder, a solder sucker and tweezers, all in one box at a
         budget-friendly price. For most hobby soldering — practice kits, project builds, small
-        repairs — it performs every bit as well as stations costing much more, and you are not
+        repairs — it has the features that matter, and you are not
         stuck buying accessories separately.
       </p>
       <p>

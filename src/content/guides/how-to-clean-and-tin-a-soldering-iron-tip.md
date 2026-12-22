@@ -9,7 +9,7 @@ takeaways:
   - 'Tin the tip before switching off — a bare tip oxidizes while it cools.'
   - 'Run the lowest temperature that makes solder flow in 2–3 seconds; heat is what kills tips.'
 pubDate: 2026-03-18
-updatedDate: 2026-12-11
+updatedDate: 2026-12-22
 category: 'Maintenance'
 relatedList: 'tip-care'
 boxTitle: 'Tip care tools from this guide'
@@ -81,6 +81,8 @@ While soldering, clean the tip every few joints:
 | **Tip tinner / activator** | Mild abrasive paste plus flux | Revives oxidized tips | For occasional use, not every joint |
 | **Flux** | Chemically strips oxide | Helps re-tin a stubborn tip | Messy if overused |
 
+Timing matters too. Hakko advises cleaning the tip just *before* you solder, not after. The old solder left on the tip shields it from air while it waits in the stand.
+
 Use brass wool for everyday cleaning, keep tip tinner for rescue jobs, and if you use a sponge, keep it damp rather than soaking wet.
 
 ## Reviving a black, oxidized tip
@@ -113,3 +115,8 @@ High-tin **lead-free** alloys are harder on tips than leaded solder. Expect tips
 Replace a tip when the working end is visibly pitted, hollowed or deformed, when bare copper shows through, or when it will not tin even after tip tinner. Tips are consumables; keeping a spare of your everyday shape avoids interrupting a project. Tips are sold by series and are not interchangeable; our [tips and tip cleaners list](/best-soldering-iron-tips-and-tip-cleaners) matches each one to the iron it fits.
 
 Look after your tips and a single one can last a long time. Pair good tip care with the right [solder](/guides/solder-wire-types-and-gauge) and a [practice kit](/best-soldering-practice-kits), and your joints will improve immediately.
+
+## Sources
+
+- Hakko, [How to keep the soldering tip in good condition while soldering](https://www.hakko.com/english/support/maintenance/detail.php?seq=183): first use, when to clean, and photos of good and oxidized tips.
+- PINE64, [Pinecil Tips](https://pine64.org/documentation/Pinecil/Tips/): signs that a tip has failed.

@@ -8,7 +8,7 @@ takeaways:
   - 'A carbon-filter desk extractor is enough for hobby use; a window fan works too.'
   - 'Children and classrooms: extractor, lead-free solder and hand washing every session.'
 pubDate: 2026-06-23
-updatedDate: 2026-12-11
+updatedDate: 2026-12-22
 category: 'Safety'
 heroImage: '/images/guides/soldering-fume-safety.jpg'
 relatedList: 'fume-extractors'
@@ -40,7 +40,7 @@ That changes how you protect yourself. The airborne risk is the flux smoke; the 
 
 ## The health risk
 
-Rosin flux fume is a recognised respiratory sensitiser. Occasional exposure in a ventilated room is low-risk, but **regular, close-up inhalation** can cause:
+Rosin flux fume is a recognised respiratory sensitiser. The UK's Health and Safety Executive calls it a top cause of occupational asthma among people who solder for a living. Occasional exposure in a ventilated room is low-risk, but **regular, close-up inhalation** can cause:
 
 - Eye, nose and throat irritation
 - Coughing and respiratory discomfort
@@ -50,7 +50,7 @@ The dose makes the poison. A few minutes a month near an open window is very dif
 
 ## How to protect yourself
 
-**1. Keep the smoke out of your face.** This is the simplest, highest-impact step. A small carbon-filter [fume extractor](/reviews/kotto-solder-fume-extractor) sat beside your work pulls the plume sideways and away from you. It is the cheapest meaningful safety upgrade you can make.
+**1. Keep the smoke out of your face.** This is the simplest, highest-impact step. A small carbon-filter [fume extractor](/reviews/kotto-solder-fume-extractor) sat beside your work pulls the plume sideways and away from you. It is a cheap first step, with a limit worth knowing: the UK's Health and Safety Executive says bench-top boxes are of limited use unless they have a HEPA filter. Treat a carbon-only fan as an addition to ventilation, not a replacement for it.
 
 **2. Ventilate.** Even an open window makes a real difference. For frequent soldering, the gold standard is a fume extractor that vents *outside* rather than just filtering and recirculating.
 
@@ -77,7 +77,7 @@ Position matters as much as the device: an extractor works best close to the joi
 ## Choosing a fume extractor
 
 - **Capture distance:** the closer it sits to the joint, the more it catches; a small unit near the work beats a bigger one across the bench.
-- **Filter type:** activated carbon absorbs some of the fumes; units with a particle pre-filter handle heavier use better.
+- **Filter type:** activated carbon absorbs some of the fumes; but the particles need a HEPA filter. If you solder often, choose a unit that has both.
 - **Replaceable filters:** check they are available and inexpensive, and replace them when they darken or the smell returns.
 - **Noise:** you will run it for whole sessions, so a quieter fan matters.
 
@@ -99,3 +99,9 @@ Groups multiply the fumes. Use extraction at every station or strong ventilation
 
 
 For the full beginner kit, see our [tools checklist](/guides/soldering-tools-checklist-for-beginners).
+
+## Sources
+
+- UK Health and Safety Executive, [Solderers](https://www.hse.gov.uk/asthma/solderers.htm): rosin fume as a cause of asthma, and what each kind of extraction can do.
+- UK Health and Safety Executive, [Controlling health risks from rosin-based solder flux fume (INDG249)](https://www.hse.gov.uk/pubns/indg249.htm): free guidance leaflet.
+- OSHA, [Lead](https://www.osha.gov/lead): health effects and workplace rules.

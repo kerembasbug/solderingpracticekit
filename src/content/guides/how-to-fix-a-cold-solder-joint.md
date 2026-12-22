@@ -8,7 +8,7 @@ takeaways:
   - 'Cause: too little heat, a dirty tip, moving the joint while it cools, or no flux.'
   - 'Cracked joints on old boards are usually cold flow (creep) from thermal cycling, not a bad original joint.'
 pubDate: 2026-06-23
-updatedDate: 2026-12-11
+updatedDate: 2026-12-22
 category: 'Troubleshooting'
 heroImage: '/images/guides/how-to-fix-a-cold-solder-joint.jpg'
 set: 'desoldering-kit'
@@ -37,6 +37,8 @@ A cold solder joint is the most common fault a beginner makes — and the most c
 ## What a cold joint is
 
 A good solder joint is a proper metallurgical bond: the solder has flowed into and wetted both the pad and the component lead, forming a smooth, shiny, concave fillet. A **cold joint** is one where that bond never properly formed — the solder cooled before it flowed, or it never got hot enough to wet the surfaces. The result is a weak, often intermittent connection that just sits on top of the metal rather than bonding to it.
+
+NASA's hand-soldering standard describes the same fault as poor wetting with a grayish, porous look, and names three causes: too little heat, poor cleaning before soldering, or too many impurities in the solder. It lists a joint that moved while it set separately, as a **disturbed joint**. The two look alike and the repair is the same, so this guide treats them together.
 
 ## How to spot one
 
@@ -115,3 +117,8 @@ A cracked ring around the lead of a large capacitor, a power connector or a heat
 Cold joints almost vanish once you do three things consistently: keep your [tip clean and tinned](/guides/how-to-clean-and-tin-a-soldering-iron-tip), work at the right temperature, and heat the joint — not the solder — so everything melts together. A cheap [practice board](/reviews/tingbowie-soldering-practice-kit) is the perfect place to drill the habit until shiny joints come automatically.
 
 For more faults and fixes, see our roundup of [common soldering mistakes](/guides/common-soldering-mistakes).
+
+## Sources
+
+- NASA, [NASA-STD-8739.3, Soldered Electrical Connections](https://nepp.nasa.gov/docuploads/06AA01BA-FC7E-4094-AE829CE371A7B05D/NASA-STD-8739.3.pdf) (PDF): definitions of cold, disturbed and overheated joints.
+- Adafruit, [Common Soldering Problems](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems): photos of each fault, with repair and prevention.

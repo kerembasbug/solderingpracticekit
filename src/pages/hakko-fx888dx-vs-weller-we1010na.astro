@@ -41,6 +41,23 @@ const faqs = [
   },
 ];
 
+const specs: [string, string, string][] = [
+  ['Iron power', '65W (95W iron sold separately)', '70W'],
+  ['Station power', '100W', '85W'],
+  ['Temperature range', '120–899°F', '200–850°F'],
+  ['Claimed stability', '±1°C at idle', '±6°C on Weller\'s site; ±2°C on the listing'],
+  ['Claimed heat-up', 'Not stated', '28 seconds from 120 to 660°F'],
+  ['Tip family', 'Hakko T18', 'Weller ET'],
+  ['Tip supplied', 'T18-B, conical', 'ETA, 1.6 mm screwdriver'],
+  ['Setting the temperature', 'Rotary dial you turn and press', 'Digital, with a password lock'],
+  ['Standby and auto setback', 'Not listed', 'Yes'],
+  ['ESD safe', 'Yes', 'Yes'],
+];
+const sources = [
+  { name: 'Hakko', url: 'https://www.hakko.com/english/products/hakko_fx888dx_spec.html' },
+  { name: 'Weller', url: 'https://www.weller-tools.com/us/en/industrial-soldering/products/soldering-stations/we1010na' },
+];
+
 const jsonLd = jsonLdGraph(
   articleSchema({
     title: 'Hakko FX-888DX vs Weller WE1010NA: Which Soldering Station?',
@@ -48,7 +65,7 @@ const jsonLd = jsonLdGraph(
       'Hakko FX-888DX vs Weller WE1010NA compared: temperature control, tips, ESD safety and long-term value from two trusted station brands.',
     url: '/hakko-fx888dx-vs-weller-we1010na',
     datePublished: '2026-09-15',
-    dateModified: '2026-09-15',
+    dateModified: '2026-12-22',
   }),
   breadcrumbSchema(crumbs),
   faqSchema(faqs),
@@ -61,7 +78,7 @@ const jsonLd = jsonLdGraph(
   type="article"
   jsonLd={jsonLd}
   publishedTime="2026-09-15"
-  modifiedTime="2026-09-15"
+  modifiedTime="2026-12-22"
 >
   <div class="container-px py-8 lg:py-12">
     <Breadcrumbs items={crumbs} />
@@ -81,14 +98,14 @@ const jsonLd = jsonLdGraph(
     <div class="mx-auto mt-8 max-w-3xl"><AffiliateDisclosure /></div>
 
     <div class="mt-12">
-      <VsComparison a={a} b={b} />
+      <VsComparison a={a} b={b} specs={specs} sources={sources} />
     </div>
 
     <section class="prose prose-lg mx-auto mt-16 max-w-3xl">
       <h2>Two buy-once stations</h2>
       <p>
         The <strong>{a.title}</strong> continues one of the most recommended station lines in
-        hobby electronics. It is a 70W digital station with steady, precise heat, an ESD-safe design
+        hobby electronics. It is a digital station with a 65W iron, steady heat, an ESD-safe design
         and a rotary encoder that makes changing temperature quick. Its biggest long-term advantage
         is the huge range of Hakko T18 tips, so there is a shape for almost any job.
       </p>

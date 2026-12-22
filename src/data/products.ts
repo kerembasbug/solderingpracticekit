@@ -1811,10 +1811,10 @@ export const PRODUCTS: Product[] = [
     ],
     cons: [
       'Battery limits long bench sessions',
-      'Less power than a mains station for big joints',
+      'Rated at 10W, so big pads and thick wire are beyond it',
     ],
     features: [
-      '2600mAh rechargeable battery',
+      '10W, with a removable 2600mAh battery',
       '212–842°F, five temperature levels',
       '0.96" IPS display',
       '3-second fast heating',
@@ -1825,12 +1825,12 @@ export const PRODUCTS: Product[] = [
       'The cordless iron we recommend first. A 2600mAh battery, three-second heat-up and a colour display mean it behaves like a proper iron rather than a compromise you tolerate for portability.',
     inTheBox: [
       'HS-03 cordless soldering iron with 2600mAh battery',
-      'Soldering tip fitted',
+      'Three tips: K, I and IS',
       'USB charging cable',
       'Storage case and accessories (check the current listing)',
     ],
     firstSteps:
-      'Charge it fully before the first session, then set a level rather than defaulting to the maximum — battery irons drain far faster at high temperatures. Use it for what it is good at: connectors, small joints and repairs away from the bench. If it struggles on a thick wire, that is the battery format rather than a fault, and a mains iron is the right tool for that joint.',
+      'Charge it fully before the first session, then set a level rather than defaulting to the maximum — battery irons drain far faster at high temperatures. Use it for what it is good at: connectors, small joints and repairs away from the bench. If it struggles on a thick wire, that is its 10W rating and not a fault; use a stronger corded iron for that joint.',
     alternatives: [
       {
         slug: 'fanttik-t1-max-cordless-soldering-iron',
@@ -1850,18 +1850,18 @@ export const PRODUCTS: Product[] = [
       {
         question: 'Can you use the HS-03 while charging?',
         answer:
-          'Charging over USB while working is the usual way people extend a session. Check the current listing for the exact charging behaviour, since revisions differ.',
+          'Yes. The listing says you can solder over USB-C while it charges, and that it also runs from USB-C with the battery taken out.',
       },
       {
         question: 'Is the HS-03 powerful enough as an only iron?',
         answer:
-          'For light electronics, repairs and practice kits it is fine. If you plan long bench sessions or heavy joints, keep a mains station as the main iron and use this one for portability.',
+          'For light electronics, repairs and practice kits it is fine. It is a 10W iron, so for heavy joints or long bench sessions keep a mains station as the main iron and use this one for portability.',
       },
     ],
     image: 'https://m.media-amazon.com/images/I/51Nbu2U06OL.jpg',
     imageWidth: 500,
     imageHeight: 500,
-    updatedAt: UPDATED,
+    updatedAt: '2026-12-22',
   },
   {
     asin: 'B0F8HBFQ7S',
@@ -1876,7 +1876,7 @@ export const PRODUCTS: Product[] = [
     ourScore: 9.1,
     priceTier: '$$',
     featured: false,
-    tagline: '100W of mains power, six tips, and instant temperature control.',
+    tagline: 'Up to 100W over USB-C, six tips, and proper temperature control.',
     excerpt:
       'A corded "smart" pencil iron with 100W on tap, three preset temperatures and six F245 tips in a case. It heats in seconds and holds temperature under load — a serious step up from a basic plug-in iron.',
     bestFor: 'Hobbyists who want station-class performance in a pencil form factor.',
@@ -1887,11 +1887,11 @@ export const PRODUCTS: Product[] = [
       'Comes in a tidy storage case',
     ],
     cons: [
-      'Needs mains power, not portable',
-      'Tip ecosystem is proprietary',
+      'Has no battery: needs the adapter or another USB-C supply',
+      'F245 tips do not fit the HS-02B or HS-03',
     ],
     features: [
-      '100W corded smart iron',
+      'Up to 100W, 9–20V over USB-C',
       'Six F245 interchangeable tips',
       'Three preset temperature groups',
       '3-second fast heating, storage case',
@@ -1899,12 +1899,12 @@ export const PRODUCTS: Product[] = [
     verdict:
       'A smart pencil iron like this blurs the line with a full station: the integrated display and presets give you proper temperature control, and 100W means it does not sag when you hit a big ground plane. With six tips and a case included, it is a complete, capable kit for anyone past the absolute-beginner stage.',
     roundupNote:
-      'The compact iron that behaves like a station. 100W of mains power with presets and a display, in a pen that takes up almost no bench space.',
+      'The compact iron that behaves like a station. Up to 100W over USB-C with presets and a display, in a pen that takes up almost no bench space.',
     inTheBox: [
       '100W corded smart soldering iron',
       'Six F245 interchangeable tips',
-      'Stand and storage case',
-      'Solder not included',
+      '100W charging adapter',
+      'Stand, brass tip cleaner, solder wire and storage case',
     ],
     firstSteps:
       'Set your three presets deliberately — one for fine work, one for general through-hole and one for heavy joints — so you can move between jobs without menu fiddling. Fit the tip shape to the joint rather than raising the temperature; with 100W behind it, a chisel tip at a moderate setting handles far more than a fine tip run hot.',
@@ -1932,13 +1932,13 @@ export const PRODUCTS: Product[] = [
       {
         question: 'Does it need a separate power supply?',
         answer:
-          'No — it is mains powered, so it heats fast and holds temperature indefinitely. That is its main advantage over battery irons like the HS-03.',
+          'Yes, and the listing includes one: a 100W charging adapter. The iron takes 9–20V over USB-C, so another USB-C supply can also run it, at lower power if the supply is smaller.',
       },
     ],
     image: 'https://m.media-amazon.com/images/I/41LqndmUpuL.jpg',
     imageWidth: 500,
     imageHeight: 500,
-    updatedAt: UPDATED,
+    updatedAt: '2026-12-22',
   },
   {
     asin: 'B077JDGY1J',
@@ -7345,7 +7345,7 @@ export const PRODUCTS: Product[] = [
     featured: true,
     tagline: 'The classic hobbyist-to-pro bench station, now with a rotary dial.',
     excerpt:
-      'Hakko\'s FX-888DX is one of the most recommended bench stations for serious electronics work: a 70W digital station with stable temperature control, ESD-safe design and a rotary encoder that makes setting temperature quick and simple.',
+      'Hakko\'s FX-888DX is one of the most recommended bench stations for serious electronics work: a digital station with a 65W iron, stable temperature control, ESD-safe design and a rotary encoder that makes setting temperature quick and simple.',
     bestFor: 'Serious hobbyists and repair benches that want a proven, long-lasting station.',
     pros: [
       'Stable, precise temperature control',
@@ -7358,7 +7358,7 @@ export const PRODUCTS: Product[] = [
       'Fewer bundled extras than kit-style stations',
     ],
     features: [
-      '70W digital soldering station',
+      'Digital station with a 65W iron',
       'Rotary encoder temperature control',
       'ESD-safe',
       'Uses Hakko T18-series tips',
@@ -7368,7 +7368,7 @@ export const PRODUCTS: Product[] = [
     roundupNote:
       'Top of the ranking because it is the station people stop shopping after. Steady heat, a comfortable iron and an enormous T18 tip range make it a bench fixture rather than a purchase you revisit.',
     inTheBox: [
-      '70W digital station with FX-8801 iron',
+      'Digital station with the 65W FX-8801 iron',
       'Iron holder with cleaning wire and sponge',
       'Starter T18 tip fitted',
       'Solder and extra tips not included',
@@ -7405,7 +7405,7 @@ export const PRODUCTS: Product[] = [
     image: 'https://m.media-amazon.com/images/I/319cZZIybkL.jpg',
     imageWidth: 500,
     imageHeight: 500,
-    updatedAt: '2026-09-15',
+    updatedAt: '2026-12-22',
   },
   {
     asin: 'B0DJR784YW',

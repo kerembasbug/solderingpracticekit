@@ -41,6 +41,22 @@ const faqs = [
   },
 ];
 
+const specs: [string, string, string][] = [
+  ['Maximum power on battery', '10W', '12W'],
+  ['Plugged into USB-C', 'Works, even without the battery', 'Works, up to 16W'],
+  ['Battery', '2600mAh, removable', '2600mAh, built in'],
+  ['Claimed runtime', 'Not stated', 'Up to 60 minutes at 840°F'],
+  ['Temperature range', '212–842°F', '390–840°F'],
+  ['Claimed heat-up', '3 seconds on the listing; about 7 at Core Electronics', '7 seconds'],
+  ['Temperature control', 'Five quick levels, plus fine steps', 'Six levels on the tail knob'],
+  ['Readout', '0.96-inch IPS screen', 'Red and green status light'],
+  ['Tips in the kit', 'F210: K, I, IS', 'C210: I, IS and two K'],
+  ['Auto sleep', 'Yes, adjustable', 'Yes, after 30 seconds'],
+];
+const sources = [
+  { name: 'Core Electronics (HS-03 Plus kit)', url: 'https://core-electronics.com.au/fnirsi-hs-03-plus-cordless-soldering-iron-kit.html' },
+];
+
 const jsonLd = jsonLdGraph(
   articleSchema({
     title: 'FNIRSI HS-03 vs Fanttik T1 Max: Cordless Iron Showdown',
@@ -48,7 +64,7 @@ const jsonLd = jsonLdGraph(
       'FNIRSI HS-03 vs Fanttik T1 Max compared: heat-up speed, display, battery, build quality and value — which cordless soldering iron should you buy?',
     url: '/fnirsi-hs-03-vs-fanttik-t1-max',
     datePublished: '2026-06-23',
-    dateModified: '2026-06-23',
+    dateModified: '2026-12-22',
   }),
   breadcrumbSchema(crumbs),
   faqSchema(faqs),
@@ -61,7 +77,7 @@ const jsonLd = jsonLdGraph(
   type="article"
   jsonLd={jsonLd}
   publishedTime="2026-06-23"
-  modifiedTime="2026-06-23"
+  modifiedTime="2026-12-22"
 >
   <div class="container-px py-8 lg:py-12">
     <Breadcrumbs items={crumbs} />
@@ -81,7 +97,7 @@ const jsonLd = jsonLdGraph(
     <div class="mx-auto mt-8 max-w-3xl"><AffiliateDisclosure /></div>
 
     <div class="mt-12">
-      <VsComparison a={a} b={b} />
+      <VsComparison a={a} b={b} specs={specs} sources={sources} />
     </div>
 
     <section class="prose prose-lg mx-auto mt-16 max-w-3xl">

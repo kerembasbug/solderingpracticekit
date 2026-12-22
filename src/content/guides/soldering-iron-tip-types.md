@@ -8,6 +8,7 @@ takeaways:
   - 'A bigger tip at a lower temperature beats a small tip turned up hot.'
   - 'Buy by series first, shape second.'
 pubDate: 2026-12-11
+updatedDate: 2026-12-22
 category: 'Tools'
 heroImage: '/images/guides/soldering-iron-tip-types.svg'
 relatedList: 'tip-care'
@@ -77,11 +78,25 @@ Shape is the second question. The first is the series, because tips from one ser
 | Series | Fits (examples) | Code style |
 | --- | --- | --- |
 | 900M | Hakko 936-type and many Yihua, Atten, Aoyue stations | 900M-T-2.4D, 900M-T-B |
-| T18 | Hakko FX-888, FX-888D | T18-D24, T18-C2 |
+| T18 | Hakko FX-888, FX-888D, FX-888DX | T18-D24, T18-C2 |
+| T12 / T15 | Hakko FX-951 (sold as T15 in North America, T12 in Asia) | T12-D24, T12-BC2 |
 | ET | Weller WE1010 | ETA, ETB and other letters |
 | TS100 type | TS100, TS101, Pinecil | TS-B2, TS-BC2, TS-D24, TS-K |
+| C245 | JBC T245 handles | C245 plus a number |
+| F245 | FNIRSI HS-02A | K, KU, JS, I, C2, B |
+| C210 | JBC T210 handles; Fanttik T1 Max ships with this type | C210-I, C210-IS, C210-K |
+| F210 | FNIRSI HS-03 | K, I, IS |
 
 The series name is usually printed on the tip shank, in the manual, or in your iron's listing. Our [tips and tip cleaners list](/best-soldering-iron-tips-and-tip-cleaners) matches each series to the irons named in the listings.
+
+### Plain tips and cartridge tips
+
+The families fall into two groups, and the group tells you more about how an iron behaves than its wattage does.
+
+- **Plain tips (900M, T18, ET)** are a metal sleeve that slides over a separate heater. They are cheap to replace.
+- **Cartridge tips (T12/T15, TS100, C245, C210)** have the heater and the sensor built into the tip. Hakko says this gives faster response and better heat recovery. Each tip costs more, because you replace the heater with it.
+
+Matching names do not guarantee a fit. The FNIRSI HS-02A and HS-02B look alike, yet their tips do not interchange. Go by the exact model name on the tip listing.
 
 ### Reading Hakko-style codes
 
@@ -102,3 +117,12 @@ A 12-piece 900M assortment typically includes several of each, which is a cheap 
 A tip lasts longest if it is kept tinned, wiped on brass wool rather than a soaking sponge, and not left idling hot for hours. A black tip that will not take solder can often be recovered with tip tinner. All of that is in [how to clean and tin a soldering iron tip](/guides/how-to-clean-and-tin-a-soldering-iron-tip).
 
 When a tip is pitted, bent or the plating has worn through to copper, replace it. Filing a tip removes the plating and finishes it off.
+
+## Sources
+
+- Hakko, [FX-888DX tips](https://www.hakko.com/english/products/hakko_fx888dx_tips.html) and [FX-951 tips](https://www.hakko.com/english/products/hakko_fx951_tips.html): T18, T12 and T15 series.
+- Hakko, [FX-951](https://www.hakko.com/english/products/hakko_fx951.html): how a tip with a built-in heater and sensor works.
+- Weller, [WE1010NA](https://www.weller-tools.com/us/en/industrial-soldering/products/soldering-stations/we1010na): ET tips.
+- JBC, [T245 handle and C245 cartridges](https://www.jbctools.com/t245-a-general-purpose-handle-product-3.html).
+- PINE64, [Pinecil Tips](https://pine64.org/documentation/Pinecil/Tips/).
+- Core Electronics, [FNIRSI HS-03 Plus kit](https://core-electronics.com.au/fnirsi-hs-03-plus-cordless-soldering-iron-kit.html): F210 tips.

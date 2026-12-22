@@ -9,7 +9,7 @@ takeaways:
   - 'Lead-free joints look slightly duller even when good — judge by shape, not shine.'
   - 'Do not mix the two on one joint; the alloy becomes brittle.'
 pubDate: 2026-03-12
-updatedDate: 2026-12-11
+updatedDate: 2026-12-22
 category: 'Materials'
 relatedList: 'solder-wire'
 boxTitle: 'Leaded and lead-free solder wire'
@@ -100,3 +100,9 @@ With leaded solder, the realistic exposure route is **hand-to-mouth**: residue o
 - **Building products to sell, or in a RoHS region?** Lead-free is required.
 
 Whatever you pick, get **thin, rosin-core** solder so flux is built in — our [solder wire guide](/guides/solder-wire-types-and-gauge) explains the diameters and alloy codes — and pair it with the right [iron](/guides/how-to-choose-a-soldering-iron) and a [practice kit](/best-soldering-practice-kits). Then work through our [beginner soldering guide](/guides/how-to-solder-for-beginners).
+
+## Sources
+
+- Kester, [Alloy Temperature Chart](https://www.kester.com/knowledge-base/alloy-temperature-chart): melting ranges for every alloy in the table above.
+- Indium Corporation, [Solder Alloys](https://www.indium.com/products/alloys/solder-alloys/): Sn63/Pb37 and SAC305 melting points.
+- OSHA, [Lead](https://www.osha.gov/lead): health effects of lead exposure.
