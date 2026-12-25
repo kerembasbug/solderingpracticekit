@@ -9,7 +9,7 @@ takeaways:
   - 'Fresh flux is the difference between a clean pull and a stuck lead.'
   - 'Hot air is the right tool for multi-leg surface-mount chips.'
 pubDate: 2026-04-05
-updatedDate: 2026-12-04
+updatedDate: 2026-12-25
 category: 'Technique'
 set: 'desoldering-kit'
 relatedList: 'desoldering'
@@ -100,3 +100,11 @@ Some joints refuse to let go:
 ## Practise before it matters
 
 Desoldering is a skill of its own. A cheap [practice board](/reviews/dzrcoxi-smd-smt-practice-kit-3-pack) lets you remove and re-fit parts until it feels routine — and once no mistake is permanent, you solder with far more confidence. Next, brush up on the joints themselves with our [beginner guide](/guides/how-to-solder-for-beginners) and [common mistakes](/guides/common-soldering-mistakes).
+
+## Sources
+
+- iFixit, [How To Solder and Desolder Connections](https://www.ifixit.com/Guide/How+To+Solder+and+Desolder+Connections/750): photo steps for braid and pump.
+- Chemtronics, [Desoldering Braid](https://www.chemtronics.com/desoldering-braid-wick): how braid works.
+- SparkFun, [How to Use a Hot Air Rework Station](https://learn.sparkfun.com/tutorials/how-to-use-a-hot-air-rework-station): removing surface-mount parts.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

@@ -8,7 +8,7 @@ takeaways:
   - 'Keep the nozzle moving and lift the part straight up only when all the solder is molten.'
   - 'A combined iron + hot air station is the space-saving choice for a hobby bench.'
 pubDate: 2026-06-23
-updatedDate: 2026-12-16
+updatedDate: 2026-12-25
 category: 'Technique'
 heroImage: '/images/guides/smd-rework-hot-air-and-reflow.jpg'
 set: 'smd-rework-bench'
@@ -71,7 +71,7 @@ You do not need an industrial oven to try reflow. Hobbyists use:
 - **A hot plate** to heat a whole small board from below until the paste melts.
 - **Dedicated mini reflow ovens** for repeatable, whole-board runs.
 
-All rely on the same idea: solder paste plus even heat equals every joint forming at once. Low-temperature paste that melts at 138°C is the easiest place to start; our [solder paste and hot plate list](/best-solder-paste-and-hot-plates) compares the alloys and plate sizes.
+All rely on the same idea: solder paste plus even heat equals every joint forming at once. Low-temperature paste that melts at 138°C is the easiest place to start. It has two limits: the joints are more brittle, and it should not touch leaded solder, because the mix can soften at about 95°C. Clean leaded solder off the pads first. For choices, our [solder paste and hot plate list](/best-solder-paste-and-hot-plates) compares the alloys and plate sizes.
 
 ## Hot air starting settings
 
@@ -97,3 +97,11 @@ A **2-in-1 station** with an iron and hot air in one unit, such as the [WEP 882D
 
 
 Do not buy a hot air station on day one. Learn clean through-hole joints first, then practise [hand-soldering larger SMD parts](/guides/through-hole-vs-surface-mount-soldering) with flux and wick on a cheap board. Add hot air when your projects genuinely call for leadless parts. By then the fundamentals — flux, heat control, patience — will already be second nature.
+
+## Sources
+
+- SparkFun, [How to Use a Hot Air Rework Station](https://learn.sparkfun.com/tutorials/how-to-use-a-hot-air-rework-station): settings, nozzles and practice boards.
+- JLCPCB, [Low-Temperature Solder Paste](https://jlcpcb.com/blog/low-temperature-solder-paste-sn-bi-guide): tin-bismuth paste, brittleness and lead contamination.
+- AIM Solder, [Sn42/Bi58 alloy](https://www.aimsolder.com/products/sn42-bi58-low-temperature-solder-alloy/): 138°C melting point.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

@@ -8,7 +8,7 @@ takeaways:
   - 'Strength rises from soldering to brazing to welding; delicacy goes the other way.'
   - 'Soldering tools are an iron and solder wire; brazing and welding need a torch or arc and serious PPE.'
 pubDate: 2026-06-23
-updatedDate: 2026-10-20
+updatedDate: 2026-12-25
 category: 'Materials'
 heroImage: '/images/guides/soldering-vs-welding-vs-brazing.jpg'
 boxTitle: 'A simple way to start soldering'
@@ -107,3 +107,10 @@ A few cases blur the lines and confuse people searching for the difference:
 ## So which do you need?
 
 If you are here to build circuits, fix gadgets or assemble a [practice kit](/reviews/amomii-testudo-soldering-practice-kit), the answer is always **soldering** — with a [temperature-controlled iron](/reviews/yihua-926-iii-soldering-station), thin [rosin-core solder](/reviews/hgmzzq-60-40-rosin-core-solder) and a little flux. Welding and brazing belong to the metal shop, not the electronics bench. Ready to start? Our [beginner soldering guide](/guides/how-to-solder-for-beginners) walks you through your first joint.
+
+## Sources
+
+- TWI, [What is the Difference Between Welding, Brazing and Soldering?](https://www.twi-global.com/technical-knowledge/faqs/welding-brazing-and-soldering): the 450°C line and what melts in each process.
+- EWI, [Should You Solder It or Braze It?](https://ewi.org/should-you-solder-it-or-braze-it/): the American Welding Society definition, and why "silver solder" is brazing.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

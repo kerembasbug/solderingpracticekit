@@ -8,6 +8,7 @@ takeaways:
   - 'Stranded wire is slightly thicker than solid wire of the same gauge.'
   - 'A nicked conductor breaks at the nick after a few bends. Cut it off and strip again.'
 pubDate: 2026-12-11
+updatedDate: 2026-12-25
 category: 'Technique'
 heroImage: '/images/guides/how-to-strip-wire.svg'
 relatedList: 'wire-strippers'
@@ -125,3 +126,10 @@ If any of these is wrong, cut the end off and strip again. It costs a centimetre
 | Bare wire too long | No strip length decided first | Trim the conductor to length with cutters |
 
 Once the ends are stripped cleanly, the soldering is the easy part. Hold both wires in a pair of [helping hands](/best-helping-hands-for-soldering) and follow the [wire soldering guide](/guides/how-to-solder-wires-together) for the joint itself.
+
+## Sources
+
+- SparkFun, [How to Strip a Wire](https://learn.sparkfun.com/tutorials/working-with-wire/how-to-strip-a-wire): matching the notch to the wire, and why nicks matter.
+- Wikipedia, [American Wire Gauge](https://en.wikipedia.org/wiki/American_wire_gauge): diameter of every gauge.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

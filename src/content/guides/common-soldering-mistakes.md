@@ -9,7 +9,7 @@ takeaways:
   - 'Bridges and blobs mean too much solder; wick or sucker fixes them in seconds.'
   - 'Lifted pads come from too much heat for too long — bigger tip, shorter contact.'
 pubDate: 2026-02-26
-updatedDate: 2026-12-22
+updatedDate: 2026-12-25
 category: 'Troubleshooting'
 set: 'beginner-soldering-bench'
 relatedList: 'desoldering'
@@ -124,3 +124,10 @@ The [lead-free vs leaded guide](/guides/lead-free-vs-leaded-solder) covers hand-
 
 
 The cure for all of these is repetition on cheap boards where mistakes don't matter. A [multi-pack practice kit](/reviews/dzrcoxi-smd-smt-practice-kit-3-pack) or a high-joint-count project like the [LED chaser](/reviews/gikfun-led-chaser-soldering-kit) gives you plenty of reps to build clean, confident technique.
+
+## Sources
+
+- Adafruit, [Common Soldering Problems](https://learn.adafruit.com/adafruit-guide-excellent-soldering/common-problems): photos of each fault, with repair and prevention.
+- NASA, [NASA-STD-8739.3, Soldered Electrical Connections](https://nepp.nasa.gov/docuploads/06AA01BA-FC7E-4094-AE829CE371A7B05D/NASA-STD-8739.3.pdf) (PDF): definitions of cold, disturbed and overheated joints.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

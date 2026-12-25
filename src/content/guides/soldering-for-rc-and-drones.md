@@ -8,7 +8,7 @@ takeaways:
   - 'Pre-tin both sides; the final joint should take 2–3 seconds.'
   - 'First power-up through a smoke stopper or current-limited supply, never straight from a full LiPo.'
 pubDate: 2026-06-23
-updatedDate: 2026-12-11
+updatedDate: 2026-12-25
 category: 'Technique'
 heroImage: '/images/guides/soldering-for-rc-and-drones.jpg'
 set: 'rc-drone-soldering-kit'
@@ -95,3 +95,9 @@ A short on a freshly soldered build with a full LiPo attached can destroy an ESC
 
 
 Build the core skill first on a [practice kit](/best-soldering-practice-kits) if you are new, then graduate to your RC gear with confidence.
+
+## Sources
+
+- Oscar Liang, [A Beginner's Guide to Soldering for FPV Drones](https://oscarliang.com/soldering-guide/): tinning pads and wires, large joints and protecting the board from solder splashes.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

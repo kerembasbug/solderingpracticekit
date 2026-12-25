@@ -8,7 +8,7 @@ takeaways:
   - 'Values use shorthand: 4k7 is 4.7 kΩ, 104 on a capacitor is 100 nF.'
   - 'Trace from the power rail through each component to ground to understand what the circuit does.'
 pubDate: 2026-06-23
-updatedDate: 2026-10-20
+updatedDate: 2026-12-25
 category: 'Getting Started'
 heroImage: '/images/guides/how-to-read-a-schematic.jpg'
 boxTitle: 'Kits to practice on'
@@ -138,3 +138,10 @@ Sometimes you have a board and no schematic. You can still read a lot from it:
 When a kit does not work, a schematic is your debugging tool. You can trace whether power reaches a chip, check that an LED is the right way round, or confirm a switch is wired correctly — none of which is possible if the board is just a pattern of parts to you. Understanding the circuit also turns a kit like the [colour-sensor board](/reviews/banria-color-recognition-soldering-kit) or the [Arduino-compatible Testudo](/reviews/amomii-testudo-soldering-practice-kit) into a platform you can actually experiment with.
 
 Start by reading the schematic that comes with your next kit while you build it, symbol by symbol. Pair that understanding with clean joints from our [beginner soldering guide](/guides/how-to-solder-for-beginners) and you are no longer just assembling electronics — you are learning them. To design circuits of your own and control them with code, an [Arduino starter kit](/best-arduino-starter-kits) is the usual next step.
+
+## Sources
+
+- SparkFun, [How to Read a Schematic](https://learn.sparkfun.com/tutorials/how-to-read-a-schematic/all): symbols, names, values and nets.
+- SparkFun, [Light-Emitting Diodes](https://learn.sparkfun.com/tutorials/light-emitting-diodes-leds/all): why an LED needs a resistor.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

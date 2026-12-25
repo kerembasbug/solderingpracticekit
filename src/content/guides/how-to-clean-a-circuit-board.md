@@ -8,6 +8,7 @@ takeaways:
   - 'Dab the residue up; do not just spread it around.'
   - 'Power off, battery out, and dry completely before switching back on.'
 pubDate: 2026-12-11
+updatedDate: 2026-12-25
 category: 'Maintenance'
 heroImage: '/images/guides/how-to-clean-a-circuit-board.svg'
 relatedList: 'flux'
@@ -105,3 +106,11 @@ Some parts dislike alcohol too: displays, the inside of potentiometers, and some
 99% alcohol evaporates from open areas within minutes, but it can sit under chips, sockets and connectors. Leave the board at least an hour somewhere warm and ventilated, longer if it is densely packed or if you washed it with water. A gentle stream of air from a fan speeds it up. Only then reconnect power.
 
 If cleaning becomes a chore on every project, switch to [no-clean flux](/best-flux-for-soldering) for routine work and keep rosin flux for the jobs that need it.
+
+## Sources
+
+- iFixit, [Electronics Water Damage](https://www.ifixit.com/Wiki/Electronics_Water_Damage): cleaning a board with 90% or stronger isopropyl alcohol, and drying it.
+- Kester, [Knowledge Base](https://www.kester.com/knowledge-base/knowledge-base): which flux residues corrode and which can stay.
+- MG Chemicals, [Isopropyl Alcohol](https://mgchemicals.com/products/electronics-maintenance/electronics-cleaners/isopropyl-alcohol-aerosol-spray/): what 99.9% alcohol removes.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

@@ -8,6 +8,7 @@ takeaways:
   - 'Power on for voltage. Power off for continuity and resistance.'
   - 'After measuring current, put the red probe back before you do anything else.'
 pubDate: 2026-12-11
+updatedDate: 2026-12-25
 category: 'Tools'
 heroImage: '/images/guides/how-to-use-a-multimeter.svg'
 relatedList: 'multimeters'
@@ -94,7 +95,7 @@ A resistor measured on the board often reads lower than its marked value, becaus
 
 On the diode setting the meter passes a small current through the part and shows the voltage across it.
 
-- A silicon diode shows roughly 0.5 to 0.7 V in one direction and `OL` in the other.
+- A silicon diode shows roughly 0.5 to 0.8 V in one direction and `OL` in the other.
 - A red or green LED usually shows a higher figure and may glow faintly. That tells you which leg is positive: the one under the red probe.
 - Blue and white LEDs need more voltage than some meters supply, so `OL` both ways does not prove the LED is dead.
 
@@ -136,3 +137,11 @@ Step 5 matters. In current mode the meter is close to a plain piece of wire. If 
 For kits and repairs you need DC voltage, continuity with a beeper, resistance and a diode test. Almost every meter has them. Things worth paying for later are auto-ranging, a faster continuity beep, a safety rating that matches the work you do and a backlit display. Our [multimeter list](/best-multimeters-for-electronics) compares four meters at different levels, from a first meter for kit building upwards. To identify unmarked transistors or measure inductors, which a multimeter cannot do, see our [component testers and LCR meters](/best-component-testers).
 
 A meter earns its place the first time a finished kit does nothing. Check the supply voltage, then check continuity joint by joint, and the fault usually turns up within minutes. If you are still building up your bench, the [tools checklist](/guides/soldering-tools-checklist-for-beginners) shows where a meter sits among the other first purchases.
+
+## Sources
+
+- Fluke, [How to Test for Continuity](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-test-for-continuity): power off first, then listen for the beep.
+- Fluke, [How to Test Diodes](https://www.fluke.com/en-us/learn/blog/digital-multimeters/how-to-test-diodes): normal readings in each direction.
+- SparkFun, [How to Use a Multimeter](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/all): voltage, resistance and current.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

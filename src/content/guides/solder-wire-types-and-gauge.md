@@ -8,7 +8,7 @@ takeaways:
   - 'Flux core type matters more than brand: rosin or no-clean for boards.'
   - 'A 100 g spool lasts a hobbyist a long time; store it dry and wash hands after leaded solder.'
 pubDate: 2026-06-23
-updatedDate: 2026-12-11
+updatedDate: 2026-12-25
 category: 'Materials'
 heroImage: '/images/guides/solder-wire-types-and-gauge.svg'
 relatedList: 'solder-wire'
@@ -125,3 +125,11 @@ A 50–100 g spool lasts a beginner a long time. Buy a small spool of leaded 0.8
 Keep solder in a dry place and away from food. Leaded solder is safe to handle with sensible habits — wash your hands afterwards, do not eat at the bench, and ventilate the [flux fumes](/guides/soldering-fume-safety), which are the real irritant whichever alloy you use.
 
 Ready to put it to use? Try a [practice kit](/best-soldering-practice-kits) and follow the [beginner soldering walkthrough](/guides/how-to-solder-for-beginners).
+
+## Sources
+
+- Kester, [Alloy Temperature Chart](https://www.kester.com/knowledge-base/alloy-temperature-chart): melting ranges of the common alloys.
+- Kester, [Knowledge Base](https://www.kester.com/knowledge-base/knowledge-base): when to use 2% silver solder.
+- AIM Solder, [Sn42/Bi58 alloy](https://www.aimsolder.com/products/sn42-bi58-low-temperature-solder-alloy/): 138°C melting point.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

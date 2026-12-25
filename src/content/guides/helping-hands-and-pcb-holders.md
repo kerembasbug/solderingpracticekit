@@ -8,7 +8,7 @@ takeaways:
   - 'Sleeve metal clips with heat-shrink or silicone so they do not mark boards.'
   - 'A low-profile vise that holds a board flat is the right tool for SMD parts.'
 pubDate: 2026-06-23
-updatedDate: 2026-12-11
+updatedDate: 2026-12-25
 category: 'Buying Guide'
 heroImage: '/images/guides/helping-hands-and-pcb-holders.jpg'
 relatedList: 'holders'
@@ -53,8 +53,6 @@ Try to solder a joint while also stopping the board from sliding and you quickly
 
 Position the board so the joint you are working on is at a comfortable height and angle, with the smoke drifting away from your face (pair it with a [fume extractor](/guides/soldering-fume-safety)). Use just enough clip tension to hold the work — over-tightening can flex or crack a board. Reposition as you move around the board rather than reaching at awkward angles, which is where slips and burns happen.
 
-## The upgrade beginners notice most
-
 ## Which holder for which job
 
 | Holder | Best for | Limits |
@@ -78,5 +76,12 @@ For a first bench, flexible arms with a magnifier — like the [Kaisiking holder
 
 Slide heat-shrink or silicone tubing over the jaws, clamp on the board edge rather than across components, and do not overtighten. Metal clips can also act as heat sinks, so keep them a little away from the joint you are soldering.
 
+## The upgrade beginners notice most
 
 Plenty of accessories make a small difference. A third hand makes a *big* one, immediately, on the very next joint you solder. It is inexpensive, it lasts forever, and it quietly improves everything you make with it. If you only add one thing to your starter kit beyond the iron and solder, make it this — then see the rest of our [accessories roundup](/best-soldering-accessories) and [tools checklist](/guides/soldering-tools-checklist-for-beginners).
+
+## Sources
+
+- Adafruit, [Preparation](https://learn.adafruit.com/adafruit-guide-excellent-soldering/preparation): why a board needs to be held still before you solder it.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

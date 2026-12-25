@@ -9,7 +9,7 @@ takeaways:
   - 'Get a practice kit with the iron so you have something to learn on from day one.'
   - 'Skip hot air, soldering guns and big accessory bundles until you need them.'
 pubDate: 2026-03-24
-updatedDate: 2026-12-11
+updatedDate: 2026-12-25
 category: 'Getting Started'
 set: 'beginner-soldering-bench'
 relatedList: 'essentials'
@@ -95,3 +95,10 @@ If you have no tools at all, a [complete soldering kit](/best-complete-soldering
 
 
 Once your kit arrives, set it up safely and follow our [step-by-step beginner guide](/guides/how-to-solder-for-beginners). You'll be making clean joints the same afternoon.
+
+## Sources
+
+- Adafruit, [Tools](https://learn.adafruit.com/adafruit-guide-excellent-soldering/tools): what a beginner bench needs.
+- SparkFun, [How to Solder: Through-Hole Soldering](https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering/all): irons, tips, wick and tip tinner.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

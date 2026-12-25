@@ -8,7 +8,7 @@ takeaways:
   - 'Pens are tidiest for boards, paste or gel for SMD and larger joints.'
   - 'If solder balls up or will not flow, the answer is almost always flux.'
 pubDate: 2026-06-23
-updatedDate: 2026-12-22
+updatedDate: 2026-12-25
 category: 'Materials'
 heroImage: '/images/guides/how-to-use-flux.jpg'
 relatedList: 'flux'
@@ -79,7 +79,7 @@ A flux pen is a marker-style applicator filled with liquid flux, usually no-clea
 1. **Apply a small amount to the joint** — a dab of paste on the pad and component leg, or a quick swipe of a flux pen. You need very little.
 2. **Heat the joint, not the flux.** Bring your iron onto the pad and leg as normal. The flux will bubble and activate as the metal reaches temperature.
 3. **Feed solder into the joint.** With the oxide cleared, the solder will flow in and wet both surfaces, forming a clean, concave fillet.
-4. **Clean up if needed.** Wipe rosin or water-soluble residue away with isopropyl alcohol; no-clean residue can usually stay.
+4. **Clean up if needed.** Wipe rosin residue away with isopropyl alcohol. Wash water-soluble residue off with water, because it corrodes the board if it stays. No-clean residue can usually stay.
 
 A clean tip and the right temperature matter too — work at around 315–340°C (600–650°F) with leaded solder, and keep your tip [clean and tinned](/guides/how-to-clean-and-tin-a-soldering-iron-tip).
 
@@ -114,3 +114,10 @@ The full method, including brushes, solvents and what not to clean with, is in [
 Beginners either skip flux entirely — and fight joints that will not take — or drown the board in it. Use a little, let it do its job, and clean up active residues. Pair good flux habits with the [right solder](/guides/lead-free-vs-leaded-solder) and you will be amazed how much easier soldering becomes.
 
 Once you are comfortable, put it into practice on a [forgiving practice board](/best-soldering-practice-kits) or work through our [beginner soldering guide](/guides/how-to-solder-for-beginners).
+
+## Sources
+
+- Kester, [Knowledge Base](https://www.kester.com/knowledge-base/knowledge-base): residues of rosin, no-clean and water-soluble (organic acid) flux.
+- JLCPCB, [How to Clean Flux Off a PCB](https://jlcpcb.com/blog/how-to-clean-flux-off-a-pcb-steps-tools-and-mistakes): identify the flux, then choose the cleaner.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

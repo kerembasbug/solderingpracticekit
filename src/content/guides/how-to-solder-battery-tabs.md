@@ -8,7 +8,7 @@ takeaways:
   - 'Pure nickel strip wets quickly and carries current; nickel-plated steel does neither well.'
   - 'Match cell voltages with a multimeter before connecting them and wear safety glasses.'
 pubDate: 2026-06-23
-updatedDate: 2026-10-20
+updatedDate: 2026-12-25
 category: 'Technique'
 heroImage: '/images/guides/how-to-solder-battery-tabs.svg'
 set: 'battery-pack-tabbing-kit'
@@ -61,8 +61,6 @@ When spot-welding is not an option and you are soldering a tab or wire to a sing
 - Do not work near anything flammable, and keep a way to deal with a fire nearby.
 - Do not solder the negative and positive ends in a way that risks shorting across the cell.
 
-## The honest takeaway
-
 ## Choosing nickel strip and wire
 
 - **Pure nickel strip** is the standard for tabbing cells; nickel-plated steel is cheaper but has higher resistance and heats up more under load.
@@ -85,5 +83,13 @@ Many cells are sold **with tabs already spot-welded** to the terminals. Solderin
 
 Spot-welding is a form of resistance welding and is the professional way to tab cells; soldering is the compromise; brazing and flame welding are never appropriate near a lithium cell. Our [soldering vs welding vs brazing guide](/guides/soldering-vs-welding-vs-brazing) explains the differences.
 
+## The honest takeaway
 
 For a one-off tab or a simple connection, careful fast soldering with a powerful iron and good flux is workable. For real pack building, invest in a spot welder — it is safer and produces better joints. Either way, respect lithium cells: the risk is real, but so is your ability to manage it with the right tool and technique. Newer to soldering generally? Build confidence first with a [practice kit](/best-soldering-practice-kits) and our [beginner guide](/guides/how-to-solder-for-beginners).
+
+## Sources
+
+- Oscar Liang, [Soldering Li-Ion Battery Cells](https://oscarliang.com/solder-li-ion-battery-18650/): the risks, and why spot welding puts less heat into the cell.
+- Battery University, [BU-304a: Safety Concerns with Li-ion](https://batteryuniversity.com/article/bu-304a-safety-concerns-with-li-ion): how internal shorts lead to thermal runaway.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

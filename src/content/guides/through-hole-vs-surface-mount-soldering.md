@@ -9,7 +9,7 @@ takeaways:
   - 'SMD needs flux, magnification and a steady board holder more than it needs a special iron.'
   - 'Package sizes 1206 and 0805 are hand-solderable; 0402 and below is where hot air and skill matter.'
 pubDate: 2026-02-10
-updatedDate: 2026-12-11
+updatedDate: 2026-12-25
 category: 'Technique'
 set: 'smd-rework-bench'
 relatedList: 'cutters-tweezers'
@@ -111,3 +111,10 @@ Start at 1206 and step down only when the larger parts come out flat and shiny e
 
 
 Master both families and there's almost no electronics project you can't tackle. Start with our [beginner soldering guide](/guides/how-to-solder-for-beginners), then pick the right board for the skill you're building.
+
+## Sources
+
+- SparkFun, [Integrated Circuits](https://learn.sparkfun.com/tutorials/integrated-circuits/all): chip packages and pin spacing.
+- Wikipedia, [List of electronic component packaging types](https://en.wikipedia.org/wiki/List_of_integrated_circuit_packaging_types): size codes such as 0603 and 0805.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

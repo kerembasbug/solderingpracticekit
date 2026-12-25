@@ -9,7 +9,7 @@ takeaways:
   - 'Station kits that bundle tips, a stand and helping hands are the best value for a first iron.'
   - 'Buy by what you will solder: boards and kits need fine tips, RC and cables need 80–100W and a chisel tip.'
 pubDate: 2026-02-18
-updatedDate: 2026-12-11
+updatedDate: 2026-12-25
 category: 'Buying Guide'
 set: 'beginner-soldering-bench'
 relatedList: 'stations'
@@ -99,3 +99,10 @@ Changing to a bigger tip usually fixes a slow joint better than raising the temp
 - **Forgetting consumables.** Budget for thin rosin-core solder, a brass-wool tip cleaner, flux, a way to [remove solder](/guides/how-to-desolder), and safety glasses. Our [accessories roundup](/best-soldering-accessories) covers what is worth owning.
 
 Once you have your iron, pair it with a [practice kit](/best-soldering-practice-kits), learn [how to clean and tin the tip](/guides/how-to-clean-and-tin-a-soldering-iron-tip), and work through our [beginner soldering guide](/guides/how-to-solder-for-beginners).
+
+## Sources
+
+- Adafruit, [Tools](https://learn.adafruit.com/adafruit-guide-excellent-soldering/tools): basic, better and best irons, and what extra watts do.
+- SparkFun, [How to Solder: Through-Hole Soldering](https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering/all): iron features and tip shapes.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

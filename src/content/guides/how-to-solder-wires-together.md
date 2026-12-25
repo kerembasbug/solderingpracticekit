@@ -8,7 +8,7 @@ takeaways:
   - 'Tin both ends first; the final joint then takes seconds and the insulation survives.'
   - 'Keep the solder on the joint: solder wicking up the wire makes a stiff section that cracks.'
 pubDate: 2026-06-23
-updatedDate: 2026-10-20
+updatedDate: 2026-12-25
 category: 'Technique'
 heroImage: '/images/guides/how-to-solder-wires-together.svg'
 set: 'wire-splicing-kit'
@@ -121,3 +121,10 @@ For high-current hobby wiring, see [soldering for RC and drones](/guides/solderi
 ## Practise on something forgiving
 
 Wire splicing is a skill that rewards repetition. Practise on offcuts before you commit to a real repair, and once your joints come out shiny and strong every time, you are ready for anything from a [robot kit](/reviews/mioyoow-line-following-robot-soldering-kit) to a real-world cable fix. New to the iron entirely? Start with the [beginner soldering guide](/guides/how-to-solder-for-beginners).
+
+## Sources
+
+- SparkFun, [Working with Wire](https://learn.sparkfun.com/tutorials/working-with-wire/all): gauges, stripping and tinning.
+- Wikipedia, [Western Union splice](https://en.wikipedia.org/wiki/Western_Union_splice): the steps, and NASA's tests of the splice.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

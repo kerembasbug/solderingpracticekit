@@ -8,7 +8,7 @@ takeaways:
   - 'A wrist strap should read about 1 MΩ to ground — check it with a multimeter, cords break.'
   - 'Keep parts in their antistatic bags until the moment you fit them.'
 pubDate: 2026-06-23
-updatedDate: 2026-10-20
+updatedDate: 2026-12-25
 category: 'Safety'
 heroImage: '/images/guides/esd-safety-for-soldering.jpg'
 set: 'esd-safe-electronics-bench'
@@ -61,8 +61,6 @@ You do not need a clean room. In order of impact:
 
 Even without gear, you can reduce risk: touch a grounded metal object before handling sensitive parts to discharge yourself, leave components in their anti-static bags until the moment you fit them, and handle ICs by the body rather than the pins. A grounded iron — like a good [station or modern smart iron](/reviews/fnirsi-hs-03-cordless-soldering-iron) — also helps keep stray voltage off the joint.
 
-## Build the habit early
-
 ## How much ESD protection do you need?
 
 | What you are doing | Risk | Sensible protection |
@@ -84,5 +82,13 @@ For the gear itself, see our [soldering mats and ESD protection list](/best-sold
 
 A wrist strap is only useful if it actually connects to ground. Check the strap's resistance with a [multimeter](/best-multimeters-for-electronics) — ESD straps include a built-in safety resistor (typically around 1 MΩ), so you should read roughly that value between the wrist contact and the ground clip, not zero and not open circuit. Check it occasionally; cords break inside their insulation.
 
+## Build the habit early
 
 For a first LED kit, ESD barely matters. But the moment you move on to microcontrollers and sensors, it matters a lot — and by then good habits should already be automatic. A wrist strap costs little and saves you from the most frustrating kind of fault: the one with no visible cause. Pair it with the rest of your [bench safety setup](/guides/soldering-fume-safety) and you are covered.
+
+## Sources
+
+- EOS/ESD Association, [Part 1: An Introduction to ESD](https://www.esda.org/esd-overview/esd-fundamentals/part-1-an-introduction-to-esd/): how static damages parts, including latent damage.
+- EOS/ESD Association, [Part 3: Basic ESD Control Procedures and Materials](https://www.esda.org/esd-overview/esd-fundamentals/part-3-basic-esd-control-procedures-and-materials/): wrist straps, their one-megohm resistor, mats and grounded irons.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

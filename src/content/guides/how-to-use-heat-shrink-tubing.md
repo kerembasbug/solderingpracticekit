@@ -8,6 +8,7 @@ takeaways:
   - 'The shrunk size must be smaller than the insulation, or it will slide off.'
   - 'Keep the heat moving; a still flame or gun scorches one side.'
 pubDate: 2026-12-11
+updatedDate: 2026-12-25
 category: 'Technique'
 heroImage: '/images/guides/how-to-use-heat-shrink-tubing.svg'
 relatedList: 'wire-strippers'
@@ -66,7 +67,7 @@ For several wires side by side, such as a three-wire lead, stagger the joints so
 6. **Heat it evenly.** With a heat gun on a low setting, start in the middle and work outwards, turning the wire so all sides shrink. The middle first pushes air out of the ends instead of trapping it.
 7. **Stop when it is tight** and the shape of the joint shows through. Let it cool before bending the wire.
 
-Common polyolefin tubing starts shrinking at around 90°C and finishes by about 120°C, well below the heat that melts wire insulation. The aim is to warm it, not to cook it.
+Common polyolefin tubing starts to shrink somewhere between 65 and 90°C and is fully shrunk by about 110 to 120°C, depending on the product. That is far cooler than a soldering iron, so the aim is to warm it, not to cook it.
 
 ## What to heat it with
 
@@ -94,3 +95,11 @@ Adhesive-lined tubing, also called dual-wall, has a layer of glue inside that me
 | Strand poking through | Untrimmed strand on the joint | Trim before covering |
 
 If you wire batteries, motors or anything else that vibrates, a well-shrunk sleeve with plenty of overlap matters more than the solder joint underneath it. The [battery tab guide](/guides/how-to-solder-battery-tabs) and [RC and drone guide](/guides/soldering-for-rc-and-drones) show where that applies.
+
+## Sources
+
+- Raychem, [heat shrink tubing data sheet](https://docs.rs-online.com/e78a/0900766b80030f92.pdf) (PDF): shrinks from 65°C, fully shrunk at 110°C.
+- Farnell, [polyolefin heat shrink tubing data sheet](https://www.farnell.com/datasheets/3033446.pdf) (PDF): shrinks from 70°C, fully shrunk at 120°C.
+- Wikipedia, [Heat-shrink tubing](https://en.wikipedia.org/wiki/Heat-shrink_tubing): materials, ratios and adhesive lining.
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.

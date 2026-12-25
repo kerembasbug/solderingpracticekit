@@ -8,6 +8,7 @@ takeaways:
   - 'Diodes, LEDs, electrolytic capacitors, chips and transistors only work one way round.'
   - 'Check for a short across the power pads before the first battery goes in.'
 pubDate: 2026-12-11
+updatedDate: 2026-12-25
 category: 'Technique'
 heroImage: '/images/guides/how-to-solder-a-circuit-board.svg'
 relatedList: 'holders'
@@ -115,3 +116,10 @@ Disconnect power and go through the board in this order:
 | Placement | Two resistors of different values swapped |
 
 To remove a part fitted wrongly, see [how to desolder](/guides/how-to-desolder). If the board is your first, a [practice kit](/best-soldering-practice-kits) with plenty of resistor pads is a cheap way to get the joint right before the parts that matter.
+
+## Sources
+
+- Adafruit, [Making a Good Solder Joint](https://learn.adafruit.com/adafruit-guide-excellent-soldering/making-a-good-solder-joint): heat the pad and the lead, then add solder.
+- SparkFun, [How to Solder: Through-Hole Soldering](https://learn.sparkfun.com/tutorials/how-to-solder-through-hole-soldering/all).
+
+Read in December 2026. This guide is based on published guidance, not on our own bench tests.
